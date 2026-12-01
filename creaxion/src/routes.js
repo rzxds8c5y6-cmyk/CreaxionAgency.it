@@ -1,0 +1,26 @@
+// Pagine, lingue e indirizzi del sito (usato anche dallo script SEO in fase di build)
+export const SITE = "https://creaxionagency.it";
+export const LANGS = ["it", "en", "de", "fr"];
+export const PAGES = ["home", "agenzia", "servizi", "eventi", "progetti", "contatti", "privacy"];
+export const SLUGS = {
+  home:       { it: "", en: "", de: "", fr: "" },
+  agenzia:    { it: "agenzia", en: "agency", de: "agentur", fr: "agence" },
+  servizi:    { it: "servizi", en: "services", de: "leistungen", fr: "services" },
+  eventi:     { it: "eventi", en: "events", de: "events", fr: "evenements" },
+  progetti:   { it: "progetti", en: "projects", de: "projekte", fr: "projets" },
+  contatti:   { it: "contatti", en: "contact", de: "kontakt", fr: "contact" },
+  privacy:    { it: "privacy", en: "privacy", de: "datenschutz", fr: "confidentialite" },
+};
+export function pathFor(page, lang = "it") {
+  const slug = SLUGS[page]?.[lang] ?? "";
+  const base = lang === "it" ? "" : `/${lang}`;
+  return `${base}${slug ? `/${slug}` : ""}` || "/";
+}
+export function parsePath(pathname) {
+  const parts = pathname.replace(/\/+$/, "").split("/").filter(Boolean);
+  let lang = "it";
+  if (["en", "de", "fr"].includes(parts[0])) lang = parts.shift();
+  if (parts.length === 0) return { lang, page: "home" };
+  if (parts.length === 1) for (const p of PAGES) if (SLUGS[p][lang] === parts[0]) return { lang, page: p };
+  return { lang, page: "notfound" };
+}

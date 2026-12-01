@@ -1,0 +1,105 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.creaxionagency.it"
+        }
+      ],
+      "destination": "https://creaxionagency.it/$1",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/shop",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/de/shop",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/condizioni-di-vendita",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/terms-of-sale",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/de/verkaufsbedingungen",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/clienti",
+      "destination": "/progetti",
+      "permanent": true
+    },
+    {
+      "source": "/en/clients",
+      "destination": "/en/projects",
+      "permanent": true
+    },
+    {
+      "source": "/de/kunden",
+      "destination": "/de/projekte",
+      "permanent": true
+    },
+    {
+      "source": "/processo",
+      "destination": "/agenzia",
+      "permanent": true
+    },
+    {
+      "source": "/en/process",
+      "destination": "/en/agency",
+      "permanent": true
+    },
+    {
+      "source": "/de/ablauf",
+      "destination": "/de/agentur",
+      "permanent": true
+    }
+  ]
+}
