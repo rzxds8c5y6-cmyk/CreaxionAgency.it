@@ -3,7 +3,8 @@ export const SITE = "https://creaxionagency.it";
 export const LANGS = ["it", "en", "de", "fr"];
 import { COMMERCIAL, COMMERCIAL_KEYS } from "./commercial.js";
 import { FAIRS, FAIR_KEYS } from "./fairs.js";
-export const PAGES = ["home", "agenzia", "servizi", "eventi", "progetti", "contatti", "privacy", "stand", ...COMMERCIAL_KEYS, ...FAIR_KEYS];
+import { MARKETS, MARKET_KEYS } from "./markets.js";
+export const PAGES = ["home", "agenzia", "servizi", "eventi", "progetti", "contatti", "privacy", "stand", ...COMMERCIAL_KEYS, ...FAIR_KEYS, ...MARKET_KEYS];
 export const SLUGS = {
   home:       { it: "", en: "", de: "", fr: "" },
   agenzia:    { it: "agenzia", en: "agency", de: "agentur", fr: "agence" },
@@ -15,6 +16,7 @@ export const SLUGS = {
   stand:      {"it":"stand-fieristici","en":"exhibition-stands","de":"messestaende","fr":"stands-exposition"},
   ...Object.fromEntries(COMMERCIAL_KEYS.map(key => [key, Object.fromEntries(LANGS.map(lang => [lang, COMMERCIAL[key][lang].slug]))])),
   ...Object.fromEntries(FAIR_KEYS.map(key => [key, Object.fromEntries(LANGS.map(lang => [lang, (lang==="it"?"stand-":lang==="en"?"exhibition-stand-":lang==="de"?"messestand-":"stand-")+FAIRS[key].slug]))])),
+  ...Object.fromEntries(MARKET_KEYS.map(key => [key, Object.fromEntries(LANGS.map(lang => [lang, MARKETS[key][lang].slug]))])),
 };
 export function pathFor(page, lang = "it") {
   const slug = SLUGS[page]?.[lang] ?? "";
