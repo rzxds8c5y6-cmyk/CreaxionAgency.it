@@ -8,17 +8,18 @@ Tel: 331 783 9690`],
 
 Dati tecnici: indirizzo IP e dati di navigazione sono trattati dai fornitori tecnici (hosting) per il funzionamento e la sicurezza del sito.
 
-Statistiche di visita: usiamo Vercel Web Analytics per misurare in forma aggregata le visite al sito (pagine visualizzate, paese di provenienza, tipo di dispositivo e di browser). Non usa cookie e non permette di identificare le singole persone.`],
+Statistiche facoltative: con il tuo consenso usiamo Google Analytics 4 per misurare visite, pagine consultate, provenienza, informazioni sul dispositivo e sul browser e interazioni commerciali (clic sui contatti e invio riuscito del modulo). Possono essere trattati identificativi online e dati tecnici di connessione. Non inviamo a Google i dati inseriti nel modulo di contatto, né utilizziamo il tag per la personalizzazione pubblicitaria.`],
   ["3. Finalità e base giuridica", `• Rispondere alle richieste di contatto: consenso e misure precontrattuali (Art. 6, par. 1, lett. a e b GDPR).
 - Adempiere agli obblighi fiscali e contabili, come la fattura elettronica: obbligo di legge (Art. 6, par. 1, lett. c GDPR).
 - Sicurezza del sito e prevenzione delle frodi: legittimo interesse (Art. 6, par. 1, lett. f GDPR).
-- Misurare in forma aggregata le visite al sito per migliorarlo: legittimo interesse (Art. 6, par. 1, lett. f GDPR).
+- Misurare visite e interazioni commerciali tramite Google Analytics: consenso (Art. 6, par. 1, lett. a GDPR), revocabile in qualsiasi momento senza pregiudicare la liceità del trattamento precedente.
 
 Non utilizziamo i dati per finalità di marketing senza il tuo consenso esplicito.`],
   ["4. Conservazione dei dati", `• Richieste di contatto: per il tempo necessario a rispondere e comunque non oltre 24 mesi dall'ultima interazione.
 - Documenti fiscali: 10 anni, come previsto dalla legge.`],
   ["5. Destinatari dei dati", `I dati possono essere comunicati ai seguenti soggetti, che trattano i dati per nostro conto o come autonomi titolari:
-- Vercel, per l'hosting del sito e per le statistiche di visita in forma aggregata;
+- Vercel, per l'hosting del sito;
+- Google, per il servizio facoltativo Google Analytics 4 (informazioni: https://policies.google.com/privacy e https://policies.google.com/technologies/partner-sites);
 - Formspree, per la gestione del form di contatto;
 - commercialista e consulenti, per gli adempimenti fiscali;
 - Agenzia delle Entrate e Sistema di Interscambio, per la fatturazione elettronica.
@@ -34,7 +35,7 @@ I dati non vengono ceduti a terzi per finalità commerciali.`],
 - presentare reclamo all'autorità di controllo (Garante Privacy - www.garanteprivacy.it).
 
 Per esercitare i tuoi diritti scrivi a: info@creaxionagency.it`],
-  ["8. Cookie e archiviazione locale", "Questo sito utilizza esclusivamente cookie tecnici necessari al funzionamento (i caratteri tipografici sono ospitati direttamente sul nostro sito). Non utilizziamo cookie di profilazione o di tracciamento di terze parti."],
+  ["8. Cookie e archiviazione locale", "Usiamo archiviazione locale necessaria per ricordare lingua e scelta sui cookie. Google Analytics è facoltativo e il relativo tag viene caricato solo dopo il consenso alle statistiche. Può usare cookie come _ga e _ga_* per distinguere visitatori e sessioni. Puoi accettare o rifiutare con pari facilità e revocare la scelta dal link Preferenze cookie nel footer. Alla revoca interrompiamo il tracciamento e tentiamo di rimuovere i cookie Analytics accessibili dal sito. Non usiamo Google Analytics per la personalizzazione pubblicitaria."],
   ["9. Aggiornamenti", "Questa informativa può essere aggiornata in qualsiasi momento. La versione aggiornata sarà pubblicata su questa pagina con la relativa data di revisione."],
 ];
 
@@ -52,7 +53,7 @@ export function PrivacyPolicy() {
           </div>
         ))}
 
-        <p className="mt-8 text-xs text-white/35">Ultimo aggiornamento: Novembre 2026</p>
+        <p className="mt-8 text-xs text-white/35">Ultimo aggiornamento: Dicembre 2026</p>
       </section>
     </div>
   );

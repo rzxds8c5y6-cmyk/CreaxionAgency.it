@@ -158,24 +158,20 @@ const TextType = ({
   useEffect(() => {
     if (!startOnVisible || !containerRef.current) return;
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        setIsVisible(true);
-        observer.disconnect();
-      },
-      { threshold: 0.1 }
-    );
-
+    let intersecting = false;
+    const update = () => setIsVisible(intersecting && !document.hidden);
+    if (!('IntersectionObserver' in window)) { intersecting = true; update(); return; }
+    const observer = new IntersectionObserver(([entry]) => { intersecting = entry.isIntersecting; update(); }, { threshold: 0.1 });
     observer.observe(containerRef.current);
-    return () => observer.disconnect();
+    document.addEventListener('visibilitychange', update);
+    return () => { observer.disconnect(); document.removeEventListener('visibilitychange', update); };
   }, [startOnVisible]);
 
   useEffect(() => {
     const blink = blinkRef.current;
     if (!showCursor || !blink) return;
     gsap.set(blink, { opacity: 1 });
-    if (reduceMotion || cursorBlinkDuration <= 0) return;
+    if (!isVisible || reduceMotion || cursorBlinkDuration <= 0) return;
 
     const hold = cursorBlinkDuration * 0.7;
     const fade = cursorBlinkDuration * 0.45;
@@ -191,7 +187,7 @@ const TextType = ({
       gsap.killTweensOf(blink);
       blinkTimeline.current = null;
     };
-  }, [showCursor, cursorBlinkDuration, reduceMotion]);
+  }, [showCursor, cursorBlinkDuration, reduceMotion, isVisible]);
 
   useIsomorphicLayoutEffect(() => {
     caretPosition.current = null;

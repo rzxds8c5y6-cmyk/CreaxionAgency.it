@@ -8,7 +8,12 @@ export function Header({ page, setPage, onSwitchLang }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const h = () => setScrolled(window.scrollY > 20);
+    let current = window.scrollY > 20;
+    setScrolled(current);
+    const h = () => {
+      const next = window.scrollY > 20;
+      if (current !== next) { current = next; setScrolled(next); }
+    };
     window.addEventListener("scroll", h, { passive: true });
     return () => window.removeEventListener("scroll", h);
   }, []);

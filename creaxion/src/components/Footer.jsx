@@ -5,7 +5,15 @@ import { pages } from "../data.js";
 
 // ─── FOOTER ──────────────────────────────────────────────────────────────────────
 
-export function Footer({ page, setPage, onSwitchLang }) {
+const COOKIE_COPY = {
+  it: { title: "Preferenze cookie", text: "Usiamo strumenti necessari al funzionamento del sito. Solo con il tuo consenso utilizziamo Google Analytics per misurare visite e interazioni. Puoi rifiutare o modificare la scelta in qualsiasi momento.", reject: "Rifiuta statistiche", accept: "Accetta statistiche", settings: "Preferenze cookie" },
+  en: { title: "Cookie preferences", text: "We use tools necessary for the website to work. Only with your consent do we use Google Analytics to measure visits and interactions. You can decline or change your choice at any time.", reject: "Decline analytics", accept: "Accept analytics", settings: "Cookie preferences" },
+  de: { title: "Cookie-Einstellungen", text: "Wir verwenden technisch notwendige Funktionen. Nur mit Ihrer Einwilligung nutzen wir Google Analytics zur Messung von Besuchen und Interaktionen. Sie können ablehnen oder Ihre Auswahl jederzeit ändern.", reject: "Statistik ablehnen", accept: "Statistik akzeptieren", settings: "Cookie-Einstellungen" },
+  fr: { title: "Préférences de cookies", text: "Nous utilisons les outils nécessaires au fonctionnement du site. Uniquement avec votre consentement, nous utilisons Google Analytics pour mesurer les visites et interactions. Vous pouvez refuser ou modifier votre choix à tout moment.", reject: "Refuser les statistiques", accept: "Accepter les statistiques", settings: "Préférences de cookies" }
+};
+const cookieCopy = () => COOKIE_COPY[getLang()] || COOKIE_COPY.it;
+
+export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
   const year = new Date().getFullYear();
   return (
     <footer className="border-t border-white/10">
@@ -53,8 +61,9 @@ export function Footer({ page, setPage, onSwitchLang }) {
       <div className="border-t border-white/10 py-5">
         <Container className="flex flex-col gap-2 text-xs text-white/30 sm:flex-row sm:justify-between sm:items-center">
           <span>© {year}{" "}{tr("CreaXion Agency di Schweizer Ennio Federico. Tutti i diritti riservati.")}</span>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-4">
             <NavLink page="privacy" onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{tr("Privacy Policy")}</NavLink>
+            <button type="button" onClick={onOpenCookies} className="hover:text-cyan-400 transition-colors">{cookieCopy().settings}</button>
             <LangSwitch page={page} onSwitch={onSwitchLang} />
             <span>{tr("P.IVA 18247171004")}</span>
           </div>
@@ -66,27 +75,25 @@ export function Footer({ page, setPage, onSwitchLang }) {
 
 // ─── COOKIE BANNER ────────────────────────────────────────────────────────────────
 
-export function CookieBanner({ onAccept, onShowPrivacy }) {
+export function CookieBanner({ onChoose, onShowPrivacy }) {
+  const copy = cookieCopy();
+  const buttonClass = "rounded-full border border-cyan-400/70 px-5 py-2.5 text-sm font-semibold text-cyan-300 hover:bg-cyan-400/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300 transition-colors";
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 p-4 md:p-6">
-      <div className="mx-auto max-w-4xl rounded-2xl border border-white/15 bg-black/90 backdrop-blur-xl p-5 shadow-2xl shadow-black/50">
+    <section aria-label={copy.title} className="fixed bottom-0 left-0 right-0 z-50 p-4 md:p-6">
+      <div className="mx-auto max-w-4xl rounded-2xl border border-white/15 bg-black/95 backdrop-blur-xl p-5 shadow-2xl shadow-black/50">
         <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <div className="flex-1">
-            <p className="text-sm font-semibold mb-1">{tr("🍪 Questo sito usa cookie tecnici")}</p>
-            <p className="text-xs leading-relaxed text-white/55">{tr(
-              "Utilizziamo cookie tecnici necessari al funzionamento del sito. Non usiamo cookie di profilazione. Continuando accetti l'uso di questi cookie."
-            )}{" "}
-              <button onClick={onShowPrivacy} className="text-cyan-400 hover:underline">{tr("Leggi la Privacy Policy")}</button>
+            <h2 className="text-sm font-semibold mb-1">{copy.title}</h2>
+            <p className="text-sm leading-relaxed text-white/70">{copy.text}{" "}
+              <button type="button" onClick={onShowPrivacy} className="text-cyan-400 underline">{tr("Leggi la Privacy Policy")}</button>
             </p>
           </div>
-          <div className="flex gap-3 shrink-0">
-            <button
-              onClick={onAccept}
-              className="rounded-full bg-cyan-400 px-5 py-2.5 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors"
-            >{tr("Accetta")}</button>
+          <div className="flex flex-wrap gap-2 shrink-0">
+            <button type="button" onClick={() => onChoose(false)} className={buttonClass}>{copy.reject}</button>
+            <button type="button" onClick={() => onChoose(true)} className={buttonClass}>{copy.accept}</button>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

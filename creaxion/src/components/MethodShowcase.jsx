@@ -21,6 +21,14 @@ function Emblem({ active, onSelect }) {
   const list = phases();
   const cur = list[active];
   const still = reduceMotion();
+  const [visible, setVisible] = useState(false);
+  useEffect(() => {
+    if (still) return;
+    if (!("IntersectionObserver" in window)) { setVisible(true); return; }
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(root.current);
+    return () => observer.disconnect();
+  }, [still]);
 
   useLayoutEffect(() => {
     if (still) return;
@@ -34,8 +42,10 @@ function Emblem({ active, onSelect }) {
         .from(".emb-x", { scale: 0.4, rotationY: -140, opacity: 0, duration: 1.4, ease: "back.out(1.3)" }, 0.2)
         .from(".emb-node", { scale: 0, duration: 0.5, stagger: 0.15, transformOrigin: "50% 50%" }, 1.0)
         .fromTo(".emb-label", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.15, clearProps: "opacity,transform" }, 1.1);
-      gsap.to(".emb-float", { y: -14, rotation: 1.8, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1 });
+      gsap.to(".emb-float", { y: -14, rotation: 1.8, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1,
+        scrollTrigger: { trigger: el, start: "top bottom", end: "bottom top", toggleActions: "play pause resume pause" } });
       // inclinazione 3D che segue il mouse
+      if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
       const rx = gsap.quickTo(".emb-tilt", "rotationX", { duration: 0.8, ease: "power3" });
       const ry = gsap.quickTo(".emb-tilt", "rotationY", { duration: 0.8, ease: "power3" });
       const move = (e) => {
@@ -54,13 +64,14 @@ function Emblem({ active, onSelect }) {
   // a ogni cambio di fase la X "pulsa"
   useEffect(() => {
     if (first.current) { first.current = false; return; }
-    if (still || !root.current) return;
-    gsap.fromTo(root.current.querySelector(".emb-pulse"), { scale: 1 }, { scale: 1.08, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.out" });
-  }, [active, still]);
+    if (still || !visible || !root.current) return;
+    const pulse = gsap.fromTo(root.current.querySelector(".emb-pulse"), { scale: 1 }, { scale: 1.08, duration: 0.35, yoyo: true, repeat: 1, ease: "power2.out" });
+    return () => pulse.kill();
+  }, [active, still, visible]);
 
   return (
     <div ref={root} role="group" aria-label={tr("Il metodo CreaXion: think, create, convert")}
-      className="relative mx-auto mb-20 aspect-square w-full max-w-[34rem] select-none">
+      className={`relative mx-auto mb-20 aspect-square w-full max-w-[34rem] select-none ${visible ? "" : "emblem-offscreen"}`}>
       <div aria-hidden="true" className="emb-frame absolute inset-[1%] rounded-[2.5rem] border border-white/10 [background-image:linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] [background-size:34px_34px]" />
       <div aria-hidden="true" className="emb-frame absolute inset-[11%] rounded-[2rem] border border-white/[0.07]" />
       <div aria-hidden="true" className="absolute inset-[14%] rounded-full bg-[radial-gradient(circle,rgba(34,211,238,0.38),transparent_65%)] blur-2xl transition-opacity duration-700" style={{ opacity: active === 1 ? 0 : 1 }} />
@@ -88,7 +99,7 @@ function Emblem({ active, onSelect }) {
             </g>
           );
         })}
-        {!still && [["9s", "#22d3ee", 0], ["13s", "#e879f9", -4], ["17s", "#ffffff", -9]].map(([dur, c, begin]) => (
+        {!still && visible && [["9s", "#22d3ee", 0], ["13s", "#e879f9", -4], ["17s", "#ffffff", -9]].map(([dur, c, begin]) => (
           <circle key={dur} r="3" fill={c} style={{ filter: `drop-shadow(0 0 5px ${c})` }}>
             <animateMotion dur={dur} begin={`${begin}s`} repeatCount="indefinite" path={orbit(RING)} />
           </circle>
@@ -99,7 +110,7 @@ function Emblem({ active, onSelect }) {
         <div className="emb-tilt w-[38%]">
           <div className="emb-float">
             <div className="emb-x">
-              <img src="/logo-x.png" alt="" aria-hidden="true" width="400" height="436" className="emb-pulse h-auto w-full"
+              <img src="/logo-x.png" alt="" aria-hidden="true" width="400" height="436" loading="lazy" decoding="async" className="emb-pulse h-auto w-full"
                 style={{ filter: `drop-shadow(0 0 30px ${active === 1 ? "rgba(217,70,239,0.6)" : "rgba(34,211,238,0.55)"})`, transition: "filter .7s" }} />
             </div>
           </div>
@@ -168,7 +179,7 @@ export function MethodShowcase() {
   const autoplay = !reduceMotion() && !paused && inView;
   useEffect(() => {
     if (reduceMotion() || paused || !inView) return;
-    const id = setInterval(() => setActive((a) => (a + 1) % 3), 3400);
+    const id = setInterval(() => { if (!document.hidden) setActive((a) => (a + 1) % 3); }, 3400);
     return () => clearInterval(id);
   }, [paused, inView, active]);
 

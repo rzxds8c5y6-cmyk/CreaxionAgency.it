@@ -112,7 +112,7 @@ export function BrandMarquee() {
     title: name,
     node: (
       <span className="flex h-14 w-36 items-center justify-center rounded-xl bg-white p-2">
-        <img src={logo} alt={name} className="h-full w-full object-contain" />
+        <img src={logo} alt={name} decoding="async" className="h-full w-full object-contain" />
       </span>
     ),
   }));
@@ -206,7 +206,7 @@ export function ClientsGrid() {
       {clients.map(([name, logo]) => (
         <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
-            <img src={logo} alt="" loading="lazy" className="h-full w-full object-contain" />
+            <img src={logo} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
           <div className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
         </article>
@@ -234,6 +234,7 @@ export function FoundersSection() {
               <img
                 src={f.photo}
                 alt={f.name}
+                loading="lazy" decoding="async"
                 className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
