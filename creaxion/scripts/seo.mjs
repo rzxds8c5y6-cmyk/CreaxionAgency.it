@@ -7,6 +7,7 @@ import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
 import { EXHIBITION } from "../src/exhibition.js";
 import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
+import { FAIRS, FAIR_KEYS } from "../src/fairs.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -43,6 +44,7 @@ function block(page, lang) {
   );
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
   if (COMMERCIAL[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:COMMERCIAL[page][lang].title,description:COMMERCIAL[page][lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
+  if (FAIRS[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:title,description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (page === "stand") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:EXHIBITION[lang].title,description:EXHIBITION[lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:["Italy","Europe"]})}</script>`);
   return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
 }
@@ -88,5 +90,9 @@ for (const lang of LANGS) for (const page of PAGES) {
 for (const lang of LANGS) {
   const html = fs.readFileSync(path.join(dist, pathFor("servizi",lang), "index.html"), "utf8");
   for (const key of COMMERCIAL_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing service link " + key + "/" + lang);
+}
+for (const lang of LANGS) {
+  const html = fs.readFileSync(path.join(dist, pathFor("stand",lang), "index.html"), "utf8");
+  for (const key of FAIR_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing fair link " + key + "/" + lang);
 }
 console.log("SEO checks passed: " + seen.size + " unique routes, canonical, hreflang, content and internal links.");

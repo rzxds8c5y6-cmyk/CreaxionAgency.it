@@ -1,6 +1,7 @@
 import { SITE, LANGS, pathFor } from "./routes.js";
 import { EXHIBITION } from "./exhibition.js";
 import { COMMERCIAL } from "./commercial.js";
+import { FAIRS, fairSeo } from "./fairs.js";
 // [titolo, descrizione] per pagina e lingua
 export const META = {
   it: {
@@ -46,6 +47,7 @@ export const META = {
 };
 export const HOME_TITLE = (lang) => META[lang].home[0];
 export function seoFor(page, lang) {
+  if (FAIRS[page]) { const s = fairSeo(page,lang); return { title:s.title+" — CreaXion Agency", description:s.description }; }
   const [t, d] = page === "stand" ? [EXHIBITION[lang].title, EXHIBITION[lang].description] : COMMERCIAL[page] ? [COMMERCIAL[page][lang].title, COMMERCIAL[page][lang].description] : (META[lang][page] ?? META[lang].notfound);
   return { title: page === "home" ? t : `${t} — CreaXion Agency`, description: d };
 }

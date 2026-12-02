@@ -1,5 +1,6 @@
 import { getLang, tr } from "../i18n.js";
 import { EXHIBITION } from "../exhibition.js";
+import { FairDirectory } from "./Fair.jsx";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 
 export function ExhibitionPage({ setPage }) {
@@ -34,6 +35,7 @@ export function ExhibitionPage({ setPage }) {
         <SectionTitle title={c.faqTitle} />
         <div className="mt-10 grid gap-6 lg:grid-cols-3">{c.faq.map(([q,a]) => <article key={q} className="rounded-3xl border border-white/10 bg-white/[0.03] p-8"><h3 className="text-xl font-bold">{q}</h3><p className="mt-4 leading-7 text-white/60">{a}</p></article>)}</div>
       </section>
+      <FairDirectory setPage={setPage} />
       <section className="py-20">
         <div className="flex flex-wrap items-center gap-5">
           <NavLink page="contatti" onNavigate={setPage} className="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors">{c.cta}<Icon name="arrow" size={16} /></NavLink>
