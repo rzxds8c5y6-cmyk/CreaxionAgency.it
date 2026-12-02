@@ -2,15 +2,16 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, reduceMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
 import { ThinkCreateConvert } from "./sections.jsx";
+import { processSteps } from "../data.js";
 
 const RING = 150; // raggio dell'anello su cui stanno i tre punti (spazio SVG 400x400)
 const CIRC = 2 * Math.PI * RING;
 const orbit = (r) => `M${200 - r},200 a${r},${r} 0 1,0 ${2 * r},0 a${r},${r} 0 1,0 ${-2 * r},0`;
 
 const phases = () => [
-  { word: "think.",   color: "#22d3ee", angle: 215, desc: tr("Strategia su misura."),  wrap: "absolute left-0 top-[2%]", align: "text-left" },
-  { word: "create.",  color: "#e879f9", angle: 325, desc: tr("Identità e contenuti."), wrap: "absolute right-0 top-[2%]", align: "text-right" },
-  { word: "convert.", color: "#22d3ee", angle: 90,  desc: tr("Risultati concreti."),   wrap: "absolute inset-x-0 -bottom-14 flex justify-center", align: "text-center" },
+  { word: "think.",   color: "#22d3ee", angle: 215, desc: tr("Strategia su misura."),  label: "absolute bottom-4 -left-2 text-left",  chips: [tr("Analisi e posizionamento"), tr("Brand strategy")] },
+  { word: "create.",  color: "#e879f9", angle: 325, desc: tr("Identità e contenuti."), label: "absolute bottom-4 -right-2 text-right", chips: [tr("Identità visiva"), tr("Content marketing"), tr("Campagne ADV")] },
+  { word: "convert.", color: "#22d3ee", angle: 90,  desc: tr("Risultati concreti."),   label: "absolute top-4 -left-14 w-28 text-center", chips: [tr("Lead generation"), tr("Funnel e automazioni"), tr("Analisi e ottimizzazione")] },
 ];
 const point = (deg) => [200 + RING * Math.cos((deg * Math.PI) / 180), 200 + RING * Math.sin((deg * Math.PI) / 180)];
 
@@ -32,7 +33,7 @@ function Emblem({ active, onSelect }) {
         .from(".emb-link", { opacity: 0, duration: 0.8, stagger: 0.12 }, 0.6)
         .from(".emb-x", { scale: 0.4, rotationY: -140, opacity: 0, duration: 1.4, ease: "back.out(1.3)" }, 0.2)
         .from(".emb-node", { scale: 0, duration: 0.5, stagger: 0.15, transformOrigin: "50% 50%" }, 1.0)
-        .from(".emb-label", { y: 18, opacity: 0, duration: 0.7, stagger: 0.15 }, 1.1);
+        .fromTo(".emb-label", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.15, clearProps: "opacity,transform" }, 1.1);
       gsap.to(".emb-float", { y: -14, rotation: 1.8, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1 });
       // inclinazione 3D che segue il mouse
       const rx = gsap.quickTo(".emb-tilt", "rotationX", { duration: 0.8, ease: "power3" });
@@ -76,9 +77,10 @@ function Emblem({ active, onSelect }) {
           const [x, y] = point(p.angle);
           const on = active === i;
           return (
-            <g key={p.word}>
+            <g key={p.word} style={{ cursor: "pointer" }} onMouseEnter={() => onSelect(i)} onClick={() => onSelect(i)}>
               <line className={`emb-link ${on ? "emb-link-active" : ""}`} x1="200" y1="200" x2={x} y2={y} stroke={p.color}
                 strokeWidth={on ? 2 : 1} strokeOpacity={on ? 0.95 : 0.25} strokeDasharray="4 6" style={{ transition: "stroke-opacity .5s, stroke-width .5s" }} />
+              <circle cx={x} cy={y} r="28" fill="transparent" />
               <g className="emb-node">
                 {on && <circle className="emb-ping" cx={x} cy={y} r="8" fill="none" stroke={p.color} strokeWidth="1.5" />}
                 <circle cx={x} cy={y} r={on ? 10 : 6} fill={p.color} style={{ transition: "r .5s", filter: `drop-shadow(0 0 ${on ? 10 : 3}px ${p.color})` }} />
@@ -93,7 +95,7 @@ function Emblem({ active, onSelect }) {
         ))}
       </svg>
 
-      <div className="absolute inset-0 grid place-items-center">
+      <div className="pointer-events-none absolute inset-0 grid place-items-center">
         <div className="emb-tilt w-[38%]">
           <div className="emb-float">
             <div className="emb-x">
@@ -104,16 +106,47 @@ function Emblem({ active, onSelect }) {
         </div>
       </div>
 
-      {list.map((p, i) => (
-        <div key={p.word} className={p.wrap}>
-          <button type="button" aria-pressed={active === i} onClick={() => onSelect(i)} onMouseEnter={() => onSelect(i)} onFocus={() => onSelect(i)}
-            className={`emb-label z-10 max-w-[11rem] rounded-xl p-2 ${p.align} transition-opacity duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${active === i ? "opacity-100" : "opacity-55 hover:opacity-90"}`}>
-            <span className="block text-xl font-bold sm:text-2xl" style={{ color: p.color }}>{p.word}</span>
-            <span className="block text-sm text-white/65">{p.desc}</span>
-            <span className="mt-1.5 block h-0.5 rounded-full transition-all duration-500" style={{ background: p.color, width: active === i ? "100%" : "0%" }} />
-          </button>
+      {list.map((p, i) => {
+        const [x, y] = point(p.angle);
+        return (
+          <div key={p.word} className="pointer-events-none absolute" style={{ left: `${x / 4}%`, top: `${y / 4}%` }}>
+            <button type="button" aria-pressed={active === i} onClick={() => onSelect(i)} onMouseEnter={() => onSelect(i)} onFocus={() => onSelect(i)}
+              className={`emb-label pointer-events-auto z-10 rounded-xl p-1.5 transition-opacity duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${p.label} ${active === i ? "opacity-100" : "opacity-60 hover:opacity-100"}`}>
+              <span className="block whitespace-nowrap text-xl font-bold sm:text-2xl" style={{ color: p.color }}>{p.word}</span>
+              <span className="block whitespace-nowrap text-xs text-white/70 sm:text-sm">{p.desc}</span>
+            </button>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+// Descrizione completa della fase attiva, con le attività comprese e il tempo che manca al cambio
+function Caption({ active, onSelect, paused, autoplay, steps }) {
+  const list = phases();
+  const cur = list[active];
+  return (
+    <div className="mx-auto -mt-6 mb-4 max-w-xl text-center" aria-live={paused ? "polite" : "off"}>
+      <div key={active} className="emb-caption">
+        <p className="text-3xl font-bold" style={{ color: cur.color }}>{cur.word}</p>
+        <p className="mt-3 text-lg leading-8 text-white/75">{steps[active][2]}</p>
+        <div className="mt-4 flex flex-wrap justify-center gap-2">
+          {cur.chips.map((c) => (
+            <span key={c} className="rounded-full border px-3 py-1 text-xs text-white/80" style={{ borderColor: `${cur.color}66`, background: `${cur.color}14` }}>{c}</span>
+          ))}
         </div>
-      ))}
+      </div>
+      <div className="mx-auto mt-6 flex w-44 gap-2" aria-hidden="true">
+        {list.map((p, i) => (
+          <button key={p.word} type="button" tabIndex={-1} onClick={() => onSelect(i)} className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/15">
+            {active === i && (
+              <span key={`${active}-${autoplay}`} className="block h-full rounded-full"
+                style={{ background: p.color, width: "100%", animation: autoplay ? "embfill 3.4s linear forwards" : "none" }} />
+            )}
+          </button>
+        ))}
+      </div>
     </div>
   );
 }
@@ -132,6 +165,7 @@ export function MethodShowcase() {
     return () => io.disconnect();
   }, []);
 
+  const autoplay = !reduceMotion() && !paused && inView;
   useEffect(() => {
     if (reduceMotion() || paused || !inView) return;
     const id = setInterval(() => setActive((a) => (a + 1) % 3), 3400);
@@ -141,6 +175,7 @@ export function MethodShowcase() {
   return (
     <div ref={wrap} className="mt-14" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>
       <Emblem active={active} onSelect={setActive} />
+      <Caption active={active} onSelect={setActive} paused={paused} autoplay={autoplay} steps={processSteps()} />
       <ThinkCreateConvert active={active} onSelect={setActive} />
     </div>
   );
