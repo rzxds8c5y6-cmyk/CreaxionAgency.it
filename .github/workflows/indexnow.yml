@@ -1,0 +1,52 @@
+name: IndexNow production
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'creaxion/**'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Find last successful notification baseline
+        id: baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INITIAL_BASELINE: e4a7498732a898fd671bd49116b4a28685f57689
+        shell: bash
+        run: |
+          set -euo pipefail
+          previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/indexnow.yml/runs?branch=main&status=success&per_page=100" --jq '.workflow_runs | map(.head_sha) | .[0] // empty')
+          baseline="${previous:-$INITIAL_BASELINE}"
+          [[ "$baseline" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$baseline" "$GITHUB_SHA"
+          echo "sha=$baseline" >> "$GITHUB_OUTPUT"
+      - name: Build previous content for comparison
+        env:
+          BASELINE: ${{ steps.baseline.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git worktree add --detach "$RUNNER_TEMP/indexnow-previous" "$BASELINE"
+          (cd "$RUNNER_TEMP/indexnow-previous/creaxion" && npm ci && npm run build)
+          cd creaxion
+          node scripts/indexnow.mjs manifest "$RUNNER_TEMP/indexnow-previous/creaxion/dist" "$BASELINE" "$RUNNER_TEMP/indexnow-before.json"
+      - name: Wait for verified production revision and notify changed URLs
+        working-directory: creaxion
+        run: node scripts/indexnow.mjs submit "$RUNNER_TEMP/indexnow-before.json" "$GITHUB_SHA"
