@@ -82,7 +82,6 @@ const SplitText = ({
   const onCompleteRef = useRef(onLetterAnimationComplete);
   const liveRef = useRef({ trigger, hoverEffect, accentColor });
   const [fontsLoaded, setFontsLoaded] = useState(fontsAreLoaded);
-  const [ready, setReady] = useState(false);
 
   useIsoLayoutEffect(() => {
     onCompleteRef.current = onLetterAnimationComplete;
@@ -104,7 +103,6 @@ const SplitText = ({
     () => {
       const el = ref.current;
       if (!el || !text || !fontsLoaded) return;
-      el.getBoundingClientRect();
       if (!fontsAreLoaded()) {
         setFontsLoaded(false);
         return;
@@ -117,7 +115,7 @@ const SplitText = ({
       };
 
       if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
-        setReady(true);
+
         finish();
         return;
       }
@@ -351,7 +349,7 @@ const SplitText = ({
           return intro;
         }
       });
-      setReady(true);
+
       if (revealed) queue();
 
       el.addEventListener('pointerenter', onEnter);
@@ -412,8 +410,7 @@ const SplitText = ({
       style={{
         textAlign,
         wordWrap: 'break-word',
-        color,
-        visibility: ready ? undefined : 'hidden'
+        color
       }}
     >
       {text}

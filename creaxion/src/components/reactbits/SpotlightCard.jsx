@@ -190,13 +190,14 @@ const SpotlightCard = ({
     };
 
     const wake = () => {
-      if (raf || !alive) return;
+      if (raf || !alive || !state.visible) return;
       last = performance.now();
       raf = requestAnimationFrame(tick);
     };
     wakeRef.current = wake;
 
     const onMove = event => {
+      if (!state.visible) return;
       pointer.x = event.clientX;
       pointer.y = event.clientY;
       pointer.active = true;
@@ -237,6 +238,11 @@ const SpotlightCard = ({
     const observer = new IntersectionObserver(entries => {
       state.visible = entries.some(entry => entry.isIntersecting);
       if (state.visible) wake();
+      else {
+        cancelAnimationFrame(raf); raf = 0;
+        pointer.active = false; state.pressed = false; state.presence = 0; state.flare = 0;
+        light.style.opacity = "0"; edge.style.opacity = "0"; noise.style.opacity = "0";
+      }
     });
     observer.observe(root);
     window.addEventListener('pointermove', onMove);

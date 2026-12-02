@@ -8,14 +8,19 @@ export function Header({ page, setPage, onSwitchLang }) {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const h = () => setScrolled(window.scrollY > 20);
+    let current = window.scrollY > 20;
+    setScrolled(current);
+    const h = () => {
+      const next = window.scrollY > 20;
+      if (current !== next) { current = next; setScrolled(next); }
+    };
     window.addEventListener("scroll", h, { passive: true });
     return () => window.removeEventListener("scroll", h);
   }, []);
   useEffect(() => { setOpen(false); }, [page]);
 
   return (
-    <header className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-white/10 bg-black/85 shadow-2xl shadow-black/50 md:backdrop-blur-xl" : "border-b border-transparent bg-black/70 md:bg-transparent md:backdrop-blur-sm"}`}>
+    <header className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-white/10 bg-black/85 shadow-2xl shadow-black/50 backdrop-blur-xl" : "border-b border-transparent bg-transparent backdrop-blur-sm"}`}>
       <Container className="flex items-center justify-between py-4">
         <Logo size="md" href={pathFor("home", getLang())} onClick={() => setPage("home")} />
         <nav className="hidden items-center gap-4 text-[13px] font-medium lg:flex xl:gap-7 xl:text-sm" aria-label={tr("Navigazione principale")}>
@@ -36,7 +41,7 @@ export function Header({ page, setPage, onSwitchLang }) {
         </div>
       </Container>
       {open && (
-        <div className="border-t border-white/10 bg-black/95 lg:hidden">
+        <div className="border-t border-white/10 bg-black/95 backdrop-blur-xl lg:hidden">
           <Container className="flex flex-col gap-1 py-4">
             {pages().map(([key, label]) => (
               <NavLink key={key} page={key} onNavigate={setPage} aria-current={page === key ? "page" : undefined}

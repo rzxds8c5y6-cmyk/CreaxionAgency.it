@@ -8,14 +8,12 @@ export { gsap, ScrollTrigger };
 export const reduceMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-export const lightMotion = () => reduceMotion() || (typeof window !== "undefined" && window.matchMedia("(pointer: coarse), (hover: none), (max-width: 767px)").matches);
-
 let lenis = null;
 let refreshFrame = 0;
 
 // Scroll fluido (Lenis) sincronizzato con GSAP ScrollTrigger
 export function startSmoothScroll() {
-  if (lightMotion()) return () => {};
+  if (reduceMotion() || window.matchMedia('(pointer: coarse) and (hover: none)').matches) return () => {};
   lenis = new Lenis({ lerp: 0.1 });
   lenis.on("scroll", ScrollTrigger.update);
   const tick = (t) => lenis.raf(t * 1000);

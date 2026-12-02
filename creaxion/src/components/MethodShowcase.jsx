@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { gsap, reduceMotion, lightMotion } from "../lib/smooth.js";
+import { gsap, reduceMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
 import { ThinkCreateConvert } from "./sections.jsx";
 import { processSteps } from "../data.js";
@@ -20,7 +20,7 @@ function Emblem({ active, onSelect }) {
   const first = useRef(true);
   const list = phases();
   const cur = list[active];
-  const still = lightMotion();
+  const still = reduceMotion();
   const [visible, setVisible] = useState(false);
   useEffect(() => {
     if (still) return;
@@ -42,9 +42,10 @@ function Emblem({ active, onSelect }) {
         .from(".emb-x", { scale: 0.4, rotationY: -140, opacity: 0, duration: 1.4, ease: "back.out(1.3)" }, 0.2)
         .from(".emb-node", { scale: 0, duration: 0.5, stagger: 0.15, transformOrigin: "50% 50%" }, 1.0)
         .fromTo(".emb-label", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.15, clearProps: "opacity,transform" }, 1.1);
-      gsap.to(".emb-float", { y: -10, rotation: 1.2, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1,
+      gsap.to(".emb-float", { y: -14, rotation: 1.8, duration: 3.2, ease: "sine.inOut", yoyo: true, repeat: -1,
         scrollTrigger: { trigger: el, start: "top bottom", end: "bottom top", toggleActions: "play pause resume pause" } });
       // inclinazione 3D che segue il mouse
+      if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
       const rx = gsap.quickTo(".emb-tilt", "rotationX", { duration: 0.8, ease: "power3" });
       const ry = gsap.quickTo(".emb-tilt", "rotationY", { duration: 0.8, ease: "power3" });
       const move = (e) => {
@@ -70,7 +71,7 @@ function Emblem({ active, onSelect }) {
 
   return (
     <div ref={root} role="group" aria-label={tr("Il metodo CreaXion: think, create, convert")}
-      className={`relative mx-auto mb-20 aspect-square w-full max-w-[34rem] select-none ${visible && !still ? "emblem-running" : "emblem-paused"}`}>
+      className={`relative mx-auto mb-20 aspect-square w-full max-w-[34rem] select-none ${visible ? "" : "emblem-offscreen"}`}>
       <div aria-hidden="true" className="emb-frame absolute inset-[1%] rounded-[2.5rem] border border-white/10 [background-image:linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] [background-size:34px_34px]" />
       <div aria-hidden="true" className="emb-frame absolute inset-[11%] rounded-[2rem] border border-white/[0.07]" />
       <div aria-hidden="true" className="absolute inset-[14%] rounded-full bg-[radial-gradient(circle,rgba(34,211,238,0.38),transparent_65%)] blur-2xl transition-opacity duration-700" style={{ opacity: active === 1 ? 0 : 1 }} />
