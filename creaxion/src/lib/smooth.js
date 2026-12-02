@@ -1,3 +1,4 @@
+import { useSyncExternalStore } from "react";
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -7,6 +8,15 @@ export { gsap, ScrollTrigger };
 
 export const reduceMotion = () =>
   typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function subscribeMotion(callback) {
+  const query = window.matchMedia("(prefers-reduced-motion: reduce)");
+  if (query.addEventListener) { query.addEventListener("change", callback); return () => query.removeEventListener("change", callback); }
+  query.addListener(callback); return () => query.removeListener(callback);
+}
+export function useReducedMotion() {
+  return useSyncExternalStore(subscribeMotion, reduceMotion, () => false);
+}
 
 let lenis = null;
 let refreshFrame = 0;

@@ -85,11 +85,11 @@ export function Button({ children, onClick, variant = "primary", type = "button"
   );
 }
 
-export function SectionTitle({ eyebrow, title, text, centered = false }) {
+export function SectionTitle({ eyebrow, title, text, centered = false, as: Heading = "h2" }) {
   return (
     <div className={`max-w-3xl ${centered ? "mx-auto text-center" : ""}`}>
       {eyebrow && <p className="mb-4 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">{eyebrow}</p>}
-      <h2 className="text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{title}</h2>
+      <Heading className="text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{title}</Heading>
       {text && <p className="mt-5 text-lg leading-8 text-white/60">{text}</p>}
     </div>
   );

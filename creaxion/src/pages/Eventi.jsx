@@ -21,7 +21,7 @@ export function EventiPage({ setPage }) {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Eventi, fiere e congressi")}
+        <SectionTitle as="h1" eyebrow={tr("Eventi, fiere e congressi")}
           title={tr("Eventi, stand fieristici e congressi. In più lingue, in più paesi.")}
           text={tr(
             "Oltre alla comunicazione organizziamo l'evento intero, con un service a 360 gradi."

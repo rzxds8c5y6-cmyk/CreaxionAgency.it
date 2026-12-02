@@ -7,7 +7,7 @@ export function ProgettiPage({ setPage }) {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Progetti")} title={tr("Progetti pensati per posizionare meglio il brand e generare risultati.")}
+        <SectionTitle as="h1" eyebrow={tr("Progetti")} title={tr("Progetti pensati per posizionare meglio il brand e generare risultati.")}
           text={tr(
             "Ogni progetto è unico. Questi sono alcuni dei lavori di cui andiamo più fieri."
           )}

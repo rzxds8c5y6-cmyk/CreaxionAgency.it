@@ -5,13 +5,13 @@ import fs from "fs";
 import path from "path";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
+import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
 const dist = path.resolve("dist");
 const tpl = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const OG = { it: "/og-image.png", en: "/og-image-en.png", de: "/og-image-de.png", fr: "/og-image-fr.png" };
-const today = new Date().toISOString().slice(0, 10);
 
 const ld = (lang) => JSON.stringify({
   "@context": "https://schema.org", "@type": "ProfessionalService",
@@ -42,7 +42,15 @@ function block(page, lang) {
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
   return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
 }
-const render = (page, lang) => tpl.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, () => block(page, lang)).replace(/<html lang="[^"]*"/, `<html lang="${lang}"`);
+const render = (page, lang) => {
+  const route = pathFor(page, lang);
+  const content = renderPage(page, lang);
+  if (!content.includes('id="main-content"')) throw new Error(`Missing prerendered content: ${page}/${lang}`);
+  if (page !== "notfound" && !/<h1(?:\s|>)/.test(content)) throw new Error(`Missing primary heading: ${page}/${lang}`);
+  const markup = page === "notfound" ? `<div id="root">${content}</div>` : `<div id="root" data-prerender-path="${esc(route)}">${content}</div>`;
+  if (!tpl.includes('<div id="root"></div>')) throw new Error("Missing HTML root");
+  return tpl.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, () => block(page, lang)).replace(/<html lang="[^"]*"/, `<html lang="${lang}"`).replace('<div id="root"></div>', () => markup);
+};
 const write = (file, html) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, html); };
 
 let n = 0;
@@ -55,8 +63,8 @@ write(path.join(dist, "404.html"), render("notfound", "it"));
 const urls = [];
 for (const page of PAGES) for (const lang of LANGS) {
   const alts = [...LANGS, "x-default"].map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + pathFor(page, l === "x-default" ? "it" : l)}" />`).join("\n");
-  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n  </url>`);
+  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n${alts}\n  </url>`);
 }
 write(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
 write(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`SEO: ${n} pagine generate + 404.html, sitemap.xml, robots.txt (${SITE})`);
+console.log(`SEO: ${n} pagine prerenderizzate + 404.html, sitemap.xml, robots.txt (${SITE})`);

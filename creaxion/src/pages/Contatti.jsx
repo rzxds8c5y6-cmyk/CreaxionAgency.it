@@ -11,7 +11,7 @@ export function ContattiPage() {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Contatti")} title={tr("Parliamo del tuo progetto.")}
+        <SectionTitle as="h1" eyebrow={tr("Contatti")} title={tr("Parliamo del tuo progetto.")}
           text={tr("Compila il form o contattaci direttamente. Rispondiamo entro 24 ore.")}
         />
         <div className="mt-12 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">

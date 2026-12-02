@@ -56,11 +56,20 @@ export function applySeo(page, lang) {
   document.title = title;
   const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); };
   set('meta[name="description"]', "content", description);
-  set('link[rel="canonical"]', "href", url);
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (page === "notfound") canonical?.remove();
+  else if (canonical) canonical.href = url;
+  else { const link = document.createElement("link"); link.rel = "canonical"; link.href = url; document.head.appendChild(link); }
+  let robots = document.querySelector('meta[name="robots"]');
+  if (page === "notfound") { if (!robots) { robots = document.createElement("meta"); robots.name = "robots"; document.head.appendChild(robots); } robots.content = "noindex"; }
+  else robots?.remove();
   set('meta[property="og:title"]', "content", title);
   set('meta[property="og:description"]', "content", description);
   set('meta[property="og:url"]', "content", url);
   set('meta[property="og:locale"]', "content", OG_LOCALE[lang]);
+  const socialImage = SITE + (lang === "it" ? "/og-image.png" : `/og-image-${lang}.png`);
+  set('meta[property="og:image"]', "content", socialImage);
+  set('meta[name="twitter:image"]', "content", socialImage);
   set('meta[name="twitter:title"]', "content", title);
   set('meta[name="twitter:description"]', "content", description);
   document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((n) => n.remove());

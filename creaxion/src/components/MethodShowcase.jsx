@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { gsap, reduceMotion } from "../lib/smooth.js";
+import { gsap, useReducedMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
 import { ThinkCreateConvert } from "./sections.jsx";
 import { processSteps } from "../data.js";
@@ -20,7 +20,7 @@ function Emblem({ active, onSelect }) {
   const first = useRef(true);
   const list = phases();
   const cur = list[active];
-  const still = reduceMotion();
+  const still = useReducedMotion();
   const [visible, setVisible] = useState(false);
   useEffect(() => {
     if (still) return;
@@ -176,12 +176,13 @@ export function MethodShowcase() {
     return () => io.disconnect();
   }, []);
 
-  const autoplay = !reduceMotion() && !paused && inView;
+  const prefersReduced = useReducedMotion();
+  const autoplay = !prefersReduced && !paused && inView;
   useEffect(() => {
-    if (reduceMotion() || paused || !inView) return;
+    if (prefersReduced || paused || !inView) return;
     const id = setInterval(() => { if (!document.hidden) setActive((a) => (a + 1) % 3); }, 3400);
     return () => clearInterval(id);
-  }, [paused, inView, active]);
+  }, [paused, inView, active, prefersReduced]);
 
   return (
     <div ref={wrap} className="mt-14" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)} onFocus={() => setPaused(true)} onBlur={() => setPaused(false)}>

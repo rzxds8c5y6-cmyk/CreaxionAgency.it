@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { gsap, reduceMotion } from "../lib/smooth.js";
+import { gsap, reduceMotion, useReducedMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
 import SplitText from "./reactbits/SplitText.jsx";
 import TextType from "./reactbits/TextType.jsx";
@@ -8,6 +8,7 @@ import { heroLines, heroPanels } from "../data.js";
 
 export function HomeHero({ setPage }) {
   const root = useRef(null);
+  const prefersReduced = useReducedMotion();
   const [visible, setVisible] = useState(true);
   useEffect(() => {
     if (!("IntersectionObserver" in window)) return;
@@ -67,7 +68,7 @@ export function HomeHero({ setPage }) {
           <span className="hero-accent mt-2 block bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text pb-2 text-transparent">{tr("E che vendono.")}</span>
         </h1>
         <div className="hero-rest mt-6 h-8 text-xl font-medium text-cyan-300">
-          {reduceMotion() ? heroLines()[1] : <TextType text={heroLines()} typingSpeed={45} deletingSpeed={25} pauseDuration={1600} cursorCharacter="_" startOnVisible />}
+          {prefersReduced ? heroLines()[1] : <TextType text={heroLines()} typingSpeed={45} deletingSpeed={25} pauseDuration={1600} cursorCharacter="_" startOnVisible />}
         </div>
         <p className="hero-rest mt-4 max-w-xl text-lg leading-8 text-white/65">{tr(
           "Dalla strategia alla realizzazione, progettiamo comunicazione, eventi e fiere, online e offline, che generano risultati concreti per la tua azienda."
