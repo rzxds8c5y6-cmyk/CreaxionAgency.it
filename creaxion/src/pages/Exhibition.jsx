@@ -3,6 +3,7 @@ import { quoteHref } from "../quote.js";
 import { EXHIBITION } from "../exhibition.js";
 import { FairDirectory } from "./Fair.jsx";
 import { MarketDirectory } from "./Market.jsx";
+import { GuideDirectory } from "./Magazine.jsx";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 
 export function ExhibitionPage({ setPage }) {
@@ -39,6 +40,7 @@ export function ExhibitionPage({ setPage }) {
       </section>
       <MarketDirectory setPage={setPage} />
       <FairDirectory setPage={setPage} />
+      <GuideDirectory setPage={setPage}/>
       <section className="py-20">
         <div className="flex flex-wrap items-center gap-5">
           <a href={quoteHref(getLang())} className="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors">{c.cta}<Icon name="arrow" size={16} /></a>

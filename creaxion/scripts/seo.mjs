@@ -9,6 +9,7 @@ import { EXHIBITION } from "../src/exhibition.js";
 import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
 import { FAIRS, FAIR_KEYS } from "../src/fairs.js";
 import { MARKETS, MARKET_KEYS } from "../src/markets.js";
+import { ARTICLES, ARTICLE_KEYS, ARTICLE_DATE } from "../src/magazine.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -43,6 +44,7 @@ function block(page, lang) {
     `<meta name="twitter:card" content="summary_large_image" />`, `<meta name="twitter:title" content="${esc(title)}" />`,
     `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
   );
+  if (Object.hasOwn(ARTICLES,page)) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Article",headline:ARTICLES[page][lang].title,description,url,mainEntityOfPage:url,datePublished:ARTICLE_DATE,inLanguage:lang,author:{"@type":"Organization",name:"CreaXion Agency",url:SITE},publisher:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
   if (COMMERCIAL[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:COMMERCIAL[page][lang].title,description:COMMERCIAL[page][lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (Object.hasOwn(MARKETS,page)) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:title,description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:{"@type":"Country",name:page==="market_italy"?"Italy":"Germany"}})}</script>`);
@@ -100,5 +102,9 @@ for (const lang of LANGS) {
 for (const lang of LANGS) {
   const html = fs.readFileSync(path.join(dist, pathFor("stand",lang), "index.html"), "utf8");
   for (const key of MARKET_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing market link " + key + "/" + lang);
+}
+for (const lang of LANGS) {
+  const html = fs.readFileSync(path.join(dist, pathFor("magazine",lang), "index.html"), "utf8");
+  for (const key of ARTICLE_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing article link " + key + "/" + lang);
 }
 console.log("SEO checks passed: " + seen.size + " unique routes, canonical, hreflang, content and internal links.");
