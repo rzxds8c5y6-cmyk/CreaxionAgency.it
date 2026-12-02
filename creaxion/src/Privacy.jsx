@@ -6,25 +6,20 @@ Email: info@creaxionagency.it
 Tel: 331 783 9690`],
   ["2. Dati raccolti", `Form di contatto: nome, ragione sociale, email, telefono e messaggio.
 
-Acquisti nello Shop: nome, email, telefono, indirizzo di spedizione e di fatturazione, prodotti ordinati, note e file caricati per la personalizzazione.
+Dati tecnici: indirizzo IP e dati di navigazione sono trattati dai fornitori tecnici (hosting) per il funzionamento e la sicurezza del sito.
 
-Pagamenti: i dati della carta sono trattati direttamente da Stripe e non vengono conservati da noi. Riceviamo solo l'esito del pagamento e i dati di contatto.
-
-Dati tecnici: indirizzo IP e dati di navigazione sono trattati dai fornitori tecnici (hosting) per il funzionamento e la sicurezza del sito.`],
+Statistiche di visita: usiamo Vercel Web Analytics per misurare in forma aggregata le visite al sito (pagine visualizzate, paese di provenienza, tipo di dispositivo e di browser). Non usa cookie e non permette di identificare le singole persone.`],
   ["3. Finalità e base giuridica", `• Rispondere alle richieste di contatto: consenso e misure precontrattuali (Art. 6, par. 1, lett. a e b GDPR).
-- Gestire e consegnare gli ordini: esecuzione del contratto (Art. 6, par. 1, lett. b GDPR).
 - Adempiere agli obblighi fiscali e contabili, come la fattura elettronica: obbligo di legge (Art. 6, par. 1, lett. c GDPR).
 - Sicurezza del sito e prevenzione delle frodi: legittimo interesse (Art. 6, par. 1, lett. f GDPR).
+- Misurare in forma aggregata le visite al sito per migliorarlo: legittimo interesse (Art. 6, par. 1, lett. f GDPR).
 
 Non utilizziamo i dati per finalità di marketing senza il tuo consenso esplicito.`],
   ["4. Conservazione dei dati", `• Richieste di contatto: per il tempo necessario a rispondere e comunque non oltre 24 mesi dall'ultima interazione.
-- Ordini e documenti fiscali: 10 anni, come previsto dalla legge.
-- File caricati per la personalizzazione: per il tempo necessario a realizzare e consegnare l'ordine e a gestire eventuali contestazioni, poi vengono cancellati.`],
+- Documenti fiscali: 10 anni, come previsto dalla legge.`],
   ["5. Destinatari dei dati", `I dati possono essere comunicati ai seguenti soggetti, che trattano i dati per nostro conto o come autonomi titolari:
-- Stripe, per la gestione dei pagamenti;
-- Vercel, per l'hosting del sito e l'archiviazione dei file caricati;
+- Vercel, per l'hosting del sito e per le statistiche di visita in forma aggregata;
 - Formspree, per la gestione del form di contatto;
-- corrieri, per la consegna degli ordini;
 - commercialista e consulenti, per gli adempimenti fiscali;
 - Agenzia delle Entrate e Sistema di Interscambio, per la fatturazione elettronica.
 
@@ -39,7 +34,7 @@ I dati non vengono ceduti a terzi per finalità commerciali.`],
 - presentare reclamo all'autorità di controllo (Garante Privacy - www.garanteprivacy.it).
 
 Per esercitare i tuoi diritti scrivi a: info@creaxionagency.it`],
-  ["8. Cookie e archiviazione locale", "Questo sito utilizza esclusivamente cookie tecnici necessari al funzionamento (es. Google Fonts per il caricamento dei caratteri tipografici). Lo Shop salva il contenuto del carrello nel tuo browser (archiviazione locale) per permetterti di riprendere l'ordine: queste informazioni restano sul tuo dispositivo e non servono a profilarti. Non utilizziamo cookie di profilazione o di tracciamento di terze parti."],
+  ["8. Cookie e archiviazione locale", "Questo sito utilizza esclusivamente cookie tecnici necessari al funzionamento (i caratteri tipografici sono ospitati direttamente sul nostro sito). Non utilizziamo cookie di profilazione o di tracciamento di terze parti."],
   ["9. Aggiornamenti", "Questa informativa può essere aggiornata in qualsiasi momento. La versione aggiornata sarà pubblicata su questa pagina con la relativa data di revisione."],
 ];
 
@@ -57,7 +52,7 @@ export function PrivacyPolicy() {
           </div>
         ))}
 
-        <p className="mt-8 text-xs text-white/35">Ultimo aggiornamento: Ottobre 2026</p>
+        <p className="mt-8 text-xs text-white/35">Ultimo aggiornamento: Novembre 2026</p>
       </section>
     </div>
   );

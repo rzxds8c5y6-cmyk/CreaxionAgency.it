@@ -1,0 +1,62 @@
+// Dopo "vite build": crea una pagina HTML per ogni indirizzo e lingua con i meta giusti
+// (così Google e le anteprime social li leggono anche senza eseguire JavaScript),
+// più sitemap.xml, robots.txt e 404.html.
+import fs from "fs";
+import path from "path";
+import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
+import { seoFor, OG_LOCALE } from "../src/seo.js";
+
+const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
+const dist = path.resolve("dist");
+const tpl = fs.readFileSync(path.join(dist, "index.html"), "utf8");
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const OG = { it: "/og-image.png", en: "/og-image-en.png", de: "/og-image-de.png", fr: "/og-image-fr.png" };
+const today = new Date().toISOString().slice(0, 10);
+
+const ld = (lang) => JSON.stringify({
+  "@context": "https://schema.org", "@type": "ProfessionalService",
+  name: "CreaXion Agency", url: SITE + pathFor("home", lang), logo: SITE + "/icon-512.png", image: SITE + OG[lang],
+  description: seoFor("home", lang).description,
+  email: "info@creaxionagency.it", telephone: "+39 331 783 9690", vatID: "IT18247171004",
+  address: { "@type": "PostalAddress", streetAddress: "Via Monte di Casa", addressLocality: "San Cesareo", addressRegion: "RM", addressCountry: "IT" },
+  sameAs: ["https://www.instagram.com/creaxion.agency", "https://www.linkedin.com/in/creaxion-agency-421803371/"],
+});
+
+function block(page, lang) {
+  const { title, description } = seoFor(page, lang);
+  const url = SITE + pathFor(page === "notfound" ? "home" : page, lang);
+  const head = [`<title>${esc(title)}</title>`, `<meta name="description" content="${esc(description)}" />`];
+  if (page === "notfound") head.push(`<meta name="robots" content="noindex" />`);
+  else {
+    head.push(`<link rel="canonical" href="${url}" />`);
+    for (const l of [...LANGS, "x-default"]) head.push(`<link rel="alternate" hreflang="${l}" href="${SITE + pathFor(page, l === "x-default" ? "it" : l)}" />`);
+  }
+  head.push(
+    `<meta property="og:type" content="website" />`, `<meta property="og:site_name" content="CreaXion Agency" />`,
+    `<meta property="og:title" content="${esc(title)}" />`, `<meta property="og:description" content="${esc(description)}" />`,
+    `<meta property="og:url" content="${url}" />`, `<meta property="og:image" content="${SITE + OG[lang]}" />`,
+    `<meta property="og:locale" content="${OG_LOCALE[lang]}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`, `<meta name="twitter:title" content="${esc(title)}" />`,
+    `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
+  );
+  if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
+  return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
+}
+const render = (page, lang) => tpl.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, () => block(page, lang)).replace(/<html lang="[^"]*"/, `<html lang="${lang}"`);
+const write = (file, html) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, html); };
+
+let n = 0;
+for (const lang of LANGS) for (const page of PAGES) {
+  const p = pathFor(page, lang);
+  write(p === "/" ? path.join(dist, "index.html") : path.join(dist, p, "index.html"), render(page, lang)); n++;
+}
+write(path.join(dist, "404.html"), render("notfound", "it"));
+
+const urls = [];
+for (const page of PAGES) for (const lang of LANGS) {
+  const alts = [...LANGS, "x-default"].map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + pathFor(page, l === "x-default" ? "it" : l)}" />`).join("\n");
+  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n  </url>`);
+}
+write(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
+write(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+console.log(`SEO: ${n} pagine generate + 404.html, sitemap.xml, robots.txt (${SITE})`);

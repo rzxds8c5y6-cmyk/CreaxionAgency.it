@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        display: ['Inter', 'sans-serif'],
-        mono: ['Inter', 'monospace'],
+        sans: ['Inter Variable', 'Inter', 'sans-serif'],
+        display: ['Inter Variable', 'Inter', 'sans-serif'],
+        mono: ['Inter Variable', 'Inter', 'monospace'],
       },
     },
   },
