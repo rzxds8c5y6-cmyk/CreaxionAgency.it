@@ -1,7 +1,7 @@
 // Pagine, lingue e indirizzi del sito (usato anche dallo script SEO in fase di build)
 export const SITE = "https://creaxionagency.it";
 export const LANGS = ["it", "en", "de", "fr"];
-export const PAGES = ["home", "agenzia", "servizi", "eventi", "progetti", "contatti", "privacy"];
+export const PAGES = ["home", "agenzia", "servizi", "eventi", "progetti", "contatti", "privacy", "stand"];
 export const SLUGS = {
   home:       { it: "", en: "", de: "", fr: "" },
   agenzia:    { it: "agenzia", en: "agency", de: "agentur", fr: "agence" },
@@ -10,6 +10,7 @@ export const SLUGS = {
   progetti:   { it: "progetti", en: "projects", de: "projekte", fr: "projets" },
   contatti:   { it: "contatti", en: "contact", de: "kontakt", fr: "contact" },
   privacy:    { it: "privacy", en: "privacy", de: "datenschutz", fr: "confidentialite" },
+  stand:      {"it":"stand-fieristici","en":"exhibition-stands","de":"messestaende","fr":"stands-exposition"},
 };
 export function pathFor(page, lang = "it") {
   const slug = SLUGS[page]?.[lang] ?? "";

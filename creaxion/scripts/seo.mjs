@@ -5,6 +5,7 @@ import fs from "fs";
 import path from "path";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
+import { EXHIBITION } from "../src/exhibition.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -40,6 +41,7 @@ function block(page, lang) {
     `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
   );
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
+  if (page === "stand") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:EXHIBITION[lang].title,description:EXHIBITION[lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:["Italy","Europe"]})}</script>`);
   return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
 }
 const render = (page, lang) => {
@@ -68,3 +70,17 @@ for (const page of PAGES) for (const lang of LANGS) {
 write(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
 write(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`SEO: ${n} pagine prerenderizzate + 404.html, sitemap.xml, robots.txt (${SITE})`);
+
+// Fail deployment if routes, canonical, alternate links or content are missing.
+const seen = new Set();
+for (const lang of LANGS) for (const page of PAGES) {
+  const route = pathFor(page, lang);
+  if (seen.has(route)) throw new Error("Duplicate route " + route);
+  seen.add(route);
+  const html = fs.readFileSync(path.join(dist, route, "index.html"), "utf8");
+  if (!html.includes('<link rel="canonical" href="' + SITE + route + '"')) throw new Error("Canonical mismatch " + route);
+  for (const l of [...LANGS,"x-default"]) if (!html.includes('hreflang="' + l + '" href="' + SITE + pathFor(page,l==="x-default"?"it":l) + '"')) throw new Error("Hreflang mismatch " + route);
+  if (!html.includes('data-prerender-path="' + route + '"')) throw new Error("Prerender mismatch " + route);
+  if (!html.includes('href="' + pathFor("stand",lang) + '"')) throw new Error("Missing exhibition link " + route);
+}
+console.log("SEO checks passed: " + seen.size + " unique routes, canonical, hreflang, content and internal links.");

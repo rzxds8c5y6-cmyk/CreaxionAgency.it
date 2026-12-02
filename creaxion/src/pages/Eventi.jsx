@@ -1,6 +1,6 @@
 import { tr } from "../i18n.js";
 import SpotlightCard from "../components/reactbits/SpotlightCard.jsx";
-import { Container, SectionTitle } from "../components/ui.jsx";
+import { Container, SectionTitle, NavLink } from "../components/ui.jsx";
 import { CtaBanner, Ring360 } from "../components/sections.jsx";
 
 export function EventiPage({ setPage }) {
@@ -30,7 +30,7 @@ export function EventiPage({ setPage }) {
         <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {items.map(([t, d]) => (
             <SpotlightCard key={t} spotlightColor="#22d3ee" className="rounded-3xl p-8">
-              <h3 className="text-2xl font-bold">{t}</h3>
+              <h3 className="text-2xl font-bold">{t === tr("Stand fieristici") ? <NavLink page="stand" onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{t}</NavLink> : t}</h3>
               <p className="mt-3 leading-7 text-white/55">{d}</p>
             </SpotlightCard>
           ))}

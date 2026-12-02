@@ -12,6 +12,7 @@ import { ContattiPage } from "./pages/Contatti.jsx";
 import { LangNotice } from "./components/ui.jsx";
 import { NotFoundPage } from "./pages/NotFound.jsx";
 import { HomePage } from "./pages/Home.jsx";
+import { ExhibitionPage } from "./pages/Exhibition.jsx";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 
@@ -104,6 +105,7 @@ export default function App({ initialLoc } = {}) {
       case "agenzia":  return <AgenziaPage  {...props} />;
       case "servizi":  return <ServiziPage  {...props} />;
       case "eventi":   return <EventiPage   {...props} />;
+      case "stand":    return <ExhibitionPage {...props} />;
       case "progetti": return <ProgettiPage {...props} />;
       case "contatti": return <ContattiPage />;
       case "privacy":
