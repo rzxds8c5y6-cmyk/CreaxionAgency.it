@@ -1,12 +1,13 @@
 import { tr } from "../i18n.js";
 import { Container, SectionTitle } from "../components/ui.jsx";
 import { CtaBanner, OfflineCards, ServiceCards } from "../components/sections.jsx";
+import { ServiceDirectory } from "./Commercial.jsx";
 
 export function ServiziPage({ setPage }) {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Servizi")}
+        <SectionTitle as="h1" eyebrow={tr("Servizi")}
           title={tr(
             "Diamo forma a brand completi: online, offline, dal concept all'attivazione."
           )}
@@ -20,6 +21,7 @@ export function ServiziPage({ setPage }) {
           <OfflineCards />
         </div>
       </section>
+      <ServiceDirectory setPage={setPage} />
       <CtaBanner setPage={setPage} />
     </Container>
   );

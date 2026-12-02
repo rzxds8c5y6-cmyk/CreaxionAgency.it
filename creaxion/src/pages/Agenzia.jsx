@@ -6,7 +6,7 @@ export function AgenziaPage({ setPage }) {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Chi siamo")}
+        <SectionTitle as="h1" eyebrow={tr("Chi siamo")}
           title={tr("Strategia, creatività e visione per brand che vogliono crescere davvero.")}
           text={tr(
             "CreaXion unisce branding, comunicazione, performance, eventi, congressi e stand fieristici in un unico ecosistema, online e offline, in più lingue e in più paesi."

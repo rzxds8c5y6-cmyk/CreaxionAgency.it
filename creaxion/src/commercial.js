@@ -1,0 +1,1055 @@
+export const COMMERCIAL = {
+  "corporate": {
+    "it": {
+      "slug": "eventi-aziendali",
+      "label": "Eventi aziendali",
+      "title": "Organizzazione eventi aziendali su misura",
+      "description": "Progettiamo eventi per aziende, partner e dipendenti, integrando concept, logistica, comunicazione e coordinamento operativo.",
+      "intro": "Dal lancio di un prodotto a un incontro interno, definiamo un format coerente con il pubblico, la marca e gli obiettivi dell'evento.",
+      "services": [
+        [
+          "Concept e format",
+          "Definizione di obiettivi, programma, location e percorso degli ospiti."
+        ],
+        [
+          "Produzione e logistica",
+          "Coordinamento di fornitori, allestimenti, materiali e servizi tecnici in base al progetto."
+        ],
+        [
+          "Comunicazione",
+          "Inviti, contenuti, segnaletica e supporto alla promozione prima e durante l’evento."
+        ]
+      ],
+      "faq": [
+        [
+          "Quali eventi organizzate?",
+          "Valutiamo inaugurazioni, lanci prodotto, incontri aziendali e iniziative per clienti o dipendenti."
+        ],
+        [
+          "Cosa serve per un preventivo?",
+          "Data, città, numero indicativo di ospiti, obiettivi, budget e servizi richiesti."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "corporate-events",
+      "label": "Corporate events",
+      "title": "Corporate event planning and production",
+      "description": "We plan events for businesses, partners and employees, combining concept development, logistics, communication and operational coordination.",
+      "intro": "From product launches to internal meetings, we define a format aligned with your audience, brand and event goals.",
+      "services": [
+        [
+          "Concept and format",
+          "Define objectives, programme, venue and guest journey."
+        ],
+        [
+          "Production and logistics",
+          "Coordinate suppliers, event builds, materials and technical services within the agreed scope."
+        ],
+        [
+          "Communication",
+          "Invitations, content, signage and promotional support before and during the event."
+        ]
+      ],
+      "faq": [
+        [
+          "What events do you organise?",
+          "We assess openings, product launches, corporate meetings and events for customers or employees."
+        ],
+        [
+          "What do you need for a quote?",
+          "Date, city, estimated attendance, objectives, budget and required services."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenevents",
+      "label": "Firmenevents",
+      "title": "Firmenevents planen und realisieren",
+      "description": "Wir planen Events für Unternehmen, Partner und Mitarbeitende und verbinden Konzept, Logistik, Kommunikation und operative Koordination.",
+      "intro": "Von der Produkteinführung bis zum internen Treffen entwickeln wir ein Format, das zu Zielgruppe, Marke und Veranstaltungszielen passt.",
+      "services": [
+        [
+          "Konzept und Format",
+          "Ziele, Programm, Location und Gästeerlebnis definieren."
+        ],
+        [
+          "Produktion und Logistik",
+          "Lieferanten, Aufbauten, Materialien und technische Leistungen projektbezogen koordinieren."
+        ],
+        [
+          "Kommunikation",
+          "Einladungen, Inhalte, Beschilderung und begleitende Werbemaßnahmen."
+        ]
+      ],
+      "faq": [
+        [
+          "Welche Events organisieren Sie?",
+          "Wir prüfen Eröffnungen, Produkteinführungen, Firmenveranstaltungen und Events für Kunden oder Mitarbeitende."
+        ],
+        [
+          "Was benötigen Sie für ein Angebot?",
+          "Datum, Stadt, ungefähre Gästezahl, Ziele, Budget und gewünschte Leistungen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "evenements-entreprise",
+      "label": "Événements d’entreprise",
+      "title": "Organisation d’événements d’entreprise sur mesure",
+      "description": "Nous concevons des événements pour entreprises, partenaires et collaborateurs, en associant concept, logistique, communication et coordination opérationnelle.",
+      "intro": "Du lancement de produit à la réunion interne, nous définissons un format adapté au public, à la marque et aux objectifs.",
+      "services": [
+        [
+          "Concept et format",
+          "Définir les objectifs, le programme, le lieu et le parcours des invités."
+        ],
+        [
+          "Production et logistique",
+          "Coordonner les fournisseurs, aménagements, supports et prestations techniques selon le projet."
+        ],
+        [
+          "Communication",
+          "Invitations, contenus, signalétique et promotion avant et pendant l’événement."
+        ]
+      ],
+      "faq": [
+        [
+          "Quels événements organisez-vous ?",
+          "Nous étudions les inaugurations, lancements de produit, rencontres et événements pour clients ou collaborateurs."
+        ],
+        [
+          "Quels éléments faut-il pour un devis ?",
+          "Date, ville, nombre estimé de participants, objectifs, budget et prestations souhaitées."
+        ]
+      ]
+    }
+  },
+  "congress": {
+    "it": {
+      "slug": "congressi",
+      "label": "Congressi",
+      "title": "Organizzazione congressi e convegni",
+      "description": "Supportiamo aziende e organizzatori nella pianificazione di congressi, conferenze e incontri professionali, anche internazionali.",
+      "intro": "Un congresso richiede attenzione a programma, flussi dei partecipanti e coordinamento tecnico. Costruiamo il servizio a partire dalle esigenze dell'organizzatore.",
+      "services": [
+        [
+          "Pianificazione",
+          "Programma, spazi, registrazione e necessità di relatori e partecipanti."
+        ],
+        [
+          "Coordinamento tecnico",
+          "Fornitori per audiovisivi, segnaletica, desk e materiali congressuali."
+        ],
+        [
+          "Comunicazione multilingue",
+          "Contenuti, supporti informativi e coordinamento con interlocutori internazionali."
+        ]
+      ],
+      "faq": [
+        [
+          "Gestite anche piccoli convegni?",
+          "Valutiamo sia incontri professionali di dimensioni contenute sia progetti più articolati."
+        ],
+        [
+          "Quali informazioni sono necessarie?",
+          "Date, sede, numero di partecipanti, sale, programma e necessità tecniche."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "conference-management",
+      "label": "Conferences",
+      "title": "Conference and congress management",
+      "description": "We support businesses and organisers in planning conferences, congresses and professional meetings, including international events.",
+      "intro": "A conference requires careful attention to the programme, participant flow and technical coordination. We define our scope around the organiser’s needs.",
+      "services": [
+        [
+          "Planning",
+          "Programme, spaces, registration and speaker and attendee requirements."
+        ],
+        [
+          "Technical coordination",
+          "Suppliers for audiovisual services, signage, desks and conference materials."
+        ],
+        [
+          "Multilingual communication",
+          "Content, information materials and coordination with international stakeholders."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you support small conferences?",
+          "We assess both smaller professional meetings and more complex projects."
+        ],
+        [
+          "What information do you need?",
+          "Dates, venue, participant numbers, rooms, programme and technical needs."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "kongressorganisation",
+      "label": "Kongresse",
+      "title": "Organisation von Kongressen und Tagungen",
+      "description": "Wir unterstützen Unternehmen und Veranstalter bei der Planung von Kongressen, Konferenzen und Fachveranstaltungen, auch international.",
+      "intro": "Ein Kongress erfordert ein abgestimmtes Programm, gut organisierte Teilnehmerwege und technische Koordination. Wir richten unsere Leistungen nach Ihren Anforderungen aus.",
+      "services": [
+        [
+          "Planung",
+          "Programm, Räumlichkeiten, Registrierung sowie Anforderungen von Referenten und Teilnehmern."
+        ],
+        [
+          "Technische Koordination",
+          "Partner für Veranstaltungstechnik, Beschilderung, Empfang und Kongressmaterialien."
+        ],
+        [
+          "Mehrsprachige Kommunikation",
+          "Inhalte, Informationsmaterialien und Abstimmung mit internationalen Beteiligten."
+        ]
+      ],
+      "faq": [
+        [
+          "Betreuen Sie auch kleine Tagungen?",
+          "Wir prüfen sowohl kleinere Fachveranstaltungen als auch komplexere Projekte."
+        ],
+        [
+          "Welche Angaben benötigen Sie?",
+          "Termine, Veranstaltungsort, Teilnehmerzahl, Räume, Programm und technische Anforderungen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "organisation-congres",
+      "label": "Congrès",
+      "title": "Organisation de congrès et conférences",
+      "description": "Nous accompagnons les entreprises et organisateurs dans la préparation de congrès, conférences et rencontres professionnelles, y compris à l’international.",
+      "intro": "Un congrès exige une attention au programme, aux flux de participants et à la coordination technique. Nous adaptons notre intervention aux besoins de l’organisateur.",
+      "services": [
+        [
+          "Planification",
+          "Programme, espaces, inscriptions et besoins des intervenants et participants."
+        ],
+        [
+          "Coordination technique",
+          "Prestataires audiovisuels, signalétique, accueil et supports de congrès."
+        ],
+        [
+          "Communication multilingue",
+          "Contenus, supports d’information et coordination avec les interlocuteurs internationaux."
+        ]
+      ],
+      "faq": [
+        [
+          "Accompagnez-vous les petits congrès ?",
+          "Nous étudions aussi bien les petites rencontres professionnelles que les projets complexes."
+        ],
+        [
+          "Quelles informations faut-il ?",
+          "Dates, lieu, nombre de participants, salles, programme et besoins techniques."
+        ]
+      ]
+    }
+  },
+  "branding": {
+    "it": {
+      "slug": "branding",
+      "label": "Branding",
+      "title": "Agenzia di branding e identità visiva",
+      "description": "Strategia di marca, naming, logo e identità visiva per aziende che vogliono costruire una comunicazione riconoscibile e coerente.",
+      "intro": "Partiamo dal posizionamento e traduciamo la strategia in un sistema visivo utilizzabile su canali digitali, materiali stampati ed eventi.",
+      "services": [
+        [
+          "Strategia di marca",
+          "Analisi del pubblico, mercato, differenziazione e messaggio."
+        ],
+        [
+          "Identità visiva",
+          "Logo, palette, tipografia e regole di applicazione concordate."
+        ],
+        [
+          "Applicazioni",
+          "Adattamenti per presentazioni, social, materiali stampati e spazi fisici."
+        ]
+      ],
+      "faq": [
+        [
+          "Realizzate anche rebranding?",
+          "Sì, valutiamo cosa preservare e cosa aggiornare a partire dall’identità esistente."
+        ],
+        [
+          "Posso richiedere soltanto un logo?",
+          "Possiamo definire un progetto circoscritto o un sistema completo, in base al brief."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "branding",
+      "label": "Branding",
+      "title": "Brand strategy and visual identity agency",
+      "description": "Brand strategy, naming, logo and visual identity for businesses seeking distinctive, consistent communication.",
+      "intro": "We start with positioning and translate the strategy into a visual system for digital channels, printed materials and events.",
+      "services": [
+        [
+          "Brand strategy",
+          "Audience, market, differentiation and messaging analysis."
+        ],
+        [
+          "Visual identity",
+          "Logo, palette, typography and agreed application guidelines."
+        ],
+        [
+          "Applications",
+          "Adaptations for presentations, social media, printed materials and physical spaces."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you offer rebranding?",
+          "Yes. We assess what to retain and what to update in an existing identity."
+        ],
+        [
+          "Can I request just a logo?",
+          "We can define a focused project or a complete system depending on your brief."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "branding",
+      "label": "Branding",
+      "title": "Agentur für Branding und Corporate Design",
+      "description": "Markenstrategie, Naming, Logo und visuelle Identität für Unternehmen, die unverwechselbar und konsistent kommunizieren möchten.",
+      "intro": "Ausgehend von der Positionierung übersetzen wir die Strategie in ein visuelles System für digitale Kanäle, Druckmaterialien und Events.",
+      "services": [
+        [
+          "Markenstrategie",
+          "Zielgruppe, Markt, Differenzierung und Botschaften analysieren."
+        ],
+        [
+          "Visuelle Identität",
+          "Logo, Farbwelt, Typografie und abgestimmte Gestaltungsregeln."
+        ],
+        [
+          "Anwendungen",
+          "Adaptionen für Präsentationen, Social Media, Druckmaterialien und physische Räume."
+        ]
+      ],
+      "faq": [
+        [
+          "Bieten Sie Rebranding an?",
+          "Ja, wir prüfen, welche Elemente der bestehenden Identität erhalten oder weiterentwickelt werden sollten."
+        ],
+        [
+          "Kann ich nur ein Logo beauftragen?",
+          "Je nach Briefing definieren wir ein Einzelprojekt oder ein vollständiges Gestaltungssystem."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "branding",
+      "label": "Branding",
+      "title": "Agence de branding et d’identité visuelle",
+      "description": "Stratégie de marque, naming, logo et identité visuelle pour les entreprises souhaitant une communication distinctive et cohérente.",
+      "intro": "Nous partons du positionnement pour traduire la stratégie en un système visuel adapté aux canaux numériques, aux imprimés et aux événements.",
+      "services": [
+        [
+          "Stratégie de marque",
+          "Analyse du public, du marché, de la différenciation et des messages."
+        ],
+        [
+          "Identité visuelle",
+          "Logo, palette, typographie et règles d’application convenues."
+        ],
+        [
+          "Applications",
+          "Adaptations pour présentations, réseaux sociaux, imprimés et espaces physiques."
+        ]
+      ],
+      "faq": [
+        [
+          "Proposez-vous une refonte de marque ?",
+          "Oui, nous étudions les éléments à conserver ou à faire évoluer."
+        ],
+        [
+          "Puis-je commander uniquement un logo ?",
+          "Nous définissons un projet ciblé ou un système complet selon votre brief."
+        ]
+      ]
+    }
+  },
+  "print": {
+    "it": {
+      "slug": "stampa-digitale",
+      "label": "Stampa digitale",
+      "title": "Stampa digitale e materiali pubblicitari per aziende",
+      "description": "Coordiniamo grafica, produzione e consegna di materiali stampati, supporti per eventi, insegne e vetrofanie in base alle esigenze del progetto.",
+      "intro": "Dal catalogo ai pannelli espositivi, scegliamo formati, materiali e finiture coerenti con destinazione d’uso e identità del brand.",
+      "services": [
+        [
+          "Materiali promozionali",
+          "Brochure, volantini, cataloghi, espositori e supporti POP."
+        ],
+        [
+          "Grande formato",
+          "Pannelli, roll-up, grafiche per stand, insegne e vetrofanie."
+        ],
+        [
+          "Preparazione e produzione",
+          "Verifica dei file, specifiche di stampa, coordinamento produttivo e consegna."
+        ]
+      ],
+      "faq": [
+        [
+          "Posso fornire file già pronti?",
+          "Sì, verifichiamo le specifiche tecniche e segnaliamo eventuali adattamenti necessari."
+        ],
+        [
+          "Da cosa dipende il prezzo?",
+          "Quantità, formato, materiale, finitura, tempi e necessità di installazione o spedizione."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "digital-printing",
+      "label": "Digital printing",
+      "title": "Digital printing and promotional materials for businesses",
+      "description": "We coordinate design, production and delivery of print materials, event signage, signs and window graphics to meet project requirements.",
+      "intro": "From catalogues to exhibition panels, we select formats, materials and finishes suited to their use and your brand.",
+      "services": [
+        [
+          "Promotional materials",
+          "Brochures, flyers, catalogues, displays and point-of-sale materials."
+        ],
+        [
+          "Large format",
+          "Panels, roll-up banners, exhibition graphics, signs and window graphics."
+        ],
+        [
+          "Artwork and production",
+          "File checks, print specifications, production coordination and delivery."
+        ]
+      ],
+      "faq": [
+        [
+          "Can I supply print-ready files?",
+          "Yes, we review technical specifications and flag any required adaptations."
+        ],
+        [
+          "What determines the price?",
+          "Quantity, format, material, finish, lead time and installation or shipping needs."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "digitaldruck",
+      "label": "Digitaldruck",
+      "title": "Digitaldruck und Werbematerialien für Unternehmen",
+      "description": "Wir koordinieren Grafik, Produktion und Lieferung von Druckmaterialien, Eventbeschilderung, Schildern und Fensterfolien nach Projektanforderungen.",
+      "intro": "Vom Katalog bis zur Messegrafik wählen wir Formate, Materialien und Veredelungen passend zu Einsatzbereich und Marke.",
+      "services": [
+        [
+          "Werbematerialien",
+          "Broschüren, Flyer, Kataloge, Displays und POS-Materialien."
+        ],
+        [
+          "Großformat",
+          "Platten, Roll-ups, Messegrafiken, Schilder und Fensterfolien."
+        ],
+        [
+          "Daten und Produktion",
+          "Datenprüfung, Druckspezifikationen, Produktionskoordination und Lieferung."
+        ]
+      ],
+      "faq": [
+        [
+          "Kann ich druckfertige Daten liefern?",
+          "Ja, wir prüfen die technischen Vorgaben und weisen auf notwendige Anpassungen hin."
+        ],
+        [
+          "Wovon hängt der Preis ab?",
+          "Menge, Format, Material, Veredelung, Lieferzeit sowie Montage- oder Versandbedarf."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "impression-numerique",
+      "label": "Impression numérique",
+      "title": "Impression numérique et supports publicitaires pour entreprises",
+      "description": "Nous coordonnons le graphisme, la production et la livraison de supports imprimés, de signalétique, d’enseignes et de vitrophanies selon le projet.",
+      "intro": "Du catalogue au panneau d’exposition, nous sélectionnons des formats, matériaux et finitions adaptés à l’usage et à la marque.",
+      "services": [
+        [
+          "Supports promotionnels",
+          "Brochures, flyers, catalogues, présentoirs et PLV."
+        ],
+        [
+          "Grand format",
+          "Panneaux, roll-up, visuels de stands, enseignes et vitrophanies."
+        ],
+        [
+          "Fichiers et production",
+          "Contrôle des fichiers, spécifications, coordination de production et livraison."
+        ]
+      ],
+      "faq": [
+        [
+          "Puis-je fournir des fichiers prêts à imprimer ?",
+          "Oui, nous vérifions les spécifications et signalons les adaptations nécessaires."
+        ],
+        [
+          "De quoi dépend le prix ?",
+          "Quantité, format, matériau, finition, délai, installation ou expédition."
+        ]
+      ]
+    }
+  },
+  "popup": {
+    "it": {
+      "slug": "pop-up-store",
+      "label": "Pop-up store",
+      "title": "Progettazione e allestimento pop-up store",
+      "description": "Sviluppiamo concept e allestimenti temporanei per lanci, attività retail e presentazioni di prodotto, coordinando comunicazione e produzione.",
+      "intro": "Un pop-up store permette di portare il brand a contatto con il pubblico in uno spazio temporaneo. Progettiamo l’esperienza in funzione del luogo e degli obiettivi.",
+      "services": [
+        [
+          "Concept retail",
+          "Percorso, esposizione prodotti, identità visiva e punti di interazione."
+        ],
+        [
+          "Allestimento temporaneo",
+          "Arredi, grafiche, materiali, coordinamento fornitori e installazione."
+        ],
+        [
+          "Attivazione",
+          "Supporti promozionali e comunicazione per valorizzare l’apertura e l’esperienza."
+        ]
+      ],
+      "faq": [
+        [
+          "Serve già una location?",
+          "Non necessariamente; possiamo valutare le esigenze di spazio, mentre disponibilità e condizioni vanno confermate."
+        ],
+        [
+          "Quali dati servono?",
+          "Città, durata, spazio disponibile, prodotti, obiettivi e budget."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "pop-up-stores",
+      "label": "Pop-up stores",
+      "title": "Pop-up store design and fit-out",
+      "description": "We develop temporary retail concepts and fit-outs for launches, retail activations and product showcases, coordinating communication and production.",
+      "intro": "A pop-up brings your brand into direct contact with its audience in a temporary space. We design the experience around location and objectives.",
+      "services": [
+        [
+          "Retail concept",
+          "Visitor flow, product displays, visual identity and interaction points."
+        ],
+        [
+          "Temporary fit-out",
+          "Furniture, graphics, materials, supplier coordination and installation."
+        ],
+        [
+          "Activation",
+          "Promotional materials and communication to support the opening and experience."
+        ]
+      ],
+      "faq": [
+        [
+          "Do I need a venue already?",
+          "Not necessarily; we can assess space requirements, while availability and terms must be confirmed."
+        ],
+        [
+          "What information do you need?",
+          "City, duration, available space, products, objectives and budget."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "pop-up-stores",
+      "label": "Pop-up-Stores",
+      "title": "Pop-up-Stores konzipieren und ausstatten",
+      "description": "Wir entwickeln temporäre Retail-Konzepte und Ausstattungen für Launches, Markenaktivierungen und Produktpräsentationen und koordinieren Kommunikation und Produktion.",
+      "intro": "Ein Pop-up bringt Ihre Marke in einem temporären Raum direkt mit dem Publikum in Kontakt. Wir gestalten das Erlebnis passend zu Standort und Zielen.",
+      "services": [
+        [
+          "Retail-Konzept",
+          "Besucherführung, Produktpräsentation, visuelle Identität und Interaktionspunkte."
+        ],
+        [
+          "Temporärer Ausbau",
+          "Möbel, Grafiken, Materialien, Lieferantenkoordination und Montage."
+        ],
+        [
+          "Aktivierung",
+          "Werbemittel und Kommunikation zur Unterstützung der Eröffnung und des Erlebnisses."
+        ]
+      ],
+      "faq": [
+        [
+          "Muss bereits eine Location feststehen?",
+          "Nicht unbedingt; wir können den Flächenbedarf prüfen, Verfügbarkeit und Bedingungen müssen bestätigt werden."
+        ],
+        [
+          "Welche Angaben benötigen Sie?",
+          "Stadt, Dauer, verfügbare Fläche, Produkte, Ziele und Budget."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "pop-up-stores",
+      "label": "Pop-up stores",
+      "title": "Conception et aménagement de pop-up stores",
+      "description": "Nous développons des concepts retail et aménagements temporaires pour lancements, activations et présentations de produits, en coordonnant communication et production.",
+      "intro": "Un pop-up met votre marque en contact direct avec son public dans un espace temporaire. Nous concevons l’expérience selon le lieu et les objectifs.",
+      "services": [
+        [
+          "Concept retail",
+          "Parcours visiteurs, présentation des produits, identité visuelle et points d’interaction."
+        ],
+        [
+          "Aménagement temporaire",
+          "Mobilier, visuels, matériaux, coordination des fournisseurs et installation."
+        ],
+        [
+          "Activation",
+          "Supports promotionnels et communication pour valoriser l’ouverture et l’expérience."
+        ]
+      ],
+      "faq": [
+        [
+          "Faut-il déjà disposer d’un lieu ?",
+          "Pas nécessairement ; nous pouvons étudier les besoins, sous réserve de confirmer disponibilité et conditions."
+        ],
+        [
+          "Quelles informations faut-il ?",
+          "Ville, durée, surface disponible, produits, objectifs et budget."
+        ]
+      ]
+    }
+  },
+  "sampling": {
+    "it": {
+      "slug": "sampling-attivazioni",
+      "label": "Sampling e attivazioni",
+      "title": "Sampling e brand activation per aziende",
+      "description": "Progettiamo attività di sampling e promozioni sul territorio, integrando materiali, organizzazione operativa e comunicazione.",
+      "intro": "L’obiettivo è creare un contatto concreto con il pubblico: far provare un prodotto, spiegare il brand e raccogliere riscontri utili.",
+      "services": [
+        [
+          "Concept e target",
+          "Definizione del pubblico, formato dell’attivazione e luoghi da valutare."
+        ],
+        [
+          "Materiali e operatività",
+          "Supporti espositivi, grafiche, kit promozionali e coordinamento delle risorse necessarie."
+        ],
+        [
+          "Misurazione",
+          "Definizione di indicatori come campioni distribuiti e interazioni, secondo gli strumenti disponibili."
+        ]
+      ],
+      "faq": [
+        [
+          "Gestite attività in più città?",
+          "Valutiamo progetti multisede in base a calendario, autorizzazioni e disponibilità operativa."
+        ],
+        [
+          "Cosa serve per pianificare?",
+          "Prodotto, quantità, città, periodo, pubblico, budget ed eventuali vincoli di distribuzione."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "sampling-brand-activation",
+      "label": "Sampling & activation",
+      "title": "Product sampling and brand activation",
+      "description": "We plan sampling campaigns and field promotions, combining materials, operational coordination and communication.",
+      "intro": "The goal is to create a tangible connection with audiences: let them try a product, understand the brand and provide useful feedback.",
+      "services": [
+        [
+          "Concept and audience",
+          "Define the audience, activation format and potential locations."
+        ],
+        [
+          "Materials and operations",
+          "Displays, graphics, promotional kits and coordination of required resources."
+        ],
+        [
+          "Measurement",
+          "Define indicators such as samples distributed and interactions, according to available tools."
+        ]
+      ],
+      "faq": [
+        [
+          "Can you organise multi-city campaigns?",
+          "We assess multi-location projects based on dates, permissions and operational availability."
+        ],
+        [
+          "What is needed for planning?",
+          "Product, quantities, cities, period, audience, budget and any distribution constraints."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "sampling-markenaktivierung",
+      "label": "Sampling und Aktivierung",
+      "title": "Produktsampling und Markenaktivierung",
+      "description": "Wir planen Sampling-Kampagnen und Promotion-Aktionen vor Ort und verbinden Materialien, operative Koordination und Kommunikation.",
+      "intro": "Ziel ist ein greifbarer Kontakt zur Zielgruppe: Produkte ausprobieren, Marken erklären und wertvolles Feedback gewinnen.",
+      "services": [
+        [
+          "Konzept und Zielgruppe",
+          "Zielgruppe, Aktivierungsformat und mögliche Standorte definieren."
+        ],
+        [
+          "Materialien und Umsetzung",
+          "Displays, Grafiken, Promotion-Kits und Koordination benötigter Ressourcen."
+        ],
+        [
+          "Messung",
+          "Kennzahlen wie verteilte Proben und Interaktionen entsprechend den verfügbaren Instrumenten definieren."
+        ]
+      ],
+      "faq": [
+        [
+          "Organisieren Sie Aktionen in mehreren Städten?",
+          "Wir prüfen standortübergreifende Projekte abhängig von Terminen, Genehmigungen und Kapazitäten."
+        ],
+        [
+          "Was benötigen Sie für die Planung?",
+          "Produkt, Mengen, Städte, Zeitraum, Zielgruppe, Budget und Vertriebsvorgaben."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "sampling-activation-marque",
+      "label": "Sampling et activation",
+      "title": "Échantillonnage et activation de marque",
+      "description": "Nous concevons des campagnes de sampling et des promotions terrain en associant supports, coordination opérationnelle et communication.",
+      "intro": "L’objectif est de créer un contact tangible avec le public : faire découvrir un produit, expliquer la marque et recueillir des retours utiles.",
+      "services": [
+        [
+          "Concept et cible",
+          "Définir le public, le format d’activation et les lieux envisageables."
+        ],
+        [
+          "Supports et opérations",
+          "Présentoirs, visuels, kits promotionnels et coordination des ressources nécessaires."
+        ],
+        [
+          "Mesure",
+          "Définir des indicateurs comme les échantillons distribués et les interactions selon les outils disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Organisez-vous des campagnes dans plusieurs villes ?",
+          "Nous étudions les projets multisites selon le calendrier, les autorisations et les disponibilités."
+        ],
+        [
+          "Quels éléments faut-il pour planifier ?",
+          "Produit, quantités, villes, période, public, budget et contraintes de distribution."
+        ]
+      ]
+    }
+  },
+  "digital": {
+    "it": {
+      "slug": "marketing-digitale",
+      "label": "Marketing digitale",
+      "title": "Agenzia di marketing digitale e comunicazione",
+      "description": "Strategia digitale, social media, advertising, siti web e lead generation per aziende che vogliono sviluppare la propria presenza online.",
+      "intro": "Colleghiamo contenuti, campagne e percorsi di conversione agli obiettivi aziendali, con attenzione a budget, qualità dei contatti e risultati misurabili.",
+      "services": [
+        [
+          "Strategia e contenuti",
+          "Analisi del pubblico, piano editoriale, messaggi e creatività."
+        ],
+        [
+          "Advertising e acquisizione",
+          "Pianificazione di campagne, landing page e percorsi per generare contatti."
+        ],
+        [
+          "Misurazione e ottimizzazione",
+          "Definizione di KPI, analisi dei risultati e interventi in base ai dati disponibili."
+        ]
+      ],
+      "faq": [
+        [
+          "Gestite anche siti web?",
+          "Sì, valutiamo siti e landing page in funzione degli obiettivi di comunicazione e acquisizione."
+        ],
+        [
+          "Garantite un numero di clienti?",
+          "No: i risultati dipendono da mercato, offerta, budget e altri fattori. Concordiamo obiettivi e criteri di misurazione."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "digital-marketing",
+      "label": "Digital marketing",
+      "title": "Digital marketing and communication agency",
+      "description": "Digital strategy, social media, advertising, websites and lead generation for businesses looking to grow their online presence.",
+      "intro": "We connect content, campaigns and conversion journeys to business objectives, with attention to budgets, lead quality and measurable results.",
+      "services": [
+        [
+          "Strategy and content",
+          "Audience analysis, editorial planning, messaging and creative assets."
+        ],
+        [
+          "Advertising and acquisition",
+          "Campaign planning, landing pages and lead generation journeys."
+        ],
+        [
+          "Measurement and optimisation",
+          "Define KPIs, analyse results and improve based on available data."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you build websites?",
+          "Yes, we assess websites and landing pages according to communication and acquisition objectives."
+        ],
+        [
+          "Do you guarantee a number of customers?",
+          "No. Results depend on the market, offer, budget and other factors. We agree on objectives and measurement criteria."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "digitalmarketing",
+      "label": "Digitalmarketing",
+      "title": "Agentur für Digitalmarketing und Kommunikation",
+      "description": "Digitalstrategie, Social Media, Werbung, Websites und Leadgenerierung für Unternehmen, die ihre Online-Präsenz ausbauen möchten.",
+      "intro": "Wir verbinden Inhalte, Kampagnen und Conversion-Prozesse mit Unternehmenszielen und achten dabei auf Budget, Kontaktqualität und messbare Ergebnisse.",
+      "services": [
+        [
+          "Strategie und Inhalte",
+          "Zielgruppenanalyse, Redaktionsplanung, Botschaften und Kreativmaterialien."
+        ],
+        [
+          "Werbung und Kundengewinnung",
+          "Kampagnenplanung, Landingpages und Prozesse zur Leadgenerierung."
+        ],
+        [
+          "Messung und Optimierung",
+          "Kennzahlen definieren, Ergebnisse analysieren und anhand verfügbarer Daten verbessern."
+        ]
+      ],
+      "faq": [
+        [
+          "Erstellen Sie auch Websites?",
+          "Ja, wir prüfen Websites und Landingpages nach Kommunikations- und Akquisitionszielen."
+        ],
+        [
+          "Garantieren Sie eine bestimmte Kundenzahl?",
+          "Nein. Ergebnisse hängen von Markt, Angebot, Budget und weiteren Faktoren ab. Ziele und Messkriterien werden abgestimmt."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "marketing-digital",
+      "label": "Marketing digital",
+      "title": "Agence de marketing digital et communication",
+      "description": "Stratégie digitale, réseaux sociaux, publicité, sites web et génération de leads pour les entreprises souhaitant développer leur présence en ligne.",
+      "intro": "Nous relions contenus, campagnes et parcours de conversion aux objectifs de l’entreprise, en tenant compte du budget, de la qualité des contacts et des résultats mesurables.",
+      "services": [
+        [
+          "Stratégie et contenus",
+          "Analyse du public, planning éditorial, messages et créations."
+        ],
+        [
+          "Publicité et acquisition",
+          "Planification des campagnes, pages d’atterrissage et parcours de génération de leads."
+        ],
+        [
+          "Mesure et optimisation",
+          "Définir les indicateurs, analyser les résultats et améliorer selon les données disponibles."
+        ]
+      ],
+      "faq": [
+        [
+          "Créez-vous des sites web ?",
+          "Oui, nous étudions sites et pages d’atterrissage selon les objectifs de communication et d’acquisition."
+        ],
+        [
+          "Garantissez-vous un nombre de clients ?",
+          "Non. Les résultats dépendent du marché, de l’offre, du budget et d’autres facteurs. Nous convenons des objectifs et critères de mesure."
+        ]
+      ]
+    }
+  },
+  "gadgets": {
+    "it": {
+      "slug": "gadget-personalizzati",
+      "label": "Gadget personalizzati",
+      "title": "Gadget aziendali e abbigliamento personalizzato",
+      "description": "Selezioniamo e coordiniamo la personalizzazione di gadget, articoli promozionali e abbigliamento per aziende, eventi e fiere.",
+      "intro": "Un articolo promozionale deve essere utile, coerente con il brand e adeguato alla distribuzione prevista. Definiamo insieme prodotto e personalizzazione.",
+      "services": [
+        [
+          "Selezione articoli",
+          "Valutazione di prodotti, materiali, quantità e destinazione d’uso."
+        ],
+        [
+          "Personalizzazione",
+          "Adattamento del logo e verifica delle tecniche applicabili al prodotto."
+        ],
+        [
+          "Produzione e consegna",
+          "Coordinamento dei fornitori, approvazione delle specifiche e consegna concordata."
+        ]
+      ],
+      "faq": [
+        [
+          "Esiste un ordine minimo?",
+          "Dipende dal prodotto e dalla tecnica di personalizzazione; lo verifichiamo nel preventivo."
+        ],
+        [
+          "Posso abbinare gadget e materiali per una fiera?",
+          "Sì, possiamo integrarli nella stessa proposta con stampa, grafica e allestimento."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "promotional-products",
+      "label": "Promotional products",
+      "title": "Custom promotional products and branded clothing",
+      "description": "We source and coordinate custom promotional items, giveaways and branded clothing for businesses, events and exhibitions.",
+      "intro": "A promotional item should be useful, consistent with the brand and suitable for its intended distribution. We define the product and branding together.",
+      "services": [
+        [
+          "Product selection",
+          "Assess items, materials, quantities and intended use."
+        ],
+        [
+          "Customisation",
+          "Adapt the logo and check suitable branding methods for the product."
+        ],
+        [
+          "Production and delivery",
+          "Supplier coordination, specification approval and agreed delivery."
+        ]
+      ],
+      "faq": [
+        [
+          "Is there a minimum order?",
+          "It depends on the product and branding method; we confirm this in the quotation."
+        ],
+        [
+          "Can I combine giveaways with exhibition materials?",
+          "Yes, we can integrate them with printing, graphics and exhibition builds."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "werbeartikel",
+      "label": "Werbeartikel",
+      "title": "Personalisierte Werbeartikel und Firmenbekleidung",
+      "description": "Wir wählen Werbeartikel, Giveaways und gebrandete Kleidung für Unternehmen, Events und Messen aus und koordinieren die Personalisierung.",
+      "intro": "Ein Werbeartikel sollte nützlich sein, zur Marke passen und für den vorgesehenen Einsatz geeignet sein. Produkt und Branding stimmen wir gemeinsam ab.",
+      "services": [
+        [
+          "Produktauswahl",
+          "Artikel, Materialien, Mengen und Einsatzzweck bewerten."
+        ],
+        [
+          "Personalisierung",
+          "Logo anpassen und geeignete Veredelungsmethoden prüfen."
+        ],
+        [
+          "Produktion und Lieferung",
+          "Lieferantenkoordination, Freigabe der Spezifikationen und vereinbarte Lieferung."
+        ]
+      ],
+      "faq": [
+        [
+          "Gibt es eine Mindestbestellmenge?",
+          "Das hängt von Produkt und Veredelung ab und wird im Angebot geprüft."
+        ],
+        [
+          "Kann ich Werbeartikel mit Messematerial kombinieren?",
+          "Ja, wir können sie mit Druck, Grafik und Messebau in einem Angebot verbinden."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "objets-publicitaires",
+      "label": "Objets publicitaires",
+      "title": "Objets publicitaires et vêtements personnalisés",
+      "description": "Nous sélectionnons et coordonnons la personnalisation d’objets promotionnels, de cadeaux et de vêtements pour entreprises, événements et salons.",
+      "intro": "Un objet publicitaire doit être utile, cohérent avec la marque et adapté à la distribution prévue. Nous définissons ensemble le produit et sa personnalisation.",
+      "services": [
+        [
+          "Sélection des articles",
+          "Évaluer les produits, matériaux, quantités et usages."
+        ],
+        [
+          "Personnalisation",
+          "Adapter le logo et vérifier les techniques adaptées au produit."
+        ],
+        [
+          "Production et livraison",
+          "Coordination des fournisseurs, validation des spécifications et livraison convenue."
+        ]
+      ],
+      "faq": [
+        [
+          "Existe-t-il une quantité minimale ?",
+          "Elle dépend du produit et de la technique de marquage ; nous la vérifions dans le devis."
+        ],
+        [
+          "Puis-je associer objets et supports de salon ?",
+          "Oui, nous pouvons les intégrer à une proposition avec impression, graphisme et aménagement."
+        ]
+      ]
+    }
+  }
+};
+export const COMMERCIAL_KEYS = Object.keys(COMMERCIAL);
+export const SERVICE_COMMON = {
+  "it": {
+    "heading": "Come possiamo supportarti",
+    "faq": "Domande frequenti",
+    "cta": "Richiedi un preventivo",
+    "back": "Tutti i servizi",
+    "related": "Servizi correlati",
+    "index": "Approfondisci i nostri servizi",
+    "intro": "Scopri come possiamo supportare il tuo progetto, dalla strategia alla realizzazione.",
+    "brief": "Parliamo del tuo progetto"
+  },
+  "en": {
+    "heading": "How we can support you",
+    "faq": "Frequently asked questions",
+    "cta": "Request a quote",
+    "back": "All services",
+    "related": "Related services",
+    "index": "Explore our services",
+    "intro": "Discover how we can support your project, from strategy to delivery.",
+    "brief": "Let's discuss your project"
+  },
+  "de": {
+    "heading": "Wie wir Sie unterstützen",
+    "faq": "Häufig gestellte Fragen",
+    "cta": "Angebot anfragen",
+    "back": "Alle Leistungen",
+    "related": "Verwandte Leistungen",
+    "index": "Unsere Leistungen im Detail",
+    "intro": "Entdecken Sie, wie wir Ihr Projekt von der Strategie bis zur Umsetzung begleiten.",
+    "brief": "Sprechen wir über Ihr Projekt"
+  },
+  "fr": {
+    "heading": "Comment nous pouvons vous accompagner",
+    "faq": "Questions fréquentes",
+    "cta": "Demander un devis",
+    "back": "Tous les services",
+    "related": "Services associés",
+    "index": "Découvrez nos services en détail",
+    "intro": "Découvrez comment nous accompagnons votre projet, de la stratégie à la réalisation.",
+    "brief": "Parlons de votre projet"
+  }
+};
+export const RELATED = {"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const SERVICE_MEDIA = {"print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};

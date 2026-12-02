@@ -5,13 +5,15 @@ import fs from "fs";
 import path from "path";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
+import { EXHIBITION } from "../src/exhibition.js";
+import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
+import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
 const dist = path.resolve("dist");
 const tpl = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const OG = { it: "/og-image.png", en: "/og-image-en.png", de: "/og-image-de.png", fr: "/og-image-fr.png" };
-const today = new Date().toISOString().slice(0, 10);
 
 const ld = (lang) => JSON.stringify({
   "@context": "https://schema.org", "@type": "ProfessionalService",
@@ -40,9 +42,19 @@ function block(page, lang) {
     `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
   );
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
+  if (COMMERCIAL[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:COMMERCIAL[page][lang].title,description:COMMERCIAL[page][lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
+  if (page === "stand") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:EXHIBITION[lang].title,description:EXHIBITION[lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:["Italy","Europe"]})}</script>`);
   return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
 }
-const render = (page, lang) => tpl.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, () => block(page, lang)).replace(/<html lang="[^"]*"/, `<html lang="${lang}"`);
+const render = (page, lang) => {
+  const route = pathFor(page, lang);
+  const content = renderPage(page, lang);
+  if (!content.includes('id="main-content"')) throw new Error(`Missing prerendered content: ${page}/${lang}`);
+  if (page !== "notfound" && !/<h1(?:\s|>)/.test(content)) throw new Error(`Missing primary heading: ${page}/${lang}`);
+  const markup = page === "notfound" ? `<div id="root">${content}</div>` : `<div id="root" data-prerender-path="${esc(route)}">${content}</div>`;
+  if (!tpl.includes('<div id="root"></div>')) throw new Error("Missing HTML root");
+  return tpl.replace(/<!--seo:start-->[\s\S]*?<!--seo:end-->/, () => block(page, lang)).replace(/<html lang="[^"]*"/, `<html lang="${lang}"`).replace('<div id="root"></div>', () => markup);
+};
 const write = (file, html) => { fs.mkdirSync(path.dirname(file), { recursive: true }); fs.writeFileSync(file, html); };
 
 let n = 0;
@@ -55,8 +67,26 @@ write(path.join(dist, "404.html"), render("notfound", "it"));
 const urls = [];
 for (const page of PAGES) for (const lang of LANGS) {
   const alts = [...LANGS, "x-default"].map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + pathFor(page, l === "x-default" ? "it" : l)}" />`).join("\n");
-  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n    <lastmod>${today}</lastmod>\n${alts}\n  </url>`);
+  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n${alts}\n  </url>`);
 }
 write(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
 write(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`SEO: ${n} pagine generate + 404.html, sitemap.xml, robots.txt (${SITE})`);
+console.log(`SEO: ${n} pagine prerenderizzate + 404.html, sitemap.xml, robots.txt (${SITE})`);
+
+// Fail deployment if routes, canonical, alternate links or content are missing.
+const seen = new Set();
+for (const lang of LANGS) for (const page of PAGES) {
+  const route = pathFor(page, lang);
+  if (seen.has(route)) throw new Error("Duplicate route " + route);
+  seen.add(route);
+  const html = fs.readFileSync(path.join(dist, route, "index.html"), "utf8");
+  if (!html.includes('<link rel="canonical" href="' + SITE + route + '"')) throw new Error("Canonical mismatch " + route);
+  for (const l of [...LANGS,"x-default"]) if (!html.includes('hreflang="' + l + '" href="' + SITE + pathFor(page,l==="x-default"?"it":l) + '"')) throw new Error("Hreflang mismatch " + route);
+  if (!html.includes('data-prerender-path="' + route + '"')) throw new Error("Prerender mismatch " + route);
+  if (!html.includes('href="' + pathFor("stand",lang) + '"')) throw new Error("Missing exhibition link " + route);
+}
+for (const lang of LANGS) {
+  const html = fs.readFileSync(path.join(dist, pathFor("servizi",lang), "index.html"), "utf8");
+  for (const key of COMMERCIAL_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing service link " + key + "/" + lang);
+}
+console.log("SEO checks passed: " + seen.size + " unique routes, canonical, hreflang, content and internal links.");

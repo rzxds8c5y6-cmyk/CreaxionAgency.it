@@ -123,7 +123,7 @@ export const founders = () => [
 export const heroPanels = () => [
   [tr("Brand & digital"), tr("Strategia, social e performance."), "servizi", true],
   [tr("Eventi e congressi"), tr("Organizzazione multilingue, in più paesi."), "eventi", false],
-  [tr("Stand fieristici"), tr("Progettazione e allestimento."), "eventi", true],
+  [tr("Stand fieristici"), tr("Progettazione e allestimento."), "stand", true],
   [tr("Service a 360°"), tr("Dall'idea alla realizzazione."), "eventi", false],
 ];
 

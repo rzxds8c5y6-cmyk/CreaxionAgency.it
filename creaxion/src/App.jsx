@@ -1,4 +1,4 @@
-import { Suspense, lazy, useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
 import { refreshScroll, scrollToTop, startSmoothScroll } from "./lib/smooth.js";
@@ -12,10 +12,13 @@ import { ContattiPage } from "./pages/Contatti.jsx";
 import { LangNotice } from "./components/ui.jsx";
 import { NotFoundPage } from "./pages/NotFound.jsx";
 import { HomePage } from "./pages/Home.jsx";
+import { ExhibitionPage } from "./pages/Exhibition.jsx";
+import { CommercialPage } from "./pages/Commercial.jsx";
+import { COMMERCIAL } from "./commercial.js";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 
-const PrivacyPolicy = lazy(() => import("./Privacy.jsx").then((m) => ({ default: m.PrivacyPolicy })));
+import { PrivacyPolicy } from "./Privacy.jsx";
 
 // ─── ROOT ─────────────────────────────────────────────────────────────────────────
 
@@ -23,11 +26,12 @@ function initialLocation() {
   return parsePath(window.location.pathname);
 }
 
-export default function App() {
-  const [loc, setLoc] = useState(initialLocation);
-  const [showCookieBanner, setShowCookieBanner] = useState(
-    () => !["granted", "denied"].includes(getAnalyticsConsent())
-  );
+export default function App({ initialLoc } = {}) {
+  const [loc, setLoc] = useState(() => initialLoc ?? initialLocation());
+  const [showCookieBanner, setShowCookieBanner] = useState(false);
+  useEffect(() => {
+    setShowCookieBanner(!["granted", "denied"].includes(getAnalyticsConsent()));
+  }, []);
   const { lang, page } = loc;
   setLang(lang); // prima del render dei figli: tutti i testi usano questa lingua
   const locRef = useRef(loc);
@@ -99,17 +103,19 @@ export default function App() {
 
   const renderPage = () => {
     const props = { setPage: navigate };
+    if (COMMERCIAL[page]) return <CommercialPage key={page} service={page} {...props} />;
     switch (page) {
       case "agenzia":  return <AgenziaPage  {...props} />;
       case "servizi":  return <ServiziPage  {...props} />;
       case "eventi":   return <EventiPage   {...props} />;
+      case "stand":    return <ExhibitionPage {...props} />;
       case "progetti": return <ProgettiPage {...props} />;
       case "contatti": return <ContattiPage />;
       case "privacy":
         return (
           <><LangNotice>{tr(
               "Questa pagina è disponibile solo in italiano, lingua del documento legalmente vincolante."
-            )}</LangNotice><Suspense fallback={null}><PrivacyPolicy /></Suspense></>
+            )}</LangNotice><PrivacyPolicy /></>
         );
       case "notfound": return <NotFoundPage {...props} />;
       default:         return <HomePage    {...props} />;
