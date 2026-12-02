@@ -118,6 +118,7 @@ const SpotlightCard = ({
     };
 
     const paint = s => {
+      if (state.presence === 0 && !s.ambient) { light.style.opacity = "0"; edge.style.opacity = "0"; noise.style.opacity = "0"; return; }
       const size = s.size * (1 + 0.2 * state.flare);
       const boost = 1 + 0.7 * state.flare;
       const fill = gradient(s, size, state.x, state.y, s.fill);
@@ -143,7 +144,7 @@ const SpotlightCard = ({
 
     const tick = now => {
       raf = 0;
-      if (!alive) return;
+      if (!alive || !state.visible) return;
       const s = settingsRef.current;
       const dt = Math.min(0.05, Math.max(0.001, (now - last) / 1000));
       last = now;
@@ -197,7 +198,7 @@ const SpotlightCard = ({
     wakeRef.current = wake;
 
     const onMove = event => {
-      if (!state.visible) return;
+      if (!state.visible || event.pointerType === "touch") return;
       pointer.x = event.clientX;
       pointer.y = event.clientY;
       pointer.active = true;
@@ -232,7 +233,7 @@ const SpotlightCard = ({
       wake();
     };
     const onScroll = () => {
-      if (pointer.active || state.presence > 0) wake();
+      if (state.visible && (pointer.active || state.presence > 0)) wake();
     };
 
     const observer = new IntersectionObserver(entries => {
@@ -245,7 +246,7 @@ const SpotlightCard = ({
       }
     });
     observer.observe(root);
-    window.addEventListener('pointermove', onMove);
+    window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('pointerup', onUp);
     window.addEventListener('pointercancel', onUp);
     window.addEventListener('scroll', onScroll, { capture: true, passive: true });

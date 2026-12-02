@@ -352,10 +352,12 @@ const SplitText = ({
 
       if (revealed) queue();
 
-      el.addEventListener('pointerenter', onEnter);
-      el.addEventListener('pointermove', onMove);
-      el.addEventListener('pointerleave', onLeave);
-      el.addEventListener('click', onClick);
+      if (hoverEffect !== 'none' || trigger === 'hover') {
+        el.addEventListener('pointerenter', onEnter, { passive: true });
+        el.addEventListener('pointermove', onMove, { passive: true });
+        el.addEventListener('pointerleave', onLeave, { passive: true });
+      }
+      if (trigger === 'click') el.addEventListener('click', onClick);
 
       return () => {
         cancelAnimationFrame(raf);
