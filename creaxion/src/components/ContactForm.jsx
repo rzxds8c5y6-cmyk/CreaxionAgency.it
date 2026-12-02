@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { getLang, tr } from "../i18n.js";
 import { Button, Icon } from "./ui.jsx";
+import { FormSelect } from "./FormSelect.jsx";
 import { trackEvent } from "../lib/analytics.js";
 import { pathFor } from "../routes.js";
 import { FAIRS, FAIR_KEYS } from "../fairs.js";
@@ -86,11 +87,7 @@ export function ContactForm() {
   return (
     <form id="quote-form" onSubmit={handleSubmit} noValidate className="scroll-mt-24 rounded-3xl border border-white/10 bg-white/[0.03] p-8">
       <h3 className="text-xl font-bold mb-6">{tr("Raccontaci il tuo progetto")}</h3>
-      <label className="mb-5 block text-sm text-white/70">{c.kind}
-        <select className={inputStyle+" mt-2"} value={kind} onChange={e=>setKind(e.target.value)}>
-          <option value="general">{c.general}</option><option value="stand">{c.stand}</option>
-        </select>
-      </label>
+      <FormSelect className="mb-5" label={c.kind} value={kind} onChange={setKind} options={[{value:"general",label:c.general},{value:"stand",label:c.stand}]} />
       <div className="grid gap-4 md:grid-cols-2">
         {field("nome",     tr("Nome *"))}
         {field("azienda",  tr("Azienda"))}
@@ -100,21 +97,10 @@ export function ContactForm() {
           <legend className="px-2 text-sm font-semibold text-cyan-400">{c.details}</legend>
           <p className="mb-4 text-xs leading-5 text-white/55">{c.note}</p>
           <div className="grid gap-4 md:grid-cols-2">
-            <label className="block text-sm text-white/70 md:col-span-2">{c.fair}
-              <select className={inputStyle+" mt-2"} value={details.fair} onChange={e=>update("fair",e.target.value)}>
-                <option value="">{c.other}</option>
-                {FAIR_KEYS.map(key=><option key={key} value={key}>{FAIRS[key].name} 2027</option>)}
-              </select>
-            </label>
-            {!details.fair && quoteField("fairName",c.fairName)}
-            {quoteField("city",c.city)}{quoteField("date",c.date)}
+            <FormSelect className="md:col-span-2" label={c.fair} value={details.fair} onChange={value=>update("fair",value)} options={[{value:"",label:c.other},...FAIR_KEYS.map(key=>({value:key,label:FAIRS[key].name+" 2027"}))]} />
+            {!details.fair && <>{quoteField("fairName",c.fairName)}{quoteField("city",c.city)}{quoteField("date",c.date)}</>}
             {quoteField("area",c.area,"number")}
-            <label className="block text-sm text-white/70">{c.budget}
-              <select className={inputStyle+" mt-2"} value={details.budget} onChange={e=>update("budget",e.target.value)}>
-                <option value="">{c.choose}</option>
-                {["< 3000","3000–5000","5000–10000","10000–20000","20000–50000","> 50000"].map(v=><option key={v} value={v}>{v} €</option>)}
-              </select>
-            </label>
+            <FormSelect label={c.budget} value={details.budget} onChange={value=>update("budget",value)} options={[{value:"",label:c.choose},...["< 3000","3000–5000","5000–10000","10000–20000","20000–50000","> 50000"].map(v=>({value:v,label:v+" €"}))]} />
             <fieldset className="md:col-span-2"><legend className="mb-3 text-sm text-white/70">{c.services}</legend>
               <div className="grid gap-3">{SERVICE_IDS.map((id,i)=><label key={id} className="flex items-start gap-3 text-sm text-white/70">
                 <input type="checkbox" className="mt-1 accent-cyan-400" checked={details.services.includes(id)} onChange={e=>setDetails(d=>({...d,services:e.target.checked?[...d.services,id]:d.services.filter(v=>v!==id)}))}/>{c.options[i]}
