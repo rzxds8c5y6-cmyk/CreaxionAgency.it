@@ -1,4 +1,5 @@
 import { getLang } from "../i18n.js";
+import { quoteHref } from "../quote.js";
 import { FAIRS, FAIR_KEYS, FAIR_COPY, COUNTRY, fairSeo } from "../fairs.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 const locales = {it:"it-IT",en:"en-GB",de:"de-DE",fr:"fr-FR"};
@@ -25,7 +26,7 @@ export function FairPage({fairKey,setPage}) {
   return <Container>
     <section className="grid items-center gap-12 py-20 lg:grid-cols-2">
       <div><SectionTitle as="h1" eyebrow={c.eyebrow} title={seo.title} text={seo.description}/>
-        <div className="mt-8"><NavLink page="contatti" onNavigate={setPage} className={action}>{c.cta}<Icon name="arrow" size={16}/></NavLink></div>
+        <div className="mt-8"><a href={quoteHref(lang,fairKey)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
       </div>
       <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8">
         <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">{c.dateLabel}</p>
@@ -41,7 +42,7 @@ export function FairPage({fairKey,setPage}) {
     </section>
     <section className="grid gap-12 py-20 lg:grid-cols-2">
       <div><SectionTitle title={c.check}/><ul className="mt-8 space-y-4">{c.items.map(x=><li key={x} className="flex items-start gap-3 text-white/70"><span className="mt-1 text-cyan-400"><Icon name="check" size={16}/></span>{x}</li>)}</ul>
-      <div className="mt-8 flex flex-wrap items-center gap-4"><NavLink page="contatti" onNavigate={setPage} className={action}>{c.cta}<Icon name="arrow" size={16}/></NavLink><NavLink page="stand" onNavigate={setPage} className="text-sm text-cyan-400 hover:underline">{c.stand}</NavLink></div></div>
+      <div className="mt-8 flex flex-wrap items-center gap-4"><a href={quoteHref(lang,fairKey)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a><NavLink page="stand" onNavigate={setPage} className="text-sm text-cyan-400 hover:underline">{c.stand}</NavLink></div></div>
       <div className="self-start rounded-3xl border border-white/10 bg-white/[0.03] p-8"><p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">Think. Create. Convert.</p><p className="mt-5 leading-7 text-white/60">{c.notice}</p></div>
     </section>
     <FairDirectory setPage={setPage} except={fairKey}/>

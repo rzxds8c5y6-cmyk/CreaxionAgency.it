@@ -4,7 +4,7 @@ Via Monte di Casa, San Cesareo (RM)
 P.IVA: 18247171004
 Email: info@creaxionagency.it
 Tel: 331 783 9690`],
-  ["2. Dati raccolti", `Form di contatto: nome, ragione sociale, email, telefono e messaggio.
+  ["2. Dati raccolti", `Form di contatto: nome, ragione sociale, email, telefono e messaggio. Per i preventivi fieristici, eventuali informazioni facoltative sulla manifestazione, sede, superficie, budget, periodo e servizi richiesti. Questi dati sono utilizzati per rispondere alla richiesta e predisporre un preventivo, non inviati a Google Analytics.
 
 Dati tecnici: indirizzo IP e dati di navigazione sono trattati dai fornitori tecnici (hosting) per il funzionamento e la sicurezza del sito.
 
