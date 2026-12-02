@@ -21,6 +21,7 @@ export function quoteFromSearch(search) {
 }
 export function quotePayload(kind, details) {
   if (kind !== "stand") return {tipo_richiesta:"generale"};
-  const fair=Object.hasOwn(FAIRS,details.fair)?FAIRS[details.fair].name+" 2027":details.fairName.trim();
-  return {tipo_richiesta:"preventivo_stand",fiera:fair,citta:details.city.trim(),superficie_mq:details.area,budget_eur:details.budget,periodo:details.date.trim(),servizi_richiesti:details.services.join(", ")};
+  const known = Object.hasOwn(FAIRS, details.fair) ? FAIRS[details.fair] : null;
+  const fair = known ? known.name + " 2027" : details.fairName.trim();
+  return {tipo_richiesta:"preventivo_stand",fiera:fair,citta:known?known.city:details.city.trim(),superficie_mq:details.area,budget_eur:details.budget,periodo:known?known.start+" – "+known.end:details.date.trim(),servizi_richiesti:details.services.join(", ")};
 }
