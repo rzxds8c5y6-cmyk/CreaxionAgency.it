@@ -153,7 +153,7 @@ function Caption({ active, onSelect, paused, autoplay, steps }) {
           <button key={p.word} type="button" tabIndex={-1} onClick={() => onSelect(i)} className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/15">
             {active === i && (
               <span key={`${active}-${autoplay}`} className="block h-full rounded-full"
-                style={{ background: p.color, width: "100%", animation: autoplay ? "embfill 3.4s linear forwards" : "none" }} />
+                style={{ background: p.color, width: "100%", transformOrigin: "left", animation: autoplay ? "embfill 3.4s linear forwards" : "none" }} />
             )}
           </button>
         ))}

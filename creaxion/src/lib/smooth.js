@@ -1,5 +1,4 @@
 import { useSyncExternalStore } from "react";
-import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -18,21 +17,10 @@ export function useReducedMotion() {
   return useSyncExternalStore(subscribeMotion, reduceMotion, () => false);
 }
 
-let lenis = null;
 let refreshFrame = 0;
 
-// Scroll fluido (Lenis) sincronizzato con GSAP ScrollTrigger
-export function startSmoothScroll() {
-  if (reduceMotion() || window.matchMedia('(pointer: coarse) and (hover: none)').matches) return () => {};
-  lenis = new Lenis({ lerp: 0.1 });
-  lenis.on("scroll", ScrollTrigger.update);
-  const tick = (t) => lenis.raf(t * 1000);
-  gsap.ticker.add(tick);
-  return () => { gsap.ticker.remove(tick); lenis.destroy(); lenis = null; };
-}
-
-export const scrollToTop = () =>
-  lenis ? lenis.scrollTo(0, { immediate: true }) : window.scrollTo({ top: 0 });
+// Keep native wheel, trackpad and touch scrolling. GSAP observes native scroll.
+export const scrollToTop = () => window.scrollTo({ top: 0, behavior: "instant" });
 
 export const refreshScroll = () => {
   cancelAnimationFrame(refreshFrame);

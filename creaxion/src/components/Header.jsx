@@ -20,7 +20,7 @@ export function Header({ page, setPage, onSwitchLang }) {
   useEffect(() => { setOpen(false); }, [page]);
 
   return (
-    <header className={`sticky top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-white/10 bg-black/85 shadow-2xl shadow-black/50 backdrop-blur-xl" : "border-b border-transparent bg-transparent backdrop-blur-sm"}`}>
+    <header className={`sticky top-0 z-50 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ${scrolled ? "border-b border-white/10 bg-black/85 shadow-2xl shadow-black/50 backdrop-blur-xl" : "border-b border-transparent bg-transparent backdrop-blur-sm"}`}>
       <Container className="flex items-center justify-between py-4">
         <Logo size="md" href={pathFor("home", getLang())} onClick={() => setPage("home")} />
         <nav className="hidden items-center gap-4 text-[13px] font-medium lg:flex xl:gap-7 xl:text-sm" aria-label={tr("Navigazione principale")}>

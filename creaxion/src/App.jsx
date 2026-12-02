@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
-import { refreshScroll, scrollToTop, startSmoothScroll } from "./lib/smooth.js";
+import { refreshScroll, scrollToTop } from "./lib/smooth.js";
 import { applySeo } from "./seo.js";
 import { getAnalyticsConsent, setAnalyticsConsent, trackPageView, trackEvent } from "./lib/analytics.js";
 import { AgenziaPage } from "./pages/Agenzia.jsx";
@@ -100,7 +100,6 @@ export default function App({ initialLoc } = {}) {
     document.getElementById("main-content")?.focus({ preventScroll: true });
   }, [page, lang]);
 
-  useEffect(() => startSmoothScroll(), []);
   useEffect(() => { refreshScroll(); }, [page]);
 
   const renderPage = () => {
