@@ -19,6 +19,8 @@ import { FAIRS } from "./fairs.js";
 import { FairPage } from "./pages/Fair.jsx";
 import { MARKETS } from "./markets.js";
 import { MarketPage } from "./pages/Market.jsx";
+import { ARTICLES } from "./magazine.js";
+import { MagazinePage, ArticlePage } from "./pages/Magazine.jsx";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 
@@ -106,6 +108,8 @@ export default function App({ initialLoc } = {}) {
 
   const renderPage = () => {
     const props = { setPage: navigate };
+    if (Object.hasOwn(ARTICLES,page)) return <ArticlePage key={page} article={page} {...props}/>;
+    if (page === "magazine") return <MagazinePage {...props}/>;
     if (Object.hasOwn(MARKETS,page)) return <MarketPage key={page} market={page} {...props}/>;
     if (FAIRS[page]) return <FairPage key={page} fairKey={page} {...props} />;
     if (COMMERCIAL[page]) return <CommercialPage key={page} service={page} {...props} />;

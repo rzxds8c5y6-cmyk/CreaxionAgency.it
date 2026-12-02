@@ -1,0 +1,31 @@
+import { getLang } from "../i18n.js";
+import { MAGAZINE, ARTICLES, ARTICLE_KEYS, ARTICLE_DATE, ARTICLE_SOURCES } from "../magazine.js";
+import { quoteHref } from "../quote.js";
+import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
+const action="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors";
+export function GuideDirectory({setPage,except,showTitle=true}) {
+  const lang=getLang(),c=MAGAZINE[lang];
+  return <section className="border-y border-white/10 py-16">
+    {showTitle&&<SectionTitle title={except?c.related:c.guides}/>}
+    <div className="mt-8 grid gap-6 md:grid-cols-2">{ARTICLE_KEYS.filter(k=>k!==except).map(key=>{const a=ARTICLES[key][lang];return <NavLink key={key} page={key} onNavigate={setPage} className="card-glow block rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+      <h3 className="flex items-start justify-between gap-4 text-xl font-bold">{a.title}<span className="shrink-0 text-cyan-400"><Icon name="arrow" size={16}/></span></h3><p className="mt-4 leading-7 text-white/60">{a.description}</p>
+    </NavLink>;})}</div>
+    {showTitle&&<NavLink page="magazine" onNavigate={setPage} className="mt-8 inline-block text-sm text-cyan-400 hover:underline">{c.all}</NavLink>}
+  </section>;
+}
+export function MagazinePage({setPage}) {
+  const c=MAGAZINE[getLang()];
+  return <Container><section className="py-20"><SectionTitle as="h1" eyebrow="CreaXion" title={c.title} text={c.intro}/></section><GuideDirectory setPage={setPage} showTitle={false}/></Container>;
+}
+export function ArticlePage({article,setPage}) {
+  const lang=getLang(),a=ARTICLES[article][lang],c=MAGAZINE[lang];
+  const date=new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"UTC"}).format(new Date(ARTICLE_DATE));
+  return <Container><article className="mx-auto max-w-3xl py-20">
+    <NavLink page="magazine" onNavigate={setPage} className="text-sm text-cyan-400 hover:underline">{c.all}</NavLink>
+    <div className="mt-8"><SectionTitle as="h1" eyebrow={c.guides} title={a.title} text={a.intro}/></div>
+    <p className="mt-6 text-sm text-white/50">CreaXion Agency · {c.published} <time dateTime={ARTICLE_DATE}>{date}</time></p>
+    <div className="mt-12 space-y-12">{a.sections.map(([t,d])=><section key={t}><h2 className="text-2xl font-bold">{t}</h2><p className="mt-4 leading-8 text-white/70">{d}</p></section>)}</div>
+    <section className="mt-12 border-t border-white/10 pt-8"><h2 className="text-lg font-bold">{c.source}</h2><ul className="mt-4 space-y-3">{ARTICLE_SOURCES[article].map(([label,url])=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:underline">{label}</a></li>)}</ul></section>
+    <div className="mt-10"><a href={quoteHref(lang)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
+  </article><GuideDirectory setPage={setPage} except={article}/></Container>;
+}
