@@ -13,6 +13,8 @@ import { LangNotice } from "./components/ui.jsx";
 import { NotFoundPage } from "./pages/NotFound.jsx";
 import { HomePage } from "./pages/Home.jsx";
 import { ExhibitionPage } from "./pages/Exhibition.jsx";
+import { CommercialPage } from "./pages/Commercial.jsx";
+import { COMMERCIAL } from "./commercial.js";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 
@@ -101,6 +103,7 @@ export default function App({ initialLoc } = {}) {
 
   const renderPage = () => {
     const props = { setPage: navigate };
+    if (COMMERCIAL[page]) return <CommercialPage key={page} service={page} {...props} />;
     switch (page) {
       case "agenzia":  return <AgenziaPage  {...props} />;
       case "servizi":  return <ServiziPage  {...props} />;

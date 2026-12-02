@@ -1,6 +1,7 @@
 import { tr } from "../i18n.js";
 import { Container, SectionTitle } from "../components/ui.jsx";
 import { CtaBanner, OfflineCards, ServiceCards } from "../components/sections.jsx";
+import { ServiceDirectory } from "./Commercial.jsx";
 
 export function ServiziPage({ setPage }) {
   return (
@@ -20,6 +21,7 @@ export function ServiziPage({ setPage }) {
           <OfflineCards />
         </div>
       </section>
+      <ServiceDirectory setPage={setPage} />
       <CtaBanner setPage={setPage} />
     </Container>
   );

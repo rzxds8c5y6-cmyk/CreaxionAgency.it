@@ -1,5 +1,6 @@
 import { SITE, LANGS, pathFor } from "./routes.js";
 import { EXHIBITION } from "./exhibition.js";
+import { COMMERCIAL } from "./commercial.js";
 // [titolo, descrizione] per pagina e lingua
 export const META = {
   it: {
@@ -45,7 +46,7 @@ export const META = {
 };
 export const HOME_TITLE = (lang) => META[lang].home[0];
 export function seoFor(page, lang) {
-  const [t, d] = page === "stand" ? [EXHIBITION[lang].title, EXHIBITION[lang].description] : (META[lang][page] ?? META[lang].notfound);
+  const [t, d] = page === "stand" ? [EXHIBITION[lang].title, EXHIBITION[lang].description] : COMMERCIAL[page] ? [COMMERCIAL[page][lang].title, COMMERCIAL[page][lang].description] : (META[lang][page] ?? META[lang].notfound);
   return { title: page === "home" ? t : `${t} — CreaXion Agency`, description: d };
 }
 export const OG_LOCALE = { it: "it_IT", en: "en_GB", de: "de_DE", fr: "fr_FR" };

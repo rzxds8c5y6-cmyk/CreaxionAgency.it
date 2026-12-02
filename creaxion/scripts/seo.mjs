@@ -6,6 +6,7 @@ import path from "path";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
 import { EXHIBITION } from "../src/exhibition.js";
+import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -41,6 +42,7 @@ function block(page, lang) {
     `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
   );
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
+  if (COMMERCIAL[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:COMMERCIAL[page][lang].title,description:COMMERCIAL[page][lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (page === "stand") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:EXHIBITION[lang].title,description:EXHIBITION[lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:["Italy","Europe"]})}</script>`);
   return "<!--seo:start-->\n    " + head.join("\n    ") + "\n    <!--seo:end-->";
 }
@@ -82,5 +84,9 @@ for (const lang of LANGS) for (const page of PAGES) {
   for (const l of [...LANGS,"x-default"]) if (!html.includes('hreflang="' + l + '" href="' + SITE + pathFor(page,l==="x-default"?"it":l) + '"')) throw new Error("Hreflang mismatch " + route);
   if (!html.includes('data-prerender-path="' + route + '"')) throw new Error("Prerender mismatch " + route);
   if (!html.includes('href="' + pathFor("stand",lang) + '"')) throw new Error("Missing exhibition link " + route);
+}
+for (const lang of LANGS) {
+  const html = fs.readFileSync(path.join(dist, pathFor("servizi",lang), "index.html"), "utf8");
+  for (const key of COMMERCIAL_KEYS) if (!html.includes('href="' + pathFor(key,lang) + '"')) throw new Error("Missing service link " + key + "/" + lang);
 }
 console.log("SEO checks passed: " + seen.size + " unique routes, canonical, hreflang, content and internal links.");

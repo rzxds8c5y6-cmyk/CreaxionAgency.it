@@ -45,7 +45,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
         <div>
           <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-white/35">{tr("Servizi")}</h3>
           <ul className="mt-4 space-y-2.5 text-sm text-white/55">
-            {["Branding", "Social Media", tr("ADV"), tr("Siti web"), tr("Eventi e congressi"), tr("Stand fieristici"), tr("Stampe")].map((s) => <li key={s}>{s === tr("Stand fieristici") ? <NavLink page="stand" onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{s}</NavLink> : s}</li>)}
+            {[["Branding","branding"], ["Social Media","digital"], [tr("ADV"),"digital"], [tr("Siti web"),"digital"], [tr("Eventi e congressi"),"eventi"], [tr("Stand fieristici"),"stand"], [tr("Stampe"),"print"]].map(([s,key]) => <li key={s}><NavLink page={key} onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{s}</NavLink></li>)}
           </ul>
         </div>
         <div>
