@@ -120,9 +120,9 @@ export default function App() {
     <div key={lang} className="min-h-screen bg-black text-white">
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-cyan-400 focus:px-4 focus:py-2 focus:font-semibold focus:text-black">{tr("Vai al contenuto")}</a>
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
-        <div className="absolute -top-40 left-1/3 h-80 w-80 animate-[glowPulse_4s_ease-in-out_infinite] rounded-full bg-cyan-500/10 blur-3xl" />
-        <div className="absolute top-96 right-0 h-96 w-96 animate-[glowPulse_4s_ease-in-out_infinite_1.5s] rounded-full bg-fuchsia-500/8 blur-3xl" />
-        <div className="absolute bottom-1/3 left-0 h-64 w-64 animate-[glowPulse_4s_ease-in-out_infinite_3s] rounded-full bg-cyan-500/6 blur-3xl" />
+        <div className="absolute -top-40 left-1/3 h-80 w-80 rounded-full ambient-cyan" />
+        <div className="absolute top-96 right-0 h-96 w-96 rounded-full ambient-magenta" />
+        <div className="absolute bottom-1/3 left-0 h-64 w-64 rounded-full ambient-cyan" />
       </div>
       <Header page={page} setPage={navigate} onSwitchLang={switchLang} />
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>

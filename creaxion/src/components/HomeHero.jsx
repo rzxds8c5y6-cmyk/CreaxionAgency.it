@@ -1,40 +1,33 @@
-import { useLayoutEffect, useRef } from "react";
-import { gsap, reduceMotion } from "../lib/smooth.js";
+import { useEffect, useRef, useState } from "react";
+import { lightMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
-import SplitText from "./reactbits/SplitText.jsx";
-import TextType from "./reactbits/TextType.jsx";
 import { Badge, Button, Container, Icon } from "./ui.jsx";
 import { heroLines, heroPanels } from "../data.js";
 
 export function HomeHero({ setPage }) {
   const root = useRef(null);
-  useLayoutEffect(() => {
-    if (reduceMotion()) return;
-    const el = root.current;
-    const ctx = gsap.context(() => {
-      gsap.timeline({ defaults: { ease: "power3.out" } })
-        .from(".hero-floor", { opacity: 0, duration: 1.6 }, 0)
-        .from(".hero-sun", { y: 240, opacity: 0, duration: 1.8 }, 0)
-        .from(".hero-accent", { y: 48, opacity: 0, filter: "blur(12px)", duration: 1 }, 1.0)
-        .from(".hero-rest", { y: 24, opacity: 0, duration: 0.8, stagger: 0.12 }, 1.4)
-        .from(".hud-panel", { y: 40, opacity: 0, duration: 0.7, stagger: 0.12 }, 1.9);
-      gsap.to(".hero-bg", { y: 140, opacity: 0.15, ease: "none",
-        scrollTrigger: { trigger: el, start: "top top", end: "bottom top", scrub: true } });
-      const par = el.querySelector(".hero-par");
-      const xTo = gsap.quickTo(par, "x", { duration: 1.2, ease: "power3" });
-      const yTo = gsap.quickTo(par, "y", { duration: 1.2, ease: "power3" });
-      const move = (e) => {
-        const r = el.getBoundingClientRect();
-        xTo(((e.clientX - r.left) / r.width - 0.5) * -50);
-        yTo(((e.clientY - r.top) / r.height - 0.5) * -30);
-      };
-      el.addEventListener("mousemove", move);
-      return () => el.removeEventListener("mousemove", move);
-    }, root);
-    return () => ctx.revert();
-  }, []);
+  const [visible, setVisible] = useState(false);
+  const [phrase, setPhrase] = useState(0);
+  const lines = heroLines();
+  const light = lightMotion();
+
+  useEffect(() => {
+    if (light) return;
+    if (!("IntersectionObserver" in window)) { setVisible(true); return; }
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(root.current);
+    return () => observer.disconnect();
+  }, [light]);
+
+  useEffect(() => {
+    if (light || !visible) return;
+    const timer = setInterval(() => {
+      if (!document.hidden) setPhrase((p) => (p + 1) % lines.length);
+    }, 3200);
+    return () => clearInterval(timer);
+  }, [light, visible, lines.length]);
   return (
-    <section ref={root} className="relative isolate flex min-h-[calc(100svh-4.5rem)] flex-col overflow-hidden">
+    <section ref={root} className={`hero-fast relative isolate flex min-h-[calc(100svh-4.5rem)] flex-col overflow-hidden ${visible && !light ? "hero-running" : ""}`}>
       <div aria-hidden="true" className="hero-bg pointer-events-none absolute inset-0 -z-10">
         <div className="hero-par absolute inset-0">
           <div className="hero-sun absolute bottom-[14%] left-1/2 -ml-[23rem] h-[46rem] w-[46rem]">
@@ -47,11 +40,11 @@ export function HomeHero({ setPage }) {
       <Container className="flex flex-1 flex-col items-center justify-center py-16 text-center">
         <Badge>{tr("Comunicazione, eventi e fiere")}</Badge>
         <h1 className="mt-6 max-w-5xl text-[clamp(2.75rem,7.4vw,6rem)] font-bold leading-[1.02] tracking-tight">
-          <SplitText tag="span" text={tr("Costruiamo brand che si fanno notare.")} textAlign="center" splitType="words" delay={60} duration={1} rootMargin="0px" className="block" />
+          <span className="block hero-entrance">{tr("Costruiamo brand che si fanno notare.")}</span>
           <span className="hero-accent mt-2 block bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text pb-2 text-transparent">{tr("E che vendono.")}</span>
         </h1>
-        <div className="hero-rest mt-6 h-8 text-xl font-medium text-cyan-300">
-          {reduceMotion() ? heroLines()[1] : <TextType text={heroLines()} typingSpeed={45} deletingSpeed={25} pauseDuration={1600} cursorCharacter="_" />}
+        <div className="hero-rest mt-6 min-h-8 text-lg sm:text-xl font-medium text-cyan-300">
+          <span key={light ? "static" : phrase} className={light ? "" : "hero-phrase"}>{light ? lines[1] : lines[phrase]}</span>
         </div>
         <p className="hero-rest mt-4 max-w-xl text-lg leading-8 text-white/65">{tr(
           "Dalla strategia alla realizzazione, progettiamo comunicazione, eventi e fiere, online e offline, che generano risultati concreti per la tua azienda."

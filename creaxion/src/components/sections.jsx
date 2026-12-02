@@ -1,6 +1,6 @@
 import CountUp from "./reactbits/CountUp.jsx";
 import { useLayoutEffect, useRef } from "react";
-import { gsap, reduceMotion } from "../lib/smooth.js";
+import { gsap, lightMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
 import LogoLoop from "./reactbits/LogoLoop.jsx";
 import SpotlightCard from "./reactbits/SpotlightCard.jsx";
@@ -13,7 +13,7 @@ function AnimatedStat({ value, label, sub }) {
   const [, prefix, num, suffix] = value.match(/^([+-]?)([\d.]+)(.*)$/);
   return (
     <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8 text-center">
-      <CountUp to={parseFloat(num)} prefix={prefix} suffix={suffix} decimals={num.includes(".") ? 1 : 0} duration={2} className="block text-5xl font-black text-cyan-400" />
+      {lightMotion() ? <span className="block text-5xl font-black text-cyan-400">{value}</span> : <CountUp to={parseFloat(num)} prefix={prefix} suffix={suffix} decimals={num.includes(".") ? 1 : 0} duration={1} className="block text-5xl font-black text-cyan-400" />}
       <div className="mt-4 font-semibold uppercase tracking-wide text-sm">{label}</div>
       <div className="mt-1.5 text-sm text-white/50">{sub}</div>
     </article>
@@ -28,7 +28,7 @@ function AnimatedStat({ value, label, sub }) {
 export function ThinkCreateConvert({ active = -1, onSelect } = {}) {
   const ref = useRef(null);
   useLayoutEffect(() => {
-    if (reduceMotion()) return;
+    if (lightMotion()) return;
     const ctx = gsap.context(() => {
       gsap.from(ref.current.children, { y: 50, opacity: 0, duration: 0.8, stagger: 0.18, ease: "power3.out",
         scrollTrigger: { trigger: ref.current, start: "top 90%", once: true } });
@@ -112,23 +112,25 @@ export function BrandMarquee() {
     title: name,
     node: (
       <span className="flex h-14 w-36 items-center justify-center rounded-xl bg-white p-2">
-        <img src={logo} alt={name} className="h-full w-full object-contain" />
+        <img src={logo} alt={name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
       </span>
     ),
   }));
   return (
     <section className="overflow-hidden border-y border-white/10 py-8">
       <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.35em] text-white/35">{tr("Alcuni dei brand che ci hanno scelto")}</p>
-      <LogoLoop logos={logos} speed={70} logoHeight={56} gap={28} pauseOnHover ariaLabel={tr("I brand che ci hanno scelto")} />
+      {lightMotion() ? <div className="flex flex-wrap justify-center gap-3" aria-label={tr("I brand che ci hanno scelto")}>{logos.map((logo) => <div key={logo.title}>{logo.node}</div>)}</div> : <LogoLoop logos={logos} speed={45} logoHeight={56} gap={28} pauseOnHover ariaLabel={tr("I brand che ci hanno scelto")} />}
     </section>
   );
 }
 
 export function ServiceCards() {
+  const simple = lightMotion();
+  const Card = simple ? "article" : SpotlightCard;
   return (
     <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
       {services().map((s) => (
-        <SpotlightCard key={s.title} spotlightColor="#22d3ee" className="rounded-3xl p-8">
+        <Card key={s.title} {...(simple ? {} : { spotlightColor: "#22d3ee" })} className={simple ? "rounded-3xl border border-white/10 bg-white/[0.03] p-8" : "rounded-3xl p-8"}>
           <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-cyan-400/20 bg-cyan-400/5 text-cyan-300">
             <Icon name={s.icon} />
           </div>
@@ -142,7 +144,7 @@ export function ServiceCards() {
               </li>
             ))}
           </ul>
-        </SpotlightCard>
+        </Card>
       ))}
     </div>
   );
@@ -206,7 +208,7 @@ export function ClientsGrid() {
       {clients.map(([name, logo]) => (
         <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
-            <img src={logo} alt="" loading="lazy" className="h-full w-full object-contain" />
+            <img src={logo} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
           <div className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
         </article>
@@ -234,6 +236,7 @@ export function FoundersSection() {
               <img
                 src={f.photo}
                 alt={f.name}
+                loading="lazy" decoding="async"
                 className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
