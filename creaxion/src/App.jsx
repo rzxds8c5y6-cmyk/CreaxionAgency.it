@@ -3,6 +3,7 @@ import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
 import { refreshScroll, scrollToTop, startSmoothScroll } from "./lib/smooth.js";
 import { applySeo } from "./seo.js";
+import { getAnalyticsConsent, setAnalyticsConsent, trackPageView, trackEvent } from "./lib/analytics.js";
 import { AgenziaPage } from "./pages/Agenzia.jsx";
 import { ServiziPage } from "./pages/Servizi.jsx";
 import { EventiPage } from "./pages/Eventi.jsx";
@@ -24,8 +25,8 @@ function initialLocation() {
 
 export default function App() {
   const [loc, setLoc] = useState(initialLocation);
-  const [cookieAccepted, setCookieAccepted] = useState(
-    () => typeof localStorage !== "undefined" && localStorage.getItem("cookie_accepted") === "1"
+  const [showCookieBanner, setShowCookieBanner] = useState(
+    () => !["granted", "denied"].includes(getAnalyticsConsent())
   );
   const { lang, page } = loc;
   setLang(lang); // prima del render dei figli: tutti i testi usano questa lingua
@@ -51,9 +52,25 @@ export default function App() {
     return () => { delete window._showPrivacy; };
   }, [showPrivacy]);
 
-  const handleAcceptCookie = useCallback(() => {
-    localStorage.setItem("cookie_accepted", "1");
-    setCookieAccepted(true);
+  const handleAnalyticsConsent = useCallback((granted) => {
+    setAnalyticsConsent(granted);
+    setShowCookieBanner(false);
+    if (granted) trackPageView();
+  }, []);
+  const openCookiePreferences = useCallback(() => setShowCookieBanner(true), []);
+
+  // Track only the contact channel, never the address, number or message.
+  useEffect(() => {
+    const onContactClick = (event) => {
+      const link = event.target?.closest?.("a[href]");
+      if (!link) return;
+      const href = link.getAttribute("href") || "";
+      if (href.startsWith("mailto:")) trackEvent("click_email");
+      else if (href.startsWith("tel:")) trackEvent("click_phone");
+      else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//i.test(href)) trackEvent("click_whatsapp");
+    };
+    document.addEventListener("click", onContactClick, true);
+    return () => document.removeEventListener("click", onContactClick, true);
   }, []);
 
   // tasto indietro/avanti del browser
@@ -67,6 +84,7 @@ export default function App() {
   useEffect(() => {
     applySeo(page, lang);
     document.documentElement.lang = lang;
+    trackPageView();
   }, [page, lang]);
 
   // dopo un cambio pagina il focus passa al contenuto (utile a tastiera e screen reader)
@@ -108,9 +126,9 @@ export default function App() {
       </div>
       <Header page={page} setPage={navigate} onSwitchLang={switchLang} />
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>
-      <Footer page={page} setPage={navigate} onSwitchLang={switchLang} />
-      {!cookieAccepted && (
-        <CookieBanner onAccept={handleAcceptCookie} onShowPrivacy={showPrivacy} />
+      <Footer page={page} setPage={navigate} onSwitchLang={switchLang} onOpenCookies={openCookiePreferences} />
+      {showCookieBanner && (
+        <CookieBanner onChoose={handleAnalyticsConsent} onShowPrivacy={showPrivacy} />
       )}
     </div>
   );

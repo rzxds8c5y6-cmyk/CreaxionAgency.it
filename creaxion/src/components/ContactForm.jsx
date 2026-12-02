@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { getLang, tr } from "../i18n.js";
 import { Button, Icon } from "./ui.jsx";
+import { trackEvent } from "../lib/analytics.js";
 
 // ─── CONTACT FORM ─────────────────────────────────────────────────────────────────
 
@@ -32,6 +33,7 @@ export function ContactForm() {
       });
       if (!res.ok) throw new Error("Errore");
       setStatus("success");
+      trackEvent("generate_lead");
       setForm({ nome: "", azienda: "", email: "", telefono: "", messaggio: "", privacy: false });
       setErrors({});
     } catch {
