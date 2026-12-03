@@ -2,6 +2,36 @@
 export const SEO_DESCRIPTION_MIN = 75;
 export const SEO_DESCRIPTION_MAX = 155;
 const DESCRIPTIONS = {
+  "fair_fruitlogistica": {
+    "it": "Stand per FRUIT LOGISTICA Berlin 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for FRUIT LOGISTICA Berlin 2027: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für FRUIT LOGISTICA Berlin 2027: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour FRUIT LOGISTICA Berlin 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
+  "fair_hannovermesse": {
+    "it": "Stand per HANNOVER MESSE 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for HANNOVER MESSE 2027: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für HANNOVER MESSE 2027: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour HANNOVER MESSE 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
+  "fair_ligna": {
+    "it": "Stand per LIGNA Hannover 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for LIGNA Hannover 2027: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für LIGNA Hannover 2027: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour LIGNA Hannover 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
+  "fair_itma": {
+    "it": "Stand per ITMA Hannover 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for ITMA Hannover 2027: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für ITMA Hannover 2027: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour ITMA Hannover 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
+  "fair_agritechnica": {
+    "it": "Stand per AGRITECHNICA 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for AGRITECHNICA 2027: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für AGRITECHNICA 2027: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour AGRITECHNICA 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
   "home": {
     "it": "Agenzia di comunicazione, branding, eventi e stand fieristici a Roma. CreaXion coordina progetti online e offline in Italia e in Europa.",
     "en": "Rome-based communication, branding and events agency. CreaXion coordinates exhibition stands and digital projects in Italy and across Europe.",
