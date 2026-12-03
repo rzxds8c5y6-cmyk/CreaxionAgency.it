@@ -1,0 +1,147 @@
+// Search result titles only; visible headings stay unchanged.
+export const SHORT_TITLES = {
+  "home": {
+    "it": "Comunicazione, eventi e stand a Roma",
+    "en": "Communication, events and exhibition stands in Rome",
+    "de": "Kommunikation, Events und Messebau in Rom",
+    "fr": "Communication, événements et stands à Rome"
+  },
+  "servizi": {
+    "it": "Branding, marketing, eventi e stand",
+    "en": "Branding, marketing, events and stands",
+    "de": "Branding, Marketing, Events und Messebau",
+    "fr": "Branding, marketing, événements et stands"
+  },
+  "stand": {
+    "it": "Stand fieristici su misura",
+    "en": "Custom exhibition stand design and build",
+    "de": "Individuelle Messestände und Messebau",
+    "fr": "Conception de stands sur mesure"
+  },
+  "corporate": {
+    "it": "Organizzazione eventi aziendali",
+    "en": "Corporate event planning and production",
+    "de": "Firmenevents planen und realisieren",
+    "fr": "Organisation d’événements d’entreprise"
+  },
+  "congress": {
+    "it": "Organizzazione congressi e convegni",
+    "en": "Conference and congress management",
+    "de": "Organisation von Kongressen und Tagungen",
+    "fr": "Organisation de congrès et conférences"
+  },
+  "branding": {
+    "it": "Agenzia branding e identità visiva",
+    "en": "Brand strategy and visual identity",
+    "de": "Agentur für Branding und Corporate Design",
+    "fr": "Agence de branding et identité visuelle"
+  },
+  "print": {
+    "it": "Stampa digitale e materiali pubblicitari",
+    "en": "Digital printing and promotional materials",
+    "de": "Digitaldruck und Werbematerialien",
+    "fr": "Impression numérique et supports publicitaires"
+  },
+  "popup": {
+    "it": "Progettazione e allestimento pop-up store",
+    "en": "Pop-up store design and fit-out",
+    "de": "Pop-up-Stores planen und ausstatten",
+    "fr": "Conception et aménagement de pop-up stores"
+  },
+  "sampling": {
+    "it": "Sampling e brand activation",
+    "en": "Product sampling and brand activation",
+    "de": "Produktsampling und Markenaktivierung",
+    "fr": "Échantillonnage et activation de marque"
+  },
+  "digital": {
+    "it": "Agenzia di marketing digitale",
+    "en": "Digital marketing and communication agency",
+    "de": "Agentur für Digitalmarketing",
+    "fr": "Agence de marketing digital et communication"
+  },
+  "gadgets": {
+    "it": "Gadget e abbigliamento personalizzato",
+    "en": "Custom promotional products and clothing",
+    "de": "Werbeartikel und Firmenbekleidung",
+    "fr": "Objets publicitaires et vêtements personnalisés"
+  },
+  "market_italy": {
+    "it": "Stand fieristici in Italia",
+    "en": "Exhibition stand design and build in Italy",
+    "de": "Messebau und Messestandplanung in Italien",
+    "fr": "Conception et réalisation de stands en Italie"
+  },
+  "market_germany": {
+    "it": "Stand fieristici in Germania",
+    "en": "Exhibition stand design and build in Germany",
+    "de": "Messebau und Messestandplanung in Deutschland",
+    "fr": "Conception de stands en Allemagne"
+  },
+  "magazine": {
+    "it": "Magazine: fiere, comunicazione e marketing",
+    "en": "Magazine: exhibitions and marketing",
+    "de": "Magazin: Messen und Marketing",
+    "fr": "Magazine : salons et marketing"
+  },
+  "article_brief": {
+    "it": "Come preparare un brief per uno stand",
+    "en": "How to prepare an exhibition stand brief",
+    "de": "Ein Briefing für den Messestand erstellen",
+    "fr": "Préparer un brief de stand d’exposition"
+  },
+  "article_budget": {
+    "it": "Come confrontare i preventivi per uno stand",
+    "en": "How to compare exhibition stand quotations",
+    "de": "Messebau-Angebote richtig vergleichen",
+    "fr": "Comparer des devis de stands d’exposition"
+  },
+  "fair_sigep": {
+    "it": "Stand per SIGEP 2027",
+    "en": "Exhibition stands for SIGEP 2027",
+    "de": "Messestand für SIGEP 2027",
+    "fr": "Stand pour SIGEP 2027"
+  },
+  "fair_mwc": {
+    "it": "Stand per MWC Barcelona 2027",
+    "en": "Exhibition stands for MWC Barcelona 2027",
+    "de": "Messestand für MWC Barcelona 2027",
+    "fr": "Stand pour MWC Barcelona 2027"
+  },
+  "fair_cosmoprof": {
+    "it": "Stand per Cosmoprof Bologna 2027",
+    "en": "Exhibition stands for Cosmoprof Bologna 2027",
+    "de": "Messestand für Cosmoprof Bologna 2027",
+    "fr": "Stand pour Cosmoprof Bologna 2027"
+  },
+  "fair_vinitaly": {
+    "it": "Stand per Vinitaly 2027",
+    "en": "Exhibition stands for Vinitaly 2027",
+    "de": "Messestand für Vinitaly 2027",
+    "fr": "Stand pour Vinitaly 2027"
+  },
+  "fair_romabar": {
+    "it": "Stand per Roma Bar Show 2027",
+    "en": "Exhibition stands for Roma Bar Show 2027",
+    "de": "Messestand für Roma Bar Show 2027",
+    "fr": "Stand pour Roma Bar Show 2027"
+  },
+  "fair_anuga": {
+    "it": "Stand per Anuga 2027",
+    "en": "Exhibition stands for Anuga 2027",
+    "de": "Messestand für Anuga 2027",
+    "fr": "Stand pour Anuga 2027"
+  },
+  "fair_sps": {
+    "it": "Stand per SPS 2027",
+    "en": "Exhibition stands for SPS 2027",
+    "de": "Messestand für SPS 2027",
+    "fr": "Stand pour SPS 2027"
+  }
+};
+export const SEO_TITLE_LIMIT = 65;
+export function compactTitle(page,lang,title) {
+  const base=SHORT_TITLES[page]?.[lang] || title;
+  const branded=base+' | CreaXion';
+  return branded.length<=SEO_TITLE_LIMIT ? branded : base;
+}

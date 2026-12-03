@@ -1,3 +1,4 @@
+import { imageAlt } from "../image-alt.js";
 import { getLang } from "../i18n.js";
 import { MARKETS, MARKET_KEYS, MARKET_COPY, MARKET_FAIRS, MARKET_SOURCES } from "../markets.js";
 import { FAIRS } from "../fairs.js";
@@ -19,7 +20,7 @@ export function MarketPage({market,setPage}) {
       <div><SectionTitle as="h1" eyebrow={m.label} title={m.title} text={m.description}/>
         <div className="mt-8"><a href={quoteHref(lang)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
       </div>
-      <div className="overflow-hidden rounded-3xl border border-white/10"><img src="/offline/expo.jpg" alt="" decoding="async" className="aspect-[4/3] w-full object-cover"/></div>
+      <div className="overflow-hidden rounded-3xl border border-white/10"><img src="/offline/expo.jpg" alt={imageAlt("expo")} decoding="async" className="aspect-[4/3] w-full object-cover"/></div>
     </section>
     <section className="border-y border-white/10 py-20"><SectionTitle title={m.heading} text={m.intro}/>
       <div className="mt-12 grid gap-6 lg:grid-cols-3">{m.sections.map(([t,d],i)=><article key={t} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8"><p className="mb-5 text-xs font-semibold text-cyan-400">0{i+1}</p><h3 className="text-2xl font-bold">{t}</h3><p className="mt-4 leading-7 text-white/60">{d}</p></article>)}</div>

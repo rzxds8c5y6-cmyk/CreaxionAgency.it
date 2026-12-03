@@ -1,3 +1,4 @@
+import { imageAlt } from "../image-alt.js";
 import { getLang, tr } from "../i18n.js";
 import { quoteHref } from "../quote.js";
 import { EXHIBITION } from "../exhibition.js";
@@ -18,7 +19,7 @@ export function ExhibitionPage({ setPage }) {
           </div>
         </div>
         <div className="overflow-hidden rounded-3xl border border-white/10">
-          <img src="/offline/expo.jpg" alt="" decoding="async" className="aspect-[4/3] w-full object-cover" />
+          <img src="/offline/expo.jpg" alt={imageAlt("expo")} decoding="async" className="aspect-[4/3] w-full object-cover" />
         </div>
       </section>
       <section className="border-y border-white/10 py-20">
