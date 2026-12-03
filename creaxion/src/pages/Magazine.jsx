@@ -1,5 +1,5 @@
 import { getLang } from "../i18n.js";
-import { MAGAZINE, ARTICLES, ARTICLE_KEYS, ARTICLE_DATE, ARTICLE_SOURCES } from "../magazine.js";
+import { MAGAZINE, ARTICLES, ARTICLE_KEYS, articleDate, ARTICLE_SOURCES } from "../magazine.js";
 import { quoteHref } from "../quote.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 const action="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors";
@@ -19,11 +19,12 @@ export function MagazinePage({setPage}) {
 }
 export function ArticlePage({article,setPage}) {
   const lang=getLang(),a=ARTICLES[article][lang],c=MAGAZINE[lang];
-  const date=new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"UTC"}).format(new Date(ARTICLE_DATE));
+  const published=articleDate(article);
+  const date=new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"UTC"}).format(new Date(published));
   return <Container><article className="mx-auto max-w-3xl py-20">
     <NavLink page="magazine" onNavigate={setPage} className="text-sm text-cyan-400 hover:underline">{c.all}</NavLink>
     <div className="mt-8"><SectionTitle as="h1" eyebrow={c.guides} title={a.title} text={a.intro}/></div>
-    <p className="mt-6 text-sm text-white/50">CreaXion Agency · {c.published} <time dateTime={ARTICLE_DATE}>{date}</time></p>
+    <p className="mt-6 text-sm text-white/50">CreaXion Agency · {c.published} <time dateTime={published}>{date}</time></p>
     <div className="mt-12 space-y-12">{a.sections.map(([t,d])=><section key={t}><h2 className="text-2xl font-bold">{t}</h2><p className="mt-4 leading-8 text-white/70">{d}</p></section>)}</div>
     <section className="mt-12 border-t border-white/10 pt-8"><h2 className="text-lg font-bold">{c.source}</h2><ul className="mt-4 space-y-3">{ARTICLE_SOURCES[article].map(([label,url])=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:underline">{label}</a></li>)}</ul></section>
     <div className="mt-10"><a href={quoteHref(lang)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
