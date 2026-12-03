@@ -1,5 +1,35 @@
 // Search result titles only; visible headings stay unchanged.
 export const SHORT_TITLES = {
+  "fair_fruitlogistica": {
+    "it": "Stand per FRUIT LOGISTICA Berlin 2027",
+    "en": "Exhibition stands for FRUIT LOGISTICA Berlin 2027",
+    "de": "Messestand für FRUIT LOGISTICA Berlin 2027",
+    "fr": "Stand pour FRUIT LOGISTICA Berlin 2027"
+  },
+  "fair_hannovermesse": {
+    "it": "Stand per HANNOVER MESSE 2027",
+    "en": "Exhibition stands for HANNOVER MESSE 2027",
+    "de": "Messestand für HANNOVER MESSE 2027",
+    "fr": "Stand pour HANNOVER MESSE 2027"
+  },
+  "fair_ligna": {
+    "it": "Stand per LIGNA Hannover 2027",
+    "en": "Exhibition stands for LIGNA Hannover 2027",
+    "de": "Messestand für LIGNA Hannover 2027",
+    "fr": "Stand pour LIGNA Hannover 2027"
+  },
+  "fair_itma": {
+    "it": "Stand per ITMA Hannover 2027",
+    "en": "Exhibition stands for ITMA Hannover 2027",
+    "de": "Messestand für ITMA Hannover 2027",
+    "fr": "Stand pour ITMA Hannover 2027"
+  },
+  "fair_agritechnica": {
+    "it": "Stand per AGRITECHNICA 2027",
+    "en": "Exhibition stands for AGRITECHNICA 2027",
+    "de": "Messestand für AGRITECHNICA 2027",
+    "fr": "Stand pour AGRITECHNICA 2027"
+  },
   "home": {
     "it": "Comunicazione, eventi e stand a Roma",
     "en": "Communication, events and exhibition stands in Rome",

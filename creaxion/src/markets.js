@@ -119,7 +119,7 @@ export const MARKETS = {
           "Adattiamo grafiche e documentazione al pubblico della fiera, coordinando eventuali materiali in tedesco e inglese. Possiamo includere strumenti digitali per il follow-up commerciale."
         ]
       ],
-      "fairTitle": "Colonia e Norimberga",
+      "fairTitle": "Berlino, Hannover, Colonia e Norimberga",
       "fairIntro": "Anuga e SPS sono due esempi delle fiere che seguiamo come opportunità commerciali. Valutiamo anche progetti in altri centri fieristici tedeschi, senza presentarci come fornitore ufficiale."
     },
     "en": {
@@ -143,7 +143,7 @@ export const MARKETS = {
           "We adapt graphics and documentation to the fair audience, coordinating German and English materials where needed. Digital tools for commercial follow-up can be included."
         ]
       ],
-      "fairTitle": "Cologne and Nuremberg",
+      "fairTitle": "Berlin, Hannover, Cologne and Nuremberg",
       "fairIntro": "Anuga and SPS are examples of fairs we target commercially. We assess projects at other German venues without claiming official supplier status."
     },
     "de": {
@@ -167,7 +167,7 @@ export const MARKETS = {
           "Wir passen Grafik und Dokumentation an die Zielgruppe an und koordinieren bei Bedarf deutsch- und englischsprachige Materialien. Digitale Lösungen zur Nachbereitung von Kontakten können eingebunden werden."
         ]
       ],
-      "fairTitle": "Köln und Nürnberg",
+      "fairTitle": "Berlin, Hannover, Köln und Nürnberg",
       "fairIntro": "Anuga und SPS sind Beispiele für Messen, auf die wir unsere Akquise ausrichten. Weitere deutsche Messeplätze prüfen wir projektbezogen; wir sind kein offizieller Messepartner."
     },
     "fr": {
@@ -191,7 +191,7 @@ export const MARKETS = {
           "Nous adaptons graphismes et documentation au public, notamment en allemand et anglais. Des outils numériques de suivi commercial peuvent être intégrés."
         ]
       ],
-      "fairTitle": "Cologne et Nuremberg",
+      "fairTitle": "Berlin, Hanovre, Cologne et Nuremberg",
       "fairIntro": "Anuga et SPS sont des exemples de salons ciblés par notre démarche commerciale. D’autres sites allemands sont étudiés selon le projet, sans revendiquer le statut de fournisseur officiel."
     }
   }
@@ -231,5 +231,5 @@ export const MARKET_COPY = {
     "scope": "Nous sommes une agence indépendante basée en Italie. Prestations, disponibilités et autorisations éventuelles sont évaluées pour chaque projet."
   }
 };
-export const MARKET_FAIRS = {market_italy:['fair_sigep','fair_cosmoprof','fair_vinitaly','fair_romabar'],market_germany:['fair_anuga','fair_sps']};
+export const MARKET_FAIRS = {market_italy:['fair_sigep','fair_cosmoprof','fair_vinitaly','fair_romabar'],market_germany:['fair_fruitlogistica','fair_hannovermesse','fair_ligna','fair_itma','fair_anuga','fair_sps','fair_agritechnica']};
 export const MARKET_SOURCES = {market_italy:[['SIGEP – area espositori','https://my.sigep.it/'],['Cosmoprof – Terminal','https://terminal.cosmoprof.com/en/terminal-info.php']],market_germany:[['AUMA – Exhibiting in Germany','https://www.auma.de/en/exhibit/exhibit-in-germany/'],['Messe Frankfurt – Technical information','https://builder.messefrankfurt.com/frankfurt/en/general-information.html']]};

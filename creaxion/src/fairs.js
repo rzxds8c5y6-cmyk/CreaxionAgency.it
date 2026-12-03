@@ -1,4 +1,164 @@
 export const FAIRS = {
+  "fair_fruitlogistica": {
+    "name": "FRUIT LOGISTICA",
+    "city": "Berlin",
+    "country": "Germany",
+    "start": "2027-02-03",
+    "end": "2027-02-05",
+    "url": "https://www.fruitlogistica.com/en",
+    "source": "https://www.fruitlogistica.com/en/exhibitors/exhibition-planning",
+    "slug": "fruit-logistica-berlin-2027",
+    "sector": {
+      "it": [
+        "Ortofrutta, tecnologie e logistica",
+        "Definisci spazi per campionature, esposizione refrigerata e colloqui con distributori. Verifica alimentazione, conservazione e regole per eventuali degustazioni.",
+        "Per uno stand già assegnato, possiamo valutare aggiornamenti grafici, cataloghi e materiali promozionali compatibili con le scadenze."
+      ],
+      "en": [
+        "Fresh produce, technology and logistics",
+        "Plan sample displays, refrigeration and distributor meetings. Confirm power, storage and rules for any tastings.",
+        "For an allocated stand, we can assess graphic refreshes, catalogues and promotional materials within the remaining deadlines."
+      ],
+      "de": [
+        "Obst und Gemüse, Technologie und Logistik",
+        "Planen Sie Musterpräsentation, Kühlung und Händlergespräche. Klären Sie Strom, Lagerung und Vorgaben für Verkostungen.",
+        "Bei bereits gebuchtem Stand prüfen wir neue Grafiken, Kataloge und Werbemittel im verbleibenden Zeitrahmen."
+      ],
+      "fr": [
+        "Fruits et légumes, technologies et logistique",
+        "Prévoyez présentation des échantillons, réfrigération et rendez-vous distributeurs. Vérifiez alimentation, stockage et règles de dégustation.",
+        "Pour un stand déjà réservé, nous pouvons étudier le renouvellement des visuels, catalogues et supports selon les délais."
+      ]
+    }
+  },
+  "fair_hannovermesse": {
+    "name": "HANNOVER MESSE",
+    "city": "Hannover",
+    "country": "Germany",
+    "start": "2027-04-05",
+    "end": "2027-04-08",
+    "url": "https://www.hannovermesse.de/en/",
+    "source": "https://www.hannovermesse.de/en/services/dates-opening-hours/",
+    "slug": "hannover-messe-2027",
+    "sector": {
+      "it": [
+        "Tecnologia industriale e automazione",
+        "Indica ingombri, peso e connessioni di macchine e demo; verifica portata del pavimento, potenza elettrica e requisiti di sicurezza prima del progetto.",
+        "Prevedi spazi per incontri tecnici, grafica leggibile a distanza e presentazioni che illustrino applicazioni industriali."
+      ],
+      "en": [
+        "Industrial technology and automation",
+        "Specify equipment dimensions, weight and connections; confirm floor loads, power and safety requirements before design.",
+        "Plan technical meeting areas, distance-readable graphics and presentations explaining industrial applications."
+      ],
+      "de": [
+        "Industrietechnologie und Automatisierung",
+        "Erfassen Sie Abmessungen, Gewicht und Anschlüsse von Maschinen und Demos. Klären Sie Bodenlast, Strom und Sicherheitsanforderungen vor der Planung.",
+        "Planen Sie technische Besprechungsbereiche, aus der Ferne lesbare Grafiken und Präsentationen industrieller Anwendungen."
+      ],
+      "fr": [
+        "Technologies industrielles et automatisation",
+        "Précisez dimensions, poids et raccordements des machines et démonstrations ; vérifiez charges au sol, puissance et exigences de sécurité avant conception.",
+        "Prévoyez des espaces d’échange technique, des visuels lisibles à distance et des présentations des applications industrielles."
+      ]
+    }
+  },
+  "fair_ligna": {
+    "name": "LIGNA",
+    "city": "Hannover",
+    "country": "Germany",
+    "start": "2027-05-10",
+    "end": "2027-05-14",
+    "url": "https://www.ligna.de/en",
+    "source": "https://www.ligna.de/en/lp/2027/",
+    "slug": "ligna-hannover-2027",
+    "sector": {
+      "it": [
+        "Macchine e tecnologie per il legno",
+        "Per macchinari e demo, raccogli schede tecniche e verifica con l'organizzatore movimentazione, protezioni, aspirazione e alimentazione.",
+        "Mostra lavorazioni e materiali con campioni, schemi e spazi per consulenze tecniche; separa l’area dimostrativa dal passaggio dei visitatori."
+      ],
+      "en": [
+        "Woodworking machinery and technology",
+        "For machinery and demonstrations, collect technical sheets and confirm handling, guarding, extraction and power requirements with the organiser.",
+        "Show processes and materials with samples, diagrams and technical consultation areas; separate demonstration areas from visitor circulation."
+      ],
+      "de": [
+        "Holzbearbeitungsmaschinen und Technologien",
+        "Erfassen Sie technische Datenblätter und klären Sie Transport, Schutzvorrichtungen, Absaugung und Stromversorgung mit dem Veranstalter.",
+        "Zeigen Sie Verfahren und Materialien mit Mustern, Grafiken und Beratungsbereichen; trennen Sie Vorführflächen vom Besucherverkehr."
+      ],
+      "fr": [
+        "Machines et technologies du bois",
+        "Pour machines et démonstrations, recueillez les fiches techniques et vérifiez manutention, protections, aspiration et alimentation auprès de l’organisateur.",
+        "Présentez procédés et matériaux avec échantillons, schémas et espaces de conseil ; séparez démonstrations et circulation."
+      ]
+    }
+  },
+  "fair_itma": {
+    "name": "ITMA",
+    "city": "Hannover",
+    "country": "Germany",
+    "start": "2027-09-16",
+    "end": "2027-09-22",
+    "url": "https://itma.com/",
+    "source": "https://www.itma.com/faqs",
+    "slug": "itma-hannover-2027",
+    "sector": {
+      "it": [
+        "Tecnologie tessili e dell’abbigliamento",
+        "Definisci macchine, campioni tessili e sequenze dimostrative; chiarisci pesi, utenze e autorizzazioni per il funzionamento delle attrezzature.",
+        "Integra una zona per buyer e materiali tecnici multilingue che spieghino prestazioni e applicazioni dei prodotti."
+      ],
+      "en": [
+        "Textile and garment technology",
+        "Specify machinery, textile samples and demonstration sequences; clarify weights, utilities and equipment operating approvals.",
+        "Integrate a buyer meeting area and multilingual technical materials explaining product performance and applications."
+      ],
+      "de": [
+        "Textil- und Bekleidungstechnologie",
+        "Definieren Sie Maschinen, Textilmuster und Vorführabläufe. Klären Sie Gewichte, Anschlüsse und Betriebsfreigaben.",
+        "Integrieren Sie einen Bereich für Einkäufer sowie mehrsprachige technische Unterlagen zu Leistung und Anwendungen."
+      ],
+      "fr": [
+        "Technologies textiles et de l’habillement",
+        "Définissez machines, échantillons et démonstrations ; clarifiez poids, raccordements et autorisations de fonctionnement.",
+        "Intégrez un espace acheteurs et des supports techniques multilingues expliquant performances et applications."
+      ]
+    }
+  },
+  "fair_agritechnica": {
+    "name": "AGRITECHNICA",
+    "city": "Hannover",
+    "country": "Germany",
+    "start": "2027-11-14",
+    "end": "2027-11-20",
+    "url": "https://agritechnica.com/en/",
+    "source": "https://agritechnica.com/en/facts",
+    "slug": "agritechnica-hannover-2027",
+    "sector": {
+      "it": [
+        "Macchine agricole e tecnologie per l’agricoltura",
+        "Con macchinari ingombranti, verifica percorsi di consegna, carichi, accessi e regole per la presentazione prima di definire lo stand.",
+        "Organizza aree per incontri con concessionari e materiali che spieghino caratteristiche, assistenza e applicazioni delle soluzioni."
+      ],
+      "en": [
+        "Agricultural machinery and technology",
+        "For large machinery, confirm delivery routes, loads, access and display requirements before finalising the stand.",
+        "Plan dealer meeting areas and materials explaining features, servicing and applications."
+      ],
+      "de": [
+        "Landmaschinen und Agrartechnologie",
+        "Klären Sie bei großen Maschinen Anlieferwege, Lasten, Zugänge und Präsentationsvorgaben vor der Standplanung.",
+        "Planen Sie Händlergespräche und Materialien zu Eigenschaften, Service und Anwendungen der Lösungen."
+      ],
+      "fr": [
+        "Machines agricoles et technologies de l’agriculture",
+        "Pour les machines volumineuses, vérifiez accès, livraison, charges et règles de présentation avant de finaliser le stand.",
+        "Prévoyez des espaces de rendez-vous concessionnaires et des supports expliquant caractéristiques, maintenance et applications."
+      ]
+    }
+  },
   "fair_sigep": {
     "name": "SIGEP World",
     "city": "Rimini",
