@@ -7,9 +7,9 @@ export function ProgettiPage({ setPage }) {
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle as="h1" eyebrow={tr("Progetti")} title={tr("Progetti pensati per posizionare meglio il brand e generare risultati.")}
+        <SectionTitle as="h1" eyebrow={tr("Scenari progettuali")} title={tr("Dalla strategia alla realizzazione: idee per brand diversi.")}
           text={tr(
-            "Ogni progetto è unico. Questi sono alcuni dei lavori di cui andiamo più fieri."
+            "Questi scenari sono esempi illustrativi di servizi e non rappresentano commesse realizzate o risultati conseguiti."
           )}
         />
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
@@ -24,13 +24,13 @@ export function ProgettiPage({ setPage }) {
         </div>
       </section>
       <section className="border-y border-white/10 py-20">
-        <SectionTitle eyebrow={tr("Clienti")} title={tr("Alcuni dei nostri clienti e dei risultati costruiti insieme.")}
-          text={tr("Lavoriamo con brand in diversi settori, dalla GDO al B2B, dall'alimentare al tech.")}
+        <SectionTitle eyebrow={tr("Brand reali e progetti dimostrativi")} title={tr("Identità diverse, un approccio su misura.")}
+          text={tr("Le referenze cliente sono distinte dai concept creativi, sviluppati per illustrare il nostro approccio.")}
         />
         <ClientsGrid />
       </section>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("I numeri")} title={tr("Risultati che parlano.")} centered />
+        <SectionTitle eyebrow={tr("Il nostro approccio in numeri")} title={tr("Identità diverse, un approccio su misura.")} centered />
         <StatsGrid />
       </section>
       <CtaBanner setPage={setPage} />

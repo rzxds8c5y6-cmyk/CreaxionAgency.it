@@ -45,9 +45,9 @@ export function HomePage({ setPage }) {
         </section>
 
         <section className="border-y border-white/10 py-20">
-          <SectionTitle eyebrow={tr("Risultati che parlano")} title={<>{tr("Numeri reali,")}{" "}<span className="text-cyan-400">{tr("risultati concreti.")}</span></>}
+          <SectionTitle eyebrow={tr("Il nostro approccio in numeri")} title={<>{tr("Un metodo,")}{" "}<span className="text-cyan-400">{tr("molte possibilità.")}</span></>}
             text={tr(
-              "Misuriamo ogni azione. Questi sono alcuni dei risultati dei nostri clienti."
+              "Organizzazione multilingue, metodo strutturato e coordinamento attraverso un unico referente."
             )}
           />
           <StatsGrid />
@@ -56,7 +56,7 @@ export function HomePage({ setPage }) {
         <FoundersSection />
 
         <section className="border-y border-white/10 py-20">
-          <SectionTitle eyebrow={tr("Alcuni dei nostri clienti")} title={tr("Clienti che ci affidano crescita, identità e comunicazione.")} />
+          <SectionTitle eyebrow={tr("Brand reali e progetti dimostrativi")} title={tr("Identità diverse, un approccio su misura.")} text={tr("Le referenze cliente sono distinte dai concept creativi, sviluppati per illustrare il nostro approccio.")} />
           <ClientsGrid />
         </section>
 

@@ -38,7 +38,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
         <div>
           <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-white/35">{tr("Link")}</h3>
           <ul className="mt-4 space-y-2.5">
-            {[...pages(),["magazine",MAGAZINE[getLang()].label]].map(([key, label]) => (
+            {[...pages(),["magazine",MAGAZINE[getLang()].label],["partnerships",tr("Collaborazioni tra agenzie")]].map(([key, label]) => (
               <li key={key}><NavLink page={key} onNavigate={setPage} className="text-sm text-white/55 hover:text-white transition-colors">{label}</NavLink></li>
             ))}
           </ul>
