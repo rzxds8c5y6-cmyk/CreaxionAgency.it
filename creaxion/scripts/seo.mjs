@@ -6,6 +6,7 @@ import path from "path";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
 import { SEO_TITLE_LIMIT } from "../src/seo-titles.js";
+import { SEO_DESCRIPTION_MIN, SEO_DESCRIPTION_MAX } from "../src/seo-descriptions.js";
 import { EXHIBITION } from "../src/exhibition.js";
 import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
 import { FAIRS, FAIR_KEYS } from "../src/fairs.js";
@@ -90,7 +91,8 @@ for (const lang of LANGS) for (const page of PAGES) {
   if (!html.includes('<link rel="canonical" href="' + SITE + route + '"')) throw new Error("Canonical mismatch " + route);
   for (const l of [...LANGS,"x-default"]) if (!html.includes('hreflang="' + l + '" href="' + SITE + pathFor(page,l==="x-default"?"it":l) + '"')) throw new Error("Hreflang mismatch " + route);
   if (!html.includes('data-prerender-path="' + route + '"')) throw new Error("Prerender mismatch " + route);
-  const title = seoFor(page,lang).title;
+  const {title,description} = seoFor(page,lang);
+  if (!description || description.length < SEO_DESCRIPTION_MIN || description.length > SEO_DESCRIPTION_MAX) throw new Error("SEO description length: " + route + " (" + (description?.length ?? 0) + ")");
   if (!title || title.length > SEO_TITLE_LIMIT) throw new Error("SEO title too long: " + route + " (" + title.length + ")");
   for (const match of html.matchAll(/<img\b[^>]*>/gi)) {
     if (!/\salt\s*=\s*(?:"[^"]*"|'[^']*')/i.test(match[0])) throw new Error("Missing image alt attribute: " + route + " " + match[0].slice(0,200));
