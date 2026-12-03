@@ -1,3 +1,4 @@
+import { imageAlt } from "../image-alt.js";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, useReducedMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
@@ -110,7 +111,7 @@ function Emblem({ active, onSelect }) {
         <div className="emb-tilt w-[38%]">
           <div className="emb-float">
             <div className="emb-x">
-              <img src="/logo-x.png" alt="" aria-hidden="true" width="400" height="436" loading="lazy" decoding="async" className="emb-pulse h-auto w-full"
+              <img src="/logo-x.png" alt={imageAlt("emblem")} width="400" height="436" loading="lazy" decoding="async" className="emb-pulse h-auto w-full"
                 style={{ filter: `drop-shadow(0 0 30px ${active === 1 ? "rgba(217,70,239,0.6)" : "rgba(34,211,238,0.55)"})`, transition: "filter .7s" }} />
             </div>
           </div>
