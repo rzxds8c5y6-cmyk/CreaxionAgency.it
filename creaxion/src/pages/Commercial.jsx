@@ -1,9 +1,11 @@
+import { quoteHref } from "../quote.js";
 import { imageAlt } from "../image-alt.js";
 import { getLang } from "../i18n.js";
 import { COMMERCIAL, COMMERCIAL_KEYS, SERVICE_COMMON, RELATED, SERVICE_MEDIA } from "../commercial.js";
 import { EXHIBITION } from "../exhibition.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 
+function QuoteLink({service,lang,setPage,children}) { return service === 'rome_stands' ? <a href={quoteHref(lang)} className={action}>{children}</a> : <NavLink page="contatti" onNavigate={setPage} className={action}>{children}</NavLink>; }
 const action = "inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors";
 function entry(key,lang) { return key === "stand" ? EXHIBITION[lang] : COMMERCIAL[key][lang]; }
 
@@ -25,9 +27,9 @@ export function CommercialPage({service,setPage}) {
     <section className="grid items-center gap-12 py-20 lg:grid-cols-2">
       <div>
         <SectionTitle as="h1" eyebrow={c.label} title={c.title} text={c.intro}/>
-        <div className="mt-8"><NavLink page="contatti" onNavigate={setPage} className={action}>{u.cta}<Icon name="arrow" size={16}/></NavLink></div>
+        <div className="mt-8"><QuoteLink service={service} lang={lang} setPage={setPage}>{u.cta}<Icon name="arrow" size={16}/></QuoteLink></div>
       </div>
-      {image ? <div className="overflow-hidden rounded-3xl border border-white/10"><img src={image} alt={imageAlt(service)} decoding="async" className="aspect-[4/3] w-full object-cover"/></div> :
+      {image ? <div className="overflow-hidden rounded-3xl border border-white/10"><img src={image} alt={imageAlt(service === 'rome_stands' ? 'expo' : service)} decoding="async" className="aspect-[4/3] w-full object-cover"/></div> :
       <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-10">
         <div className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-fuchsia-500/10 blur-3xl"/>
         <div className="relative"><p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">Think. Create. Convert.</p>
@@ -45,8 +47,9 @@ export function CommercialPage({service,setPage}) {
     <section className="border-y border-white/10 py-20"><SectionTitle title={u.related}/>
       <div className="mt-8 flex flex-wrap gap-4">{RELATED[service].map(key=><NavLink key={key} page={key} onNavigate={setPage} className="rounded-full border border-white/20 px-5 py-3 text-sm text-cyan-400 hover:border-cyan-400">{entry(key,lang).label}</NavLink>)}</div>
     </section>
+    {service === "rome_stands" && <div className="mt-8"><a href="https://www.fieraroma.it/esponi/" target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:underline">Fiera Roma – {({it:"Informazioni per espositori",en:"Exhibitor information",de:"Ausstellerinformationen",fr:"Informations exposants"})[lang]}</a></div>}
     <section className="py-20"><SectionTitle title={u.brief}/><div className="mt-8 flex flex-wrap items-center gap-5">
-      <NavLink page="contatti" onNavigate={setPage} className={action}>{u.cta}<Icon name="arrow" size={16}/></NavLink>
+      <QuoteLink service={service} lang={lang} setPage={setPage}>{u.cta}<Icon name="arrow" size={16}/></QuoteLink>
       <NavLink page="servizi" onNavigate={setPage} className="text-sm text-cyan-400 hover:underline">{u.back}</NavLink>
     </div></section>
   </Container>;

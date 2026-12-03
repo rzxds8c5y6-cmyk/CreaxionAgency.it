@@ -1,5 +1,7 @@
 // Search result titles only; visible headings stay unchanged.
 export const SHORT_TITLES = {
+  rome_stands: {it:'Allestimenti fieristici Roma',en:'Exhibition stand builder Rome',de:'Messebau Rom',fr:'Stands d’exposition à Rome'},
+  article_cost: {it:'Quanto costa uno stand fieristico?',en:'How much does an exhibition stand cost?',de:'Was kostet ein Messestand?',fr:'Combien coûte un stand de salon ?'},
   "fair_fruitlogistica": {
     "it": "Stand per FRUIT LOGISTICA Berlin 2027",
     "en": "Exhibition stands for FRUIT LOGISTICA Berlin 2027",

@@ -1,4 +1,146 @@
 export const COMMERCIAL = {
+  "rome_stands": {
+  "it": {
+    "slug": "allestimenti-fieristici-roma",
+    "label": "Allestimenti fieristici a Roma",
+    "title": "Progettazione e allestimento stand fieristici a Roma",
+    "description": "Stand fieristici a Roma e nel Lazio: progettazione, grafica, produzione e coordinamento del montaggio. Richiedi un preventivo su misura.",
+    "intro": "Da San Cesareo, CreaXion supporta espositori, aziende e agenzie che preparano fiere, congressi e presentazioni a Roma e nel Lazio. Un referente per coordinare il progetto e mantenere coerenti spazio, materiali e comunicazione.",
+    "services": [
+      [
+        "Stand e spazi espositivi",
+        "Valutiamo layout, lati aperti, prodotti da esporre, arredi, illuminazione e aree meeting. Progettiamo in base al brief e allo spazio assegnato."
+      ],
+      [
+        "Grafica e produzione",
+        "Coordiniamo pannelli, stampe, segnaletica, materiali promozionali e aggiornamenti grafici per strutture esistenti, anche quando non serve rifare tutto lo stand."
+      ],
+      [
+        "Logistica e montaggio",
+        "Concordiamo trasporto, installazione, smontaggio e responsabilità con i fornitori. Prima della produzione verifichiamo finestre di accesso, servizi tecnici e condizioni della sede."
+      ]
+    ],
+    "faq": [
+      [
+        "Potete supportare espositori a Fiera Roma?",
+        "Valutiamo progetti presso Fiera Roma e altre sedi del territorio. Siamo un fornitore indipendente, non un partner ufficiale del quartiere; disponibilità e autorizzazioni vanno verificate per ogni evento."
+      ],
+      [
+        "Cosa serve per ricevere un preventivo?",
+        "Manifestazione, planimetria, metratura, scadenze, budget indicativo e servizi richiesti. Indica anche eventuali utenze o arredi già acquistati."
+      ],
+      [
+        "Posso richiedere soltanto stampa e grafica?",
+        "Sì, possiamo valutare interventi parziali, dal rinnovo delle grafiche alla produzione di materiali per uno stand già assegnato."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "exhibition-stand-builder-rome",
+    "label": "Exhibition stands in Rome",
+    "title": "Exhibition stand design and build in Rome",
+    "description": "Exhibition stands in Rome and Lazio: design, graphics, production and installation coordination. Request a tailored quotation from CreaXion.",
+    "intro": "Based in San Cesareo near Rome, CreaXion supports exhibitors, businesses and agencies preparing exhibitions, conferences and presentations in Lazio. One point of contact coordinates your space, materials and brand communication.",
+    "services": [
+      [
+        "Exhibition spaces",
+        "We assess layout, open sides, exhibits, furniture, lighting and meeting areas against the brief and allocated floor space."
+      ],
+      [
+        "Graphics and production",
+        "We coordinate panels, print, signage, promotional materials and graphic refreshes for existing stands without requiring a complete rebuild."
+      ],
+      [
+        "Logistics and installation",
+        "We agree transport, installation, dismantling and responsibilities with suppliers, checking access windows, venue services and requirements before production."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you support exhibitors at Fiera Roma?",
+        "We assess projects at Fiera Roma and other local venues. We are an independent supplier, not an official venue partner; availability and approvals are checked for each event."
+      ],
+      [
+        "What do you need for a quote?",
+        "Event, floor plan, area, deadlines, indicative budget and required services, including any utilities or furniture already ordered."
+      ],
+      [
+        "Can I request graphics and printing only?",
+        "Yes. We can assess partial projects, from refreshing graphics to producing materials for an allocated stand."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "messebau-rom",
+    "label": "Messebau in Rom",
+    "title": "Messestandplanung und Messebau in Rom",
+    "description": "Messebau in Rom und Latium: Planung, Grafik, Produktion und Montagekoordination. Fragen Sie ein individuelles Angebot bei CreaXion an.",
+    "intro": "CreaXion unterstützt von San Cesareo bei Rom Aussteller, Unternehmen und Agenturen bei Messen, Kongressen und Präsentationen in Latium. Ein Ansprechpartner koordiniert Raum, Materialien und Markenkommunikation.",
+    "services": [
+      [
+        "Messestände und Ausstellungsflächen",
+        "Wir bewerten Layout, offene Seiten, Exponate, Möbel, Beleuchtung und Besprechungsbereiche anhand des Briefings und der gebuchten Fläche."
+      ],
+      [
+        "Grafik und Produktion",
+        "Wir koordinieren Platten, Druck, Beschilderung, Werbemittel und neue Grafiken für bestehende Stände, ohne einen kompletten Neubau vorauszusetzen."
+      ],
+      [
+        "Logistik und Aufbau",
+        "Transport, Auf- und Abbau sowie Zuständigkeiten werden mit Lieferanten abgestimmt. Vor der Produktion prüfen wir Zugangszeiten, technische Leistungen und Vorgaben des Veranstaltungsortes."
+      ]
+    ],
+    "faq": [
+      [
+        "Unterstützen Sie Aussteller auf der Fiera Roma?",
+        "Wir prüfen Projekte auf der Fiera Roma und an anderen Veranstaltungsorten. Wir sind ein unabhängiger Anbieter, kein offizieller Messepartner; Verfügbarkeit und Freigaben werden pro Veranstaltung geklärt."
+      ],
+      [
+        "Welche Angaben brauchen Sie für ein Angebot?",
+        "Veranstaltung, Grundriss, Fläche, Fristen, Budgetrahmen und gewünschte Leistungen, einschließlich bereits gebuchter Anschlüsse oder Möbel."
+      ],
+      [
+        "Kann ich nur Grafik und Druck anfragen?",
+        "Ja. Wir prüfen Teilaufträge, von neuen Standgrafiken bis zu Werbematerialien für einen bereits gebuchten Stand."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "stands-exposition-rome",
+    "label": "Stands d’exposition à Rome",
+    "title": "Conception et réalisation de stands à Rome",
+    "description": "Stands à Rome et dans le Latium : conception, graphisme, production et coordination du montage. Demandez un devis personnalisé à CreaXion.",
+    "intro": "Depuis San Cesareo près de Rome, CreaXion accompagne exposants, entreprises et agences préparant salons, congrès et présentations dans le Latium. Un interlocuteur coordonne espace, supports et communication de marque.",
+    "services": [
+      [
+        "Stands et espaces d’exposition",
+        "Nous étudions plan, côtés ouverts, produits, mobilier, éclairage et espaces de rendez-vous selon le brief et la surface attribuée."
+      ],
+      [
+        "Graphisme et production",
+        "Nous coordonnons panneaux, impression, signalétique, supports promotionnels et nouveaux visuels pour les stands existants, sans imposer une reconstruction complète."
+      ],
+      [
+        "Logistique et montage",
+        "Nous convenons du transport, du montage, du démontage et des responsabilités avec les fournisseurs. Avant production, nous vérifions accès, prestations techniques et conditions du site."
+      ]
+    ],
+    "faq": [
+      [
+        "Accompagnez-vous les exposants à Fiera Roma ?",
+        "Nous étudions les projets à Fiera Roma et dans d’autres lieux. Nous sommes un prestataire indépendant, non partenaire officiel du site ; disponibilités et autorisations sont vérifiées pour chaque événement."
+      ],
+      [
+        "Quels éléments faut-il pour un devis ?",
+        "Salon, plan, surface, délais, budget indicatif et prestations souhaitées, y compris les équipements déjà réservés."
+      ],
+      [
+        "Puis-je demander seulement du graphisme et de l’impression ?",
+        "Oui. Nous étudions les missions partielles, du renouvellement des visuels aux supports pour un stand déjà réservé."
+      ]
+    ]
+  }
+},
   "partnerships": {
   "it": {
     "slug": "partnership-agenzie",
@@ -1177,5 +1319,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
-export const SERVICE_MEDIA = {"print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};
+export const RELATED = {"rome_stands":["stand","partnerships","print"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const SERVICE_MEDIA = {"rome_stands":"/offline/expo.jpg","print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};

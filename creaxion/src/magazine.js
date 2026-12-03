@@ -53,6 +53,136 @@ export const MAGAZINE = {
   }
 };
 export const ARTICLES = {
+  "article_cost": {
+  "it": {
+    "slug": "quanto-costa-stand-fieristico",
+    "title": "Quanto costa uno stand fieristico? Guida al budget",
+    "description": "Scopri come costruire il budget di uno stand fieristico: metratura, produzione, grafica, logistica, servizi obbligatori e costi da verificare.",
+    "intro": "Il prezzo di uno stand non dipende soltanto dai metri quadrati. Prima di chiedere un preventivo, separa il costo dell’allestimento dal costo complessivo della partecipazione: questa guida ti aiuta a definire un budget utilizzabile.",
+    "sections": [
+      [
+        "1. Spazio espositivo e allestimento non sono la stessa cosa",
+        "L’organizzatore può fatturare la superficie, i servizi obbligatori e gli extra tecnici separatamente dal fornitore dello stand. Recupera il listino della manifestazione e indica nel brief cosa hai già acquistato. Una struttura preallestita inclusa nella prenotazione cambia il perimetro del preventivo."
+      ],
+      [
+        "2. Perché la metratura non basta",
+        "Uno stand di 18 m² con pareti semplici e grafiche stampate ha esigenze diverse da uno spazio della stessa dimensione con sospensioni, pavimento rialzato, schermi o dimostrazioni. Specifica altezza, lati aperti, pesi, utenze, arredi e vincoli della sede. Il prezzo al metro quadrato è utile solo a parità di prestazioni."
+      ],
+      [
+        "3. Costruisci il quadro economico",
+        "Separa progettazione, strutture e arredi, produzione grafica, impianti, trasporto, montaggio e smontaggio. Aggiungi le spese dell’organizzatore, personale, viaggi e materiali promozionali. Verifica quali costi sono inclusi, chi li sostiene e quando maturano."
+      ],
+      [
+        "4. Esempio di calcolo, non un listino",
+        "Ipotizza 8.000 € per un allestimento, 2.000 € per spazio e servizi dell’organizzatore, 1.500 € per personale e viaggi e 500 € per promozione. Totale ipotetico: 12.000 €, prima di eventuali imposte. Una riserva del 10% sull’esempio aggiunge 1.200 €, per un budget di 13.200 €. Le cifre sono puramente illustrative, non prezzi di mercato né un’offerta CreaXion."
+      ],
+      [
+        "5. Riduci il costo senza rinunciare agli obiettivi",
+        "Valuta componenti riutilizzabili, grafiche sostituibili, arredi standard e un layout compatto. Mantieni ciò che serve davvero: visibilità del marchio, presentazione dei prodotti e conversazioni con i buyer. Concorda eventuali riutilizzi e costi di deposito prima di firmare."
+      ],
+      [
+        "6. Richiedi un preventivo confrontabile",
+        "Indica fiera, metratura, budget orientativo e obiettivi; allega planimetria e regolamento tecnico se disponibili. CreaXion valuta la fattibilità e definisce le voci comprese nel servizio prima di formulare una proposta personalizzata."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "exhibition-stand-cost-budget",
+    "title": "How much does an exhibition stand cost? Budget guide",
+    "description": "Build an exhibition stand budget: floor area, construction, graphics, logistics, organiser fees and other costs to check before requesting a quote.",
+    "intro": "Stand prices depend on more than floor area. Separate the stand build from total exhibition participation costs before requesting a quotation. This guide helps you prepare a usable budget.",
+    "sections": [
+      [
+        "1. Space rental and stand build are different",
+        "The organiser may invoice floor space, mandatory services and technical extras separately. Obtain the event price list and identify what you have already purchased. A shell scheme included in your booking changes the scope of the stand quotation."
+      ],
+      [
+        "2. Why floor area is not enough",
+        "An 18 m² stand with simple walls and print differs from one of equal size with rigging, raised flooring, screens or demonstrations. Specify height, open sides, weights, utilities, furniture and venue constraints. Price per square metre is meaningful only for equivalent scope."
+      ],
+      [
+        "3. Build the cost breakdown",
+        "Separate design, structures and furniture, graphics, utilities, transport, installation and dismantling. Add organiser fees, staffing, travel and promotional materials. Check inclusions, who pays each item and when it becomes due."
+      ],
+      [
+        "4. Calculation example, not a price list",
+        "Assume €8,000 for stand build, €2,000 for space and organiser services, €1,500 for staff and travel and €500 for promotion. Hypothetical total: €12,000 before any applicable taxes. A 10% contingency adds €1,200, giving €13,200. These figures are illustrative assumptions, not market prices or a CreaXion offer."
+      ],
+      [
+        "5. Reduce costs without losing the objective",
+        "Consider reusable components, replaceable graphics, standard furniture and a compact layout. Protect brand visibility, product presentation and buyer conversations. Agree reuse and storage costs before signing."
+      ],
+      [
+        "6. Request a comparable quotation",
+        "Share event, area, indicative budget and objectives, with floor plan and technical rules if available. CreaXion assesses feasibility and defines included services before providing a tailored proposal."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "messestand-kosten-budget",
+    "title": "Was kostet ein Messestand? Leitfaden zur Budgetplanung",
+    "description": "Messestand-Kosten planen: Fläche, Aufbau, Grafik, Logistik, Veranstaltergebühren und weitere Budgetposten vor der Angebotsanfrage prüfen.",
+    "intro": "Die Kosten eines Messestands hängen nicht nur von der Fläche ab. Trennen Sie vor der Angebotsanfrage den Messebau von den Gesamtkosten der Teilnahme. Dieser Leitfaden hilft bei der Budgetplanung.",
+    "sections": [
+      [
+        "1. Standmiete und Messebau unterscheiden",
+        "Der Veranstalter kann Fläche, Pflichtleistungen und technische Extras separat berechnen. Fordern Sie die Preisliste an und erfassen Sie bereits gebuchte Leistungen. Ein in der Buchung enthaltener Systemstand verändert den Angebotsumfang."
+      ],
+      [
+        "2. Warum die Fläche nicht genügt",
+        "Ein 18-m²-Stand mit einfachen Wänden und Druck unterscheidet sich von einer gleich großen Fläche mit Abhängungen, Doppelboden, Bildschirmen oder Vorführungen. Klären Sie Höhe, offene Seiten, Gewichte, Anschlüsse, Möbel und Vorgaben. Quadratmeterpreise sind nur bei vergleichbarem Leistungsumfang sinnvoll."
+      ],
+      [
+        "3. Kostenübersicht erstellen",
+        "Trennen Sie Planung, Konstruktion und Möbel, Grafik, Anschlüsse, Transport, Auf- und Abbau. Ergänzen Sie Veranstaltergebühren, Personal, Reisen und Werbemittel. Prüfen Sie enthaltene Leistungen, Kostenträger und Fälligkeiten."
+      ],
+      [
+        "4. Rechenbeispiel, keine Preisliste",
+        "Angenommen: 8.000 € Messebau, 2.000 € Fläche und Veranstalterleistungen, 1.500 € Personal und Reisen sowie 500 € Werbung. Hypothetische Summe: 12.000 € vor möglichen Steuern. Eine Reserve von 10 % ergänzt 1.200 €, insgesamt 13.200 €. Die Beträge sind reine Rechenannahmen, keine Marktpreise und kein Angebot von CreaXion."
+      ],
+      [
+        "5. Kosten senken, Ziele sichern",
+        "Prüfen Sie wiederverwendbare Komponenten, austauschbare Grafiken, Standardmöbel und kompakte Layouts. Sichern Sie Markensichtbarkeit, Produktpräsentation und Kundengespräche. Vereinbaren Sie Wiederverwendung und Lagerkosten vor Vertragsabschluss."
+      ],
+      [
+        "6. Vergleichbares Angebot anfragen",
+        "Nennen Sie Messe, Fläche, Budgetrahmen und Ziele; ergänzen Sie Grundriss und technische Richtlinien, falls vorhanden. CreaXion prüft die Machbarkeit und definiert die enthaltenen Leistungen vor einem individuellen Angebot."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "cout-stand-salon-budget",
+    "title": "Combien coûte un stand de salon ? Guide du budget",
+    "description": "Préparez le budget d’un stand : surface, construction, graphisme, logistique, frais du salon et dépenses à vérifier avant de demander un devis.",
+    "intro": "Le coût d’un stand ne dépend pas seulement de sa surface. Distinguez l’aménagement du stand du coût total de participation avant de demander un devis. Ce guide aide à préparer un budget exploitable.",
+    "sections": [
+      [
+        "1. Location de surface et aménagement",
+        "L’organisateur peut facturer séparément la surface, les prestations obligatoires et les options techniques. Consultez le tarif du salon et identifiez les prestations déjà réservées. Un stand équipé inclus modifie le périmètre du devis."
+      ],
+      [
+        "2. Pourquoi la surface ne suffit pas",
+        "Un stand de 18 m² avec parois simples et impression diffère d’un espace identique avec suspensions, plancher surélevé, écrans ou démonstrations. Précisez hauteur, côtés ouverts, poids, raccordements, mobilier et contraintes du lieu. Comparez les prix au mètre carré à prestations équivalentes."
+      ],
+      [
+        "3. Construire le détail des coûts",
+        "Séparez conception, structures et mobilier, graphisme, raccordements, transport, montage et démontage. Ajoutez frais du salon, personnel, voyages et promotion. Vérifiez inclusions, responsabilités et échéances de paiement."
+      ],
+      [
+        "4. Exemple de calcul, pas un tarif",
+        "Supposons 8 000 € d’aménagement, 2 000 € de surface et prestations du salon, 1 500 € de personnel et voyages, et 500 € de promotion. Total hypothétique : 12 000 € avant taxes éventuelles. Une réserve de 10 % ajoute 1 200 €, soit 13 200 €. Ces montants sont de simples hypothèses, ni prix de marché ni offre CreaXion."
+      ],
+      [
+        "5. Réduire les coûts sans perdre les objectifs",
+        "Étudiez composants réutilisables, visuels remplaçables, mobilier standard et plan compact. Préservez visibilité de la marque, présentation des produits et échanges avec les acheteurs. Convenez des conditions de réutilisation et stockage avant signature."
+      ],
+      [
+        "6. Demander un devis comparable",
+        "Précisez salon, surface, budget indicatif et objectifs ; joignez le plan et règlement technique si disponibles. CreaXion étudie la faisabilité et définit les prestations incluses avant une proposition personnalisée."
+      ]
+    ]
+  }
+},
   "article_brief": {
     "it": {
       "slug": "brief-stand-fieristico",
@@ -284,4 +414,5 @@ export const ARTICLES = {
 };
 export const ARTICLE_KEYS = Object.keys(ARTICLES);
 export const ARTICLE_DATE = '2026-12-02';
-export const ARTICLE_SOURCES = {article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
+export const articleDate = key => key === 'article_cost' ? '2026-12-03' : ARTICLE_DATE;
+export const ARTICLE_SOURCES = {article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
