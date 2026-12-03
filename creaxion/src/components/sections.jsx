@@ -1,3 +1,4 @@
+import { imageAlt } from "../image-alt.js";
 import CountUp from "./reactbits/CountUp.jsx";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, reduceMotion } from "../lib/smooth.js";
@@ -159,9 +160,9 @@ export function ServiceCards() {
 function MockupImage({ type }) {
   const label = type === "sampling" ? "SAMPLING" : type === "print" ? "PRINT" : "EXPO";
   return (
-    <div className="relative h-64 overflow-hidden bg-[#0a0a0a]" aria-hidden="true">
-      <img src={`/offline/${type}.jpg`} alt="" loading="lazy" decoding="async" className="h-full w-full object-cover" />
-      <div className="absolute bottom-4 left-4">
+    <div className="relative h-64 overflow-hidden bg-[#0a0a0a]">
+      <img src={`/offline/${type}.jpg`} alt={imageAlt(type)} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+      <div className="absolute bottom-4 left-4" aria-hidden="true">
         <span className="text-xs font-semibold uppercase tracking-[0.25em] rounded-full border border-white/10 bg-black/60 px-3 py-1 text-white/70 backdrop-blur">{label}</span>
       </div>
     </div>
@@ -214,9 +215,9 @@ export function ClientsGrid() {
       {clients.map(([name, logo]) => (
         <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
-            <img src={logo} alt="" aria-hidden="true" loading="lazy" decoding="async" className="h-full w-full object-contain" />
+            <img src={logo} alt={name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
-          <div className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
+          <div aria-hidden="true" className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
         </article>
       ))}
     </div>

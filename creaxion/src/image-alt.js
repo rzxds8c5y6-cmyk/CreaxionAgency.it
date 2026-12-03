@@ -1,5 +1,6 @@
 import { getLang } from './i18n.js';
 const descriptions={
+  emblem: {it:"Simbolo X di CreaXion",en:"CreaXion X emblem",de:"X-Symbol von CreaXion",fr:"Symbole X de CreaXion"},
   "expo": {
     "it": "Esempio illustrativo di stand fieristico",
     "en": "Illustrative example of an exhibition stand",
