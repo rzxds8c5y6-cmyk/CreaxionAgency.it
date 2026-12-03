@@ -117,18 +117,19 @@ export function EventsBand({ setPage }) {
 }
 
 export function BrandMarquee() {
-  const logos = clients.map(([name, logo]) => ({
-    title: name,
+  const logos = clients.map(([name, logo, real]) => ({
+    title: name + " – " + tr(real ? "Referenza cliente" : "Concept dimostrativo"),
     node: (
-      <span className="flex h-14 w-36 items-center justify-center rounded-xl bg-white p-2">
-        <img src={logo} alt={name} decoding="async" className="h-full w-full object-contain" />
+      <span className="flex h-14 w-36 flex-col items-center justify-center gap-1">
+        <span className="flex min-h-0 flex-1 w-full items-center justify-center rounded-xl bg-white p-1.5"><img src={logo} alt={name} decoding="async" className="h-full w-full object-contain" /></span>
+        <span className="shrink-0 text-[10px] leading-3 text-white/75">{tr(real ? "Referenza cliente" : "Concept dimostrativo")}</span>
       </span>
     ),
   }));
   return (
     <section className="overflow-hidden border-y border-white/10 py-8">
-      <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.35em] text-white/35">{tr("Alcuni dei brand che ci hanno scelto")}</p>
-      <LogoLoop logos={logos} speed={70} logoHeight={56} gap={28} pauseOnHover ariaLabel={tr("I brand che ci hanno scelto")} />
+      <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.35em] text-white/35">{tr("Referenze e concept creativi")}</p>
+      <LogoLoop logos={logos} speed={70} logoHeight={56} gap={28} pauseOnHover ariaLabel={tr("Referenze e concept creativi")} />
     </section>
   );
 }
@@ -212,12 +213,13 @@ export function StatsGrid() {
 export function ClientsGrid() {
   return (
     <div className="mt-10 grid grid-cols-2 gap-6 md:grid-cols-3 xl:grid-cols-5">
-      {clients.map(([name, logo]) => (
+      {clients.map(([name, logo, real]) => (
         <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
             <img src={logo} alt={name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
           <div aria-hidden="true" className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
+          <span className="mt-2 text-xs text-white/70">{tr(real ? "Referenza cliente" : "Concept dimostrativo")}</span>
         </article>
       ))}
     </div>

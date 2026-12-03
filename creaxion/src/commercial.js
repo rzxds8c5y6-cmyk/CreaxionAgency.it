@@ -1,4 +1,130 @@
 export const COMMERCIAL = {
+  "partnerships": {
+  "it": {
+    "slug": "partnership-agenzie",
+    "label": "Partnership tra agenzie",
+    "title": "Partner operativo per agenzie e allestitori",
+    "description": "Collaborazioni B2B per agenzie, allestitori e organizzatori: stand, eventi, stampa e coordinamento di progetti in Italia e in Europa.",
+    "intro": "Cerchi un partner operativo in Italia o per un progetto internazionale? CreaXion integra il tuo team con project management, grafica e coordinamento produttivo, nel rispetto della relazione con il cliente finale.",
+    "services": [
+      [
+        "Supporto operativo in Italia",
+        "Possiamo coordinare fornitori, produzione grafica, materiali e allestimenti secondo il brief, il budget e i tempi concordati."
+      ],
+      [
+        "Collaborazioni white label",
+        "Valutiamo incarichi in subfornitura o sotto il marchio dell’agenzia, definendo riservatezza, responsabilità e modalità di contatto con il cliente finale prima dell’avvio."
+      ],
+      [
+        "Gestione internazionale",
+        "Comunicazione in italiano, tedesco e inglese; coordinamento delle fasi di progetto, approvazioni e logistica secondo le esigenze della commessa."
+      ]
+    ],
+    "faq": [
+      [
+        "Lavorate anche su singole fasi del progetto?",
+        "Sì, possiamo valutare un incarico limitato alla grafica, alla stampa, alla logistica o al coordinamento, senza sostituire i fornitori già scelti."
+      ],
+      [
+        "Come avviamo una collaborazione?",
+        "Invia un brief con destinazione, scadenze, specifiche e perimetro del servizio. Verifichiamo la fattibilità e concordiamo condizioni, budget e responsabilità."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "agency-partnerships",
+    "label": "Agency partnerships",
+    "title": "Operational partner for agencies and stand builders",
+    "description": "B2B partnerships for agencies, stand builders and organisers: exhibitions, events, print and project coordination in Italy and across Europe.",
+    "intro": "Need an operational partner in Italy or for a cross-border project? CreaXion can extend your team with project management, graphics and production coordination while respecting your end-client relationship.",
+    "services": [
+      [
+        "Operational support in Italy",
+        "We can coordinate suppliers, graphic production, materials and installation within the agreed brief, budget and timeline."
+      ],
+      [
+        "White-label collaboration",
+        "We assess subcontracting or white-label assignments, agreeing confidentiality, responsibilities and end-client communication before work begins."
+      ],
+      [
+        "International project coordination",
+        "Communication in Italian, German and English, with project stages, approvals and logistics coordinated to the agreed scope."
+      ]
+    ],
+    "faq": [
+      [
+        "Can you support just one project stage?",
+        "Yes. We can assess assignments limited to graphics, print, logistics or coordination without replacing existing suppliers."
+      ],
+      [
+        "How do we start?",
+        "Share a brief with destination, deadlines, specifications and scope. We assess feasibility and agree on terms, budget and responsibilities."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "agenturpartnerschaften",
+    "label": "Agenturpartnerschaften",
+    "title": "Projektpartner für Agenturen und Messebauer",
+    "description": "B2B-Kooperationen für Agenturen, Messebauer und Veranstalter: Messebau, Events, Druck und Projektkoordination in Italien und Europa.",
+    "intro": "Sie suchen einen operativen Partner in Italien oder für ein internationales Projekt? CreaXion ergänzt Ihr Team mit Projektmanagement, Grafik und Produktionskoordination unter Wahrung Ihrer Kundenbeziehung.",
+    "services": [
+      [
+        "Operative Unterstützung in Italien",
+        "Wir können Lieferanten, Grafikproduktion, Materialien und Aufbau im vereinbarten Rahmen koordinieren."
+      ],
+      [
+        "White-Label-Zusammenarbeit",
+        "Wir prüfen Aufträge als Subunternehmer oder unter Ihrer Marke und vereinbaren Vertraulichkeit, Zuständigkeiten und Kundenkommunikation vor Projektbeginn."
+      ],
+      [
+        "Internationale Projektkoordination",
+        "Kommunikation auf Deutsch, Italienisch und Englisch sowie Koordination von Projektphasen, Freigaben und Logistik im vereinbarten Umfang."
+      ]
+    ],
+    "faq": [
+      [
+        "Unterstützen Sie auch einzelne Projektphasen?",
+        "Ja, wir prüfen auch Teilaufträge für Grafik, Druck, Logistik oder Koordination, ohne bestehende Lieferanten zu ersetzen."
+      ],
+      [
+        "Wie starten wir die Zusammenarbeit?",
+        "Senden Sie ein Briefing mit Zielort, Fristen, Spezifikationen und Leistungsumfang. Wir prüfen die Machbarkeit und vereinbaren Konditionen, Budget und Zuständigkeiten."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "partenariats-agences",
+    "label": "Partenariats entre agences",
+    "title": "Partenaire opérationnel pour agences et standistes",
+    "description": "Partenariats B2B pour agences, standistes et organisateurs : stands, événements, impression et coordination en Italie et en Europe.",
+    "intro": "Vous recherchez un partenaire opérationnel en Italie ou pour un projet international ? CreaXion peut compléter votre équipe avec gestion de projet, graphisme et coordination de production, dans le respect de votre relation client.",
+    "services": [
+      [
+        "Support opérationnel en Italie",
+        "Nous pouvons coordonner fournisseurs, production graphique, matériaux et montage selon le brief, le budget et le calendrier convenus."
+      ],
+      [
+        "Collaboration en marque blanche",
+        "Nous étudions les missions en sous-traitance ou en marque blanche, en définissant confidentialité, responsabilités et communication client avant le démarrage."
+      ],
+      [
+        "Coordination internationale",
+        "Communication en italien, allemand et anglais, coordination des étapes, validations et logistique selon le périmètre convenu."
+      ]
+    ],
+    "faq": [
+      [
+        "Intervenez-vous sur une seule phase ?",
+        "Oui, nous pouvons étudier une mission limitée au graphisme, à l’impression, à la logistique ou à la coordination, sans remplacer vos fournisseurs."
+      ],
+      [
+        "Comment commencer ?",
+        "Transmettez un brief avec destination, délais, spécifications et périmètre. Nous étudions la faisabilité et convenons des conditions, du budget et des responsabilités."
+      ]
+    ]
+  }
+},
   "corporate": {
     "it": {
       "slug": "eventi-aziendali",
@@ -1051,5 +1177,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const RELATED = {"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
 export const SERVICE_MEDIA = {"print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};

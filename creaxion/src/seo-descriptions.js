@@ -13,7 +13,7 @@ const DESCRIPTIONS = {
     "en": "CreaXion Agency privacy notice covering personal data, contact forms, cookies and analytics. The full notice is available in Italian."
   },
   "progetti": {
-    "fr": "Découvrez les projets et marques présentés par CreaXion : identité visuelle, lancements de produits, sampling, stands et génération de leads."
+    "fr": "Références clients de CreaXion et scénarios illustratifs de branding, sampling, stands et communication pour présenter nos services."
   },
   "stand": {
     "de": "Individuelle Messestände in Italien und Europa. CreaXion koordiniert Konzeption, Grafik, Produktion, Logistik und Aufbau aus einer Hand.",

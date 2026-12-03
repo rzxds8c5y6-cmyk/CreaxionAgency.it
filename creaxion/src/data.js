@@ -60,31 +60,24 @@ export const offline = () => [
   ) },
 ];
 
+// Only confirmed clients are labelled as client references; concept brands are not clients.
 export const stats = () => [
-  ["+120%", tr("Lead generati"),       tr("in 90 giorni")],
-  ["+80%",  tr("Richieste contatto"),  tr("da campagne ADV")],
-  ["3.5x",  tr("ROAS medio"),          tr("sulle campagne gestite")],
-  ["+65%",  tr("Aumento fatturato"),   tr("dei nostri clienti")],
+  ["4", tr("Lingue del sito"), tr("Italiano, inglese, tedesco, francese")],
+  ["3", tr("Fasi del metodo"), "Think. Create. Convert."],
+  ["2", tr("Canali integrati"), tr("Online e offline")],
+  ["1", tr("Referente di progetto"), tr("Coordinamento del progetto")],
 ];
-
 export const clients = [
-  ["HELEN DORON", "/clients/helen-doron.svg"],
-  ["ULLALÀ",      "/clients/ullala.webp"],
-  ["NEXORA",      "/clients/nexora.webp"],
-  ["ALTURA",      "/clients/altura.webp"],
-  ["VISION",      "/clients/vision.webp"],
+  ["HELEN DORON", "/clients/helen-doron.svg", true],
+  ["ULLALÀ", "/clients/ullala.webp", true],
+  ["NEXORA", "/clients/nexora.webp", false],
+  ["ALTURA", "/clients/altura.webp", false],
+  ["VISION", "/clients/vision.webp", false],
 ];
-
 export const projects = () => [
-  [tr("Rebranding corporate"),       "Futura Group",   "Brand Identity", tr(
-    "Rebranding completo, materiali stampati e nuova presenza digital per un'azienda in forte crescita."
-  )],
-  [tr("Lancio prodotto e sampling"), "Glem Food",      "Activation",     tr(
-    "Concept, materiali POP, attivazione sul territorio e supporto ADV per il lancio di una nuova linea."
-  )],
-  [tr("Stand fieristico + lead flow"),"Nexora Systems", "Exhibition",     tr(
-    "Stand, visual, landing dedicata e raccolta contatti automatizzata per evento B2B internazionale."
-  )],
+  [tr("Identità visiva e materiali coordinati"), tr("Concept dimostrativo"), "Brand Identity", tr("Scenario di rebranding: identità visiva, applicazioni stampate e presenza digitale coerente.")],
+  [tr("Lancio prodotto e sampling"), tr("Concept dimostrativo"), "Activation", tr("Scenario di lancio: concept, materiali POP, attivazione sul territorio e promozione digitale.")],
+  [tr("Stand fieristico + lead flow"), tr("Concept dimostrativo"), "Exhibition", tr("Scenario fieristico: stand, visual, landing page e strumenti di raccolta contatti per un evento B2B.")],
 ];
 
 export const processSteps = () => [
