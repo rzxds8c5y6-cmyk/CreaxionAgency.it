@@ -1,0 +1,83 @@
+// Editorial bounds, not a search engine ranking requirement.
+export const SEO_DESCRIPTION_MIN = 75;
+export const SEO_DESCRIPTION_MAX = 155;
+const DESCRIPTIONS = {
+  "home": {
+    "it": "Agenzia di comunicazione, branding, eventi e stand fieristici a Roma. CreaXion coordina progetti online e offline in Italia e in Europa.",
+    "en": "Rome-based communication, branding and events agency. CreaXion coordinates exhibition stands and digital projects in Italy and across Europe.",
+    "de": "Agentur für Kommunikation, Branding, Events und Messebau bei Rom. CreaXion koordiniert digitale und physische Projekte in Italien und Europa.",
+    "fr": "Agence de communication, branding, événementiel et stands près de Rome. CreaXion coordonne vos projets digitaux et physiques en Italie et en Europe."
+  },
+  "privacy": {
+    "it": "Informativa sulla privacy di CreaXion Agency: trattamento dei dati personali, moduli di contatto, cookie e strumenti di misurazione.",
+    "en": "CreaXion Agency privacy notice covering personal data, contact forms, cookies and analytics. The full notice is available in Italian."
+  },
+  "progetti": {
+    "fr": "Découvrez les projets et marques présentés par CreaXion : identité visuelle, lancements de produits, sampling, stands et génération de leads."
+  },
+  "stand": {
+    "de": "Individuelle Messestände in Italien und Europa. CreaXion koordiniert Konzeption, Grafik, Produktion, Logistik und Aufbau aus einer Hand.",
+    "fr": "Stands sur mesure en Italie et en Europe. CreaXion coordonne conception, graphisme, production, logistique et montage avec un interlocuteur unique."
+  },
+  "corporate": {
+    "fr": "Nous concevons des événements pour entreprises, partenaires et collaborateurs : concept, logistique, communication et coordination opérationnelle."
+  },
+  "popup": {
+    "de": "Temporäre Retail-Konzepte und Ausstattungen für Launches, Markenaktivierungen und Produktpräsentationen. Wir koordinieren Grafik und Produktion.",
+    "fr": "Concepts retail et aménagements temporaires pour lancements et activations de marque. CreaXion coordonne graphisme, production et installation."
+  },
+  "market_italy": {
+    "it": "Stand fieristici in Italia per espositori nazionali e internazionali. CreaXion coordina progettazione, comunicazione, produzione e logistica.",
+    "en": "Exhibition stands in Italy for domestic and international exhibitors. CreaXion coordinates design, communication, production and logistics.",
+    "de": "Messebau in Italien für nationale und internationale Aussteller. CreaXion koordiniert Planung, Kommunikation, Produktion und Logistik.",
+    "fr": "Stands en Italie pour exposants nationaux et internationaux. CreaXion coordonne conception, communication, production et logistique."
+  },
+  "article_budget": {
+    "en": "Compare exhibition stand quotations: assess total costs, exclusions and supplier responsibilities before choosing your exhibition partner.",
+    "de": "Messebau-Angebote vergleichen: Gesamtkosten, ausgeschlossene Leistungen und Zuständigkeiten prüfen, bevor Sie einen Anbieter auswählen.",
+    "fr": "Comparez les devis de stands : évaluez les coûts complets, les exclusions et les responsabilités avant de choisir votre prestataire."
+  },
+  "fair_sigep": {
+    "it": "Stand per SIGEP Rimini 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for SIGEP Rimini 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für SIGEP Rimini 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour SIGEP Rimini 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_mwc": {
+    "it": "Stand per MWC Barcelona 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for MWC Barcelona 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für MWC Barcelona 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour MWC Barcelona 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_cosmoprof": {
+    "it": "Stand per Cosmoprof Bologna 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for Cosmoprof Bologna 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für Cosmoprof Bologna 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour Cosmoprof Bologna 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_vinitaly": {
+    "it": "Stand per Vinitaly Verona 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for Vinitaly Verona 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für Vinitaly Verona 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour Vinitaly Verona 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_romabar": {
+    "it": "Stand per Roma Bar Show 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for Roma Bar Show 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für Roma Bar Show 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour Roma Bar Show 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_anuga": {
+    "it": "Stand per Anuga Köln 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for Anuga Köln 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für Anuga Köln 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour Anuga Köln 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  },
+  "fair_sps": {
+    "it": "Stand per SPS Nürnberg 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for SPS Nürnberg 2027: design, graphics, production and logistics coordination. Request a quote from CreaXion.",
+    "de": "Messestände für SPS Nürnberg 2027: Planung, Grafik, Produktion und Logistik für Aussteller. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour SPS Nürnberg 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
+  }
+};
+export function compactDescription(page,lang,description) { return DESCRIPTIONS[page]?.[lang] || description; }
