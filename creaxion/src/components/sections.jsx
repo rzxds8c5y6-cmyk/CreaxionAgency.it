@@ -214,7 +214,7 @@ export function ClientsGrid() {
       {clients.map(([name, logo]) => (
         <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
-            <img src={logo} alt="" loading="lazy" decoding="async" className="h-full w-full object-contain" />
+            <img src={logo} alt="" aria-hidden="true" loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
           <div className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
         </article>

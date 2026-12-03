@@ -1,3 +1,4 @@
+import { imageAlt } from "../image-alt.js";
 import { getLang } from "../i18n.js";
 import { COMMERCIAL, COMMERCIAL_KEYS, SERVICE_COMMON, RELATED, SERVICE_MEDIA } from "../commercial.js";
 import { EXHIBITION } from "../exhibition.js";
@@ -26,7 +27,7 @@ export function CommercialPage({service,setPage}) {
         <SectionTitle as="h1" eyebrow={c.label} title={c.title} text={c.intro}/>
         <div className="mt-8"><NavLink page="contatti" onNavigate={setPage} className={action}>{u.cta}<Icon name="arrow" size={16}/></NavLink></div>
       </div>
-      {image ? <div className="overflow-hidden rounded-3xl border border-white/10"><img src={image} alt="" decoding="async" className="aspect-[4/3] w-full object-cover"/></div> :
+      {image ? <div className="overflow-hidden rounded-3xl border border-white/10"><img src={image} alt={imageAlt(service)} decoding="async" className="aspect-[4/3] w-full object-cover"/></div> :
       <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] p-10">
         <div className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-fuchsia-500/10 blur-3xl"/>
         <div className="relative"><p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-400">Think. Create. Convert.</p>

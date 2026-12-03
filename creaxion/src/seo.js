@@ -4,6 +4,7 @@ import { COMMERCIAL } from "./commercial.js";
 import { FAIRS, fairSeo } from "./fairs.js";
 import { MARKETS } from "./markets.js";
 import { MAGAZINE, ARTICLES } from "./magazine.js";
+import { compactTitle } from "./seo-titles.js";
 // [titolo, descrizione] per pagina e lingua
 export const META = {
   it: {
@@ -49,11 +50,11 @@ export const META = {
 };
 export const HOME_TITLE = (lang) => META[lang].home[0];
 export function seoFor(page, lang) {
-  if (page === "magazine" || Object.hasOwn(ARTICLES,page)) { const a=page==="magazine"?MAGAZINE[lang]:ARTICLES[page][lang]; return {title:a.title+" — CreaXion Agency",description:a.description}; }
-  if (Object.hasOwn(MARKETS,page)) { const m=MARKETS[page][lang]; return {title:m.title+" — CreaXion Agency",description:m.description}; }
-  if (FAIRS[page]) { const s = fairSeo(page,lang); return { title:s.title+" — CreaXion Agency", description:s.description }; }
+  if (page === "magazine" || Object.hasOwn(ARTICLES,page)) { const a=page==="magazine"?MAGAZINE[lang]:ARTICLES[page][lang]; return {title:compactTitle(page,lang,a.title),description:a.description}; }
+  if (Object.hasOwn(MARKETS,page)) { const m=MARKETS[page][lang]; return {title:compactTitle(page,lang,m.title),description:m.description}; }
+  if (FAIRS[page]) { const s = fairSeo(page,lang); return { title:compactTitle(page,lang,s.title), description:s.description }; }
   const [t, d] = page === "stand" ? [EXHIBITION[lang].title, EXHIBITION[lang].description] : COMMERCIAL[page] ? [COMMERCIAL[page][lang].title, COMMERCIAL[page][lang].description] : (META[lang][page] ?? META[lang].notfound);
-  return { title: page === "home" ? t : `${t} — CreaXion Agency`, description: d };
+  return { title: compactTitle(page,lang,t), description: d };
 }
 export const OG_LOCALE = { it: "it_IT", en: "en_GB", de: "de_DE", fr: "fr_FR" };
 // Aggiorna i meta della pagina durante la navigazione (la prima visita li riceve già giusti dall'HTML)
