@@ -25,7 +25,7 @@ const ld = (lang) => JSON.stringify({
   name: "CreaXion Agency", url: SITE + pathFor("home", lang), logo: SITE + "/icon-512.png", image: SITE + OG[lang],
   description: seoFor("home", lang).description,
   email: "info@creaxionagency.it", telephone: "+39 331 783 9690", vatID: "IT18247171004",
-  address: { "@type": "PostalAddress", streetAddress: "Via Monte di Casa", addressLocality: "San Cesareo", addressRegion: "RM", addressCountry: "IT" },
+  address: { "@type": "PostalAddress", addressLocality: "San Cesareo", addressRegion: "RM", addressCountry: "IT" },
   sameAs: ["https://www.instagram.com/creaxion.agency", "https://www.linkedin.com/in/creaxion-agency-421803371/"],
 });
 
