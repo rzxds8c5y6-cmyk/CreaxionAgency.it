@@ -6,7 +6,7 @@ export function ContattiPage() {
   const contacts = [
     ["mail",  tr("Email"),     "info@creaxionagency.it",                    "mailto:info@creaxionagency.it"],
     ["phone", tr("Telefono"), [["331 783 9690", "tel:+393317839690"], ["389 620 5964", "tel:+393896205964"]], null],
-    ["pin",   tr("Sede"),      tr("Via Monte di Casa, San Cesareo, Roma"),       null],
+    ["pin",   tr("Sede"),      "San Cesareo (Roma)",       null],
   ];
   return (
     <Container>
