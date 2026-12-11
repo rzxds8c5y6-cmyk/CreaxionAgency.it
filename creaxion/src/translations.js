@@ -189,7 +189,6 @@ export const entries = [
   // Contatti
   ["Email", "Email", "E-Mail", "E-mail"],
   ["Sede", "Office", "Standort", "Siège"],
-  ["Via Monte di Casa, San Cesareo, Roma", "Via Monte di Casa, San Cesareo, Rome", "Via Monte di Casa, San Cesareo, Rom", "Via Monte di Casa, San Cesareo, Rome"],
   ["Parliamo del tuo progetto.", "Let's talk about your project.", "Sprechen wir über Ihr Projekt.", "Parlons de votre projet."],
   ["Compila il form o contattaci direttamente. Rispondiamo entro 24 ore.", "Fill in the form or get in touch directly. We reply within 24 hours.", "Nutzen Sie das Formular oder kontaktieren Sie uns direkt. Wir antworten innerhalb von 24 Stunden.", "Remplissez le formulaire ou contactez-nous directement. Nous répondons sous 24 heures."],
   ["Seguici", "Follow us", "Folgen Sie uns", "Suivez-nous"],
