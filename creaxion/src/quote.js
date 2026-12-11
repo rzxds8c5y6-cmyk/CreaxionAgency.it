@@ -1,10 +1,9 @@
 import { FAIRS } from "./fairs.js";
 import { pathFor } from "./routes.js";
 
+// Tutti i pulsanti "Richiedi un preventivo" portano al configuratore (/preventivo), con la fiera già scelta se nota.
 export function quoteHref(lang, fairKey = "") {
-  const params = new URLSearchParams({ quote: "stand" });
-  if (Object.hasOwn(FAIRS,fairKey)) params.set("fair",fairKey);
-  return pathFor("contatti",lang) + "?" + params.toString() + "#quote-form";
+  return pathFor("preventivo", lang) + (Object.hasOwn(FAIRS, fairKey) ? `?fair=${fairKey}` : "");
 }
 export const QUOTE_COPY = {
   it: {kind:"Tipo di richiesta",general:"Contatto generale",stand:"Preventivo stand fieristico",details:"Informazioni sul progetto fieristico (facoltative)",fair:"Manifestazione",other:"Altra fiera / da definire",fairName:"Nome della fiera",city:"Città / sede",area:"Superficie indicativa (m²)",budget:"Budget indicativo (€)",choose:"Da definire",date:"Data o periodo",services:"Servizi richiesti",options:["Progettazione e allestimento completo","Grafica e stampa","Arredi e materiali","Trasporto, montaggio e smontaggio","Supporto marketing e attivazioni"],note:"Puoi inviare una richiesta anche se non conosci ancora tutti i dettagli.",message:"Descrivi il tuo progetto",brief:"Invia richiesta di preventivo"},

@@ -36,3 +36,12 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 - [ ] Privacy Policy: oggi dice "Non utilizziamo i dati per finalità di marketing senza il tuo consenso esplicito".
       Se iniziate a mandare comunicazioni, aggiungere finalità, base giuridica (consenso), durata e strumento di invio.
 - [ ] Provare un invio vero dal sito pubblicato e controllare che arrivi la notifica Formspree.
+
+# Fase 4 – Configuratore preventivo (/preventivo)
+
+- [ ] Tutti i pulsanti "Richiedi un preventivo" ora portano a /preventivo (EN /en/quote, DE /de/angebot, FR /fr/devis).
+      Dalle pagine fiera la fiera è già compilata. Il modulo di /contatti resta per i contatti generici.
+- [ ] La pagina di ringraziamento dice "Ti rispondiamo entro 24 ore" (stessa promessa già presente su /contatti): confermare.
+- [ ] Le richieste arrivano su Formspree con `tipo_richiesta: preventivo_configuratore` e i campi servizi, fiera_evento,
+      citta, periodo, superficie_mq, budget_eur, lingua_contatto. Provare un invio vero dopo la pubblicazione.
+- [ ] Fasce di budget: < 3.000 · 3–5.000 · 5–10.000 · 10–20.000 · 20–50.000 · > 50.000 € + "Preferisco parlarne". Vanno bene?

@@ -1,11 +1,10 @@
-import { quoteHref } from "../quote.js";
 import { imageAlt } from "../image-alt.js";
 import { getLang } from "../i18n.js";
 import { COMMERCIAL, COMMERCIAL_KEYS, SERVICE_COMMON, RELATED, SERVICE_MEDIA } from "../commercial.js";
 import { EXHIBITION } from "../exhibition.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 
-function QuoteLink({service,lang,setPage,children}) { return service === 'rome_stands' ? <a href={quoteHref(lang)} className={action}>{children}</a> : <NavLink page="contatti" onNavigate={setPage} className={action}>{children}</NavLink>; }
+function QuoteLink({setPage,children}) { return <NavLink page="preventivo" onNavigate={setPage} className={action}>{children}</NavLink>; }
 const action = "inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors";
 function entry(key,lang) { return key === "stand" ? EXHIBITION[lang] : COMMERCIAL[key][lang]; }
 

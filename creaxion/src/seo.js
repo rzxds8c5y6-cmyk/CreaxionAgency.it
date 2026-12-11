@@ -5,6 +5,7 @@ import { FAIRS, fairSeo } from "./fairs.js";
 import { MARKETS } from "./markets.js";
 import { MAGAZINE, ARTICLES } from "./magazine.js";
 import { CHECKLIST } from "./checklist.js";
+import { CONFIG } from "./configurator.js";
 import { compactTitle } from "./seo-titles.js";
 import { compactDescription } from "./seo-descriptions.js";
 // [titolo, descrizione] per pagina e lingua
@@ -52,6 +53,7 @@ export const META = {
 };
 export const HOME_TITLE = (lang) => META[lang].home[0];
 export function seoFor(page, lang) {
+  if (page === "preventivo") { const k=CONFIG[lang]; return {title:compactTitle(page,lang,k.seoTitle),description:compactDescription(page,lang,k.description)}; }
   if (page === "checklist") { const k=CHECKLIST[lang]; return {title:compactTitle(page,lang,k.seoTitle),description:compactDescription(page,lang,k.description)}; }
   if (page === "magazine" || Object.hasOwn(ARTICLES,page)) { const a=page==="magazine"?MAGAZINE[lang]:ARTICLES[page][lang]; return {title:compactTitle(page,lang,a.title),description:compactDescription(page,lang,a.description)}; }
   if (Object.hasOwn(MARKETS,page)) { const m=MARKETS[page][lang]; return {title:compactTitle(page,lang,m.title),description:compactDescription(page,lang,m.description)}; }

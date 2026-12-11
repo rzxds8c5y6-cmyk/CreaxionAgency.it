@@ -22,6 +22,7 @@ import { MarketPage } from "./pages/Market.jsx";
 import { ARTICLES } from "./magazine.js";
 import { MagazinePage, ArticlePage } from "./pages/Magazine.jsx";
 import { ChecklistPage } from "./pages/Checklist.jsx";
+import { PreventivoPage } from "./pages/Preventivo.jsx";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 import { whatsappUrl } from "./social.js";
@@ -121,6 +122,7 @@ export default function App({ initialLoc } = {}) {
     if (Object.hasOwn(ARTICLES,page)) return <ArticlePage key={page} article={page} {...props}/>;
     if (page === "magazine") return <MagazinePage {...props}/>;
     if (page === "checklist") return <ChecklistPage />;
+    if (page === "preventivo") return <PreventivoPage {...props} />;
     if (Object.hasOwn(MARKETS,page)) return <MarketPage key={page} market={page} {...props}/>;
     if (FAIRS[page]) return <FairPage key={page} fairKey={page} {...props} />;
     if (COMMERCIAL[page]) return <CommercialPage key={page} service={page} {...props} />;
@@ -153,7 +155,8 @@ export default function App({ initialLoc } = {}) {
       <Header page={page} setPage={navigate} onSwitchLang={switchLang} />
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>
       <Footer page={page} setPage={navigate} onSwitchLang={switchLang} onOpenCookies={openCookiePreferences} />
-      {!showCookieBanner && (
+      {/* pulsante WhatsApp fisso su mobile, non nelle pagine con un modulo (coprirebbe i pulsanti) */}
+      {!showCookieBanner && !["preventivo", "checklist", "contatti"].includes(page) && (
         <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={tr("Scrivici su WhatsApp")}
           className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-cyan-400 text-black shadow-lg shadow-black/40 hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300 md:hidden"
           style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}>
