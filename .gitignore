@@ -1,0 +1,20 @@
+# Local credentials and environment files (all directories)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+client_secret*.json
+service-account*.json
+service_account*.json
+token.json
+tokens.json
+secrets.json
+.npmrc.local
+.vercel/
+.DS_Store
