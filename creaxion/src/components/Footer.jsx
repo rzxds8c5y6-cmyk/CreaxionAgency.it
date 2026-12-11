@@ -55,7 +55,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
             <li><a href="mailto:info@creaxionagency.it" className="text-white/55 hover:text-cyan-400 transition-colors">info@creaxionagency.it</a></li>
             <li><a href="tel:+393317839690" className="text-white/55 hover:text-cyan-400 transition-colors">331 783 9690</a></li>
             <li><a href="tel:+393896205964" className="text-white/55 hover:text-cyan-400 transition-colors">389 620 5964</a></li>
-            <li className="text-white/55">{tr("Via Monte di Casa, San Cesareo, Roma")}</li>
+            <li className="text-white/55">{"San Cesareo (Roma)"}</li>
           </ul>
         </div>
       </Container>
