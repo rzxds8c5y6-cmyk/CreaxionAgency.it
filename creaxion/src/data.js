@@ -80,17 +80,6 @@ export const projects = () => [
   [tr("Stand fieristico + lead flow"), tr("Concept dimostrativo"), "Exhibition", tr("Scenario fieristico: stand, visual, landing page e strumenti di raccolta contatti per un evento B2B.")],
 ];
 
-export const processSteps = () => [
-  ["01", "Think",   tr(
-    "Analizziamo mercato, competitor, obiettivi e opportunità. Nessuna azione prima di una strategia solida."
-  )],
-  ["02", "Create",  tr(
-    "Traduciamo la strategia in identità, contenuti e campagne. Creatività al servizio dei risultati."
-  )],
-  ["03", "Convert", tr(
-    "Attiviamo strumenti per generare contatti, clienti e crescita. Misuriamo tutto, ottimizziamo sempre."
-  )],
-];
 
 export const founders = () => [
   {
@@ -110,14 +99,3 @@ export const founders = () => [
     ),
   },
 ];
-
-// ─── HOME SECTIONS ────────────────────────────────────────────────────────────────
-
-export const heroPanels = () => [
-  [tr("Brand & digital"), tr("Strategia, social e performance."), "servizi", true],
-  [tr("Eventi e congressi"), tr("Organizzazione multilingue, in più paesi."), "eventi", false],
-  [tr("Stand fieristici"), tr("Progettazione e allestimento."), "stand", true],
-  [tr("Service a 360°"), tr("Dall'idea alla realizzazione."), "eventi", false],
-];
-
-export const heroLines = () => [tr("Social media e advertising."), tr("Eventi e congressi."), tr("Stand e allestimenti fieristici."), tr("Organizzazione multilingue, in più paesi."), tr("Service a 360 gradi.")];

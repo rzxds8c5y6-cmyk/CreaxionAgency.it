@@ -1,15 +1,12 @@
-import { trackEvent } from "../lib/analytics.js";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { gsap, reduceMotion, useReducedMotion } from "../lib/smooth.js";
-import { tr } from "../i18n.js";
+import { gsap, reduceMotion } from "../lib/smooth.js";
 import SplitText from "./reactbits/SplitText.jsx";
-import TextType from "./reactbits/TextType.jsx";
-import { Badge, Button, Container, Icon } from "./ui.jsx";
-import { heroLines, heroPanels } from "../data.js";
+import { Badge, Container } from "./ui.jsx";
+import { QuoteButton, WhatsAppButton, btnPrimary, btnSecondary, homeCopy } from "./HomeSections.jsx";
 
-export function HomeHero({ setPage }) {
+export function HomeHero() {
+  const c = homeCopy().hero;
   const root = useRef(null);
-  const prefersReduced = useReducedMotion();
   const [visible, setVisible] = useState(true);
   useEffect(() => {
     if (!("IntersectionObserver" in window)) return;
@@ -25,8 +22,7 @@ export function HomeHero({ setPage }) {
         .from(".hero-floor", { opacity: 0, duration: 0.65 }, 0)
         .from(".hero-sun", { y: 240, opacity: 0, duration: 0.85 }, 0)
         .from(".hero-accent", { y: 18, opacity: 0.55, duration: 0.45 }, 0)
-        .from(".hero-rest", { y: 12, opacity: 0.75, duration: 0.35, stagger: 0.035 }, 0)
-        .from(".hud-panel", { y: 18, opacity: 0.7, duration: 0.4, stagger: 0.04 }, 0);
+        .from(".hero-rest", { y: 12, opacity: 0.75, duration: 0.35, stagger: 0.035 }, 0);
       gsap.to(".hero-bg", { y: 140, opacity: 0.15, ease: "none",
         scrollTrigger: { trigger: el, start: "top top", end: "bottom top", scrub: true } });
       if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
@@ -63,29 +59,16 @@ export function HomeHero({ setPage }) {
         <div className="hero-scan" />
       </div>
       <Container className="flex flex-1 flex-col items-center justify-center py-16 text-center">
-        <Badge>{tr("Comunicazione, eventi e fiere")}</Badge>
-        <h1 className="mt-6 max-w-5xl text-[clamp(2.75rem,7.4vw,6rem)] font-bold leading-[1.02] tracking-tight">
-          <SplitText tag="span" text={tr("Costruiamo brand che si fanno notare.")} textAlign="center" splitType="words" delay={35} duration={0.55} trigger="load" rootMargin="0px" className="block" />
-          <span className="hero-accent mt-2 block bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text pb-2 text-transparent">{tr("E che vendono.")}</span>
+        <Badge>{c.badge}</Badge>
+        <h1 className="mt-6 max-w-5xl text-[clamp(2.5rem,6.6vw,5.5rem)] font-bold leading-[1.04] tracking-tight">
+          <SplitText tag="span" text={c.title} textAlign="center" splitType="words" delay={35} duration={0.55} trigger="load" rootMargin="0px" className="block" />{" "}
+          <span className="hero-accent mt-3 block pb-2 text-cyan-400">{c.accent}</span>
         </h1>
-        <div className="hero-rest mt-6 h-8 text-xl font-medium text-cyan-300">
-          {prefersReduced ? heroLines()[1] : <TextType text={heroLines()} typingSpeed={45} deletingSpeed={25} pauseDuration={1600} cursorCharacter="_" startOnVisible />}
+        <p className="hero-rest mt-6 max-w-2xl text-lg leading-8 text-white/70">{c.sub}</p>
+        <div className="hero-rest mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row sm:justify-center">
+          <QuoteButton className={`${btnPrimary} justify-center py-4 text-base`}>{c.quote}</QuoteButton>
+          <WhatsAppButton className={`${btnSecondary} justify-center py-4 text-base`}>{c.whatsapp}</WhatsAppButton>
         </div>
-        <p className="hero-rest mt-4 max-w-xl text-lg leading-8 text-white/65">{tr(
-          "Dalla strategia alla realizzazione, progettiamo comunicazione, eventi e fiere, online e offline, che generano risultati concreti per la tua azienda."
-        )}</p>
-        <div className="hero-rest mt-8 flex flex-wrap justify-center gap-4">
-          <Button onClick={() => { trackEvent("click_book_call"); setPage("contatti"); }}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>
-          <Button variant="secondary" onClick={() => setPage("servizi")}>{tr("Scopri come lavoriamo")}</Button>
-        </div>
-      </Container>
-      <Container className="grid gap-4 pb-8 sm:grid-cols-2 lg:grid-cols-4">
-        {heroPanels().map(([t, d, to, cyan]) => (
-          <button key={t} onClick={() => setPage(to)} className={`hud-panel rounded border bg-black/60 p-4 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${cyan ? "border-cyan-400/40 hover:border-cyan-300" : "border-fuchsia-500/50 hover:border-fuchsia-400"}`}>
-            <b className={`block text-lg ${cyan ? "text-cyan-400" : "text-fuchsia-400"}`}>{t}</b>
-            <span className="mt-1 block text-sm text-white/65">{d}</span>
-          </button>
-        ))}
       </Container>
     </section>
   );

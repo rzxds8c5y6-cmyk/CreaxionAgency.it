@@ -3,10 +3,9 @@ import { imageAlt } from "../image-alt.js";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, reduceMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
-import LogoLoop from "./reactbits/LogoLoop.jsx";
 import SpotlightCard from "./reactbits/SpotlightCard.jsx";
 import { Button, Icon, SectionTitle } from "./ui.jsx";
-import { clients, founders, offline, processSteps, services, stats } from "../data.js";
+import { clients, founders, offline, services, stats } from "../data.js";
 
 // ─── ANIMATED STAT ────────────────────────────────────────────────────────────────
 
@@ -92,47 +91,7 @@ export function Ring360() {
   );
 }
 
-export function EventsBand({ setPage }) {
-  return (
-    <section className="grid items-center gap-12 py-20 lg:grid-cols-2">
-      <div>
-        <SectionTitle eyebrow={tr("Eventi, fiere e congressi")}
-          title={<>{tr("Non solo comunicazione.")}{" "}<span className="text-cyan-400">{tr("Organizziamo l'evento intero.")}</span></>}
-          text={tr(
-            "Congressi, eventi aziendali e stand fieristici, organizzati in più lingue e in più paesi, con un service a 360 gradi."
-          )}
-        />
-        <ul className="mt-8 space-y-3">
-          {[tr("Eventi aziendali e congressi"), tr("Stand e allestimenti fieristici"), tr("Organizzazione multilingue"), tr("Eventi in più paesi"), tr("Service a 360 gradi")].map((t) => (
-            <li key={t} className="flex items-center gap-3 text-white/70">
-              <span className="flex h-5 w-5 items-center justify-center rounded-full bg-cyan-400/10 text-cyan-400"><Icon name="check" size={11} /></span>{t}
-            </li>
-          ))}
-        </ul>
-        <div className="mt-8"><Button onClick={() => setPage("eventi")}>{tr("Scopri eventi e fiere")}{" "}<Icon name="arrow" size={16} /></Button></div>
-      </div>
-      <Ring360 />
-    </section>
-  );
-}
 
-export function BrandMarquee() {
-  const logos = clients.map(([name, logo, real]) => ({
-    title: name + " – " + tr(real ? "Referenza cliente" : "Concept dimostrativo"),
-    node: (
-      <span className="flex h-14 w-36 flex-col items-center justify-center gap-1">
-        <span className="flex min-h-0 flex-1 w-full items-center justify-center rounded-xl bg-white p-1.5"><img src={logo} alt={name} decoding="async" className="h-full w-full object-contain" /></span>
-        <span className="shrink-0 text-[10px] leading-3 text-white/75">{tr(real ? "Referenza cliente" : "Concept dimostrativo")}</span>
-      </span>
-    ),
-  }));
-  return (
-    <section className="overflow-hidden border-y border-white/10 py-8">
-      <p className="mb-6 text-center text-xs font-semibold uppercase tracking-[0.35em] text-white/35">{tr("Referenze e concept creativi")}</p>
-      <LogoLoop logos={logos} speed={70} logoHeight={56} gap={28} pauseOnHover ariaLabel={tr("Referenze e concept creativi")} />
-    </section>
-  );
-}
 
 export function ServiceCards() {
   return (
@@ -186,19 +145,6 @@ export function OfflineCards() {
   );
 }
 
-function MethodCards() {
-  return (
-    <div className="mt-12 grid gap-6 lg:grid-cols-3">
-      {processSteps().map(([n, title, text]) => (
-        <article key={n} className="card-glow rounded-3xl border border-white/10 bg-white/[0.025] p-8">
-          <div className="mb-5 text-xs font-semibold text-cyan-400">{n}</div>
-          <h3 className="text-2xl font-bold">{title}</h3>
-          <p className="mt-3 leading-7 text-white/55">{text}</p>
-        </article>
-      ))}
-    </div>
-  );
-}
 
 export function StatsGrid() {
   return (
