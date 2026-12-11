@@ -20,6 +20,7 @@ export function Icon({ name, size = 24 }) {
     close:     <><path d="M6 6l12 12"/><path d="M18 6 6 18"/></>,
     mail:      <><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></>,
     phone:     <path d="M6.5 4.5c1.2-.8 3.2 1 3.5 2 .2.7-.2 1.4-.8 2l-1 1c1.1 2.2 2.8 3.9 5 5l1-1c.6-.6 1.3-1 2-.8 1 .3 2.8 2.3 2 3.5-.8 1.2-2 2-3.4 1.8-6.7-1-10.4-4.7-11.4-11.4-.2-1.4.6-2.6 1.8-3.4Z"/>,
+    whatsapp:  <><path d="M3.5 20.5l1.3-4.1A8.5 8.5 0 1 1 7.8 19.6l-4.3.9Z"/><path d="M9.2 8.4c.4-.4 1-.3 1.2.2l.5 1.2c.1.3 0 .6-.2.8l-.4.4c.6 1.2 1.5 2.1 2.7 2.7l.4-.4c.2-.2.5-.3.8-.2l1.2.5c.5.2.6.8.2 1.2-.5.5-1.2.8-1.9.6-2.4-.6-4.3-2.5-4.9-4.9-.2-.7.1-1.5.4-2.1Z"/></>,
     pin:       <><path d="M12 21s6-5.2 6-11a6 6 0 0 0-12 0c0 5.8 6 11 6 11Z"/><circle cx="12" cy="10" r="2"/></>,
     check:     <path d="M20 6 9 17l-5-5"/>,
     instagram: <><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></>,
@@ -105,9 +106,9 @@ export function Badge({ children }) {
 
 // ─── HEADER ──────────────────────────────────────────────────────────────────────
 
-export function NavLink({ page, onNavigate, className, children, ...rest }) {
+export function NavLink({ page, hash, onNavigate, className, children, ...rest }) {
   return (
-    <a href={pathFor(page, getLang())} onClick={(e) => { if (isModifiedClick(e)) return; e.preventDefault(); onNavigate(page); }} className={className} {...rest}>
+    <a href={pathFor(page, getLang()) + (hash ? `#${hash}` : "")} onClick={(e) => { if (isModifiedClick(e)) return; e.preventDefault(); onNavigate(page, hash); }} className={className} {...rest}>
       {children}
     </a>
   );

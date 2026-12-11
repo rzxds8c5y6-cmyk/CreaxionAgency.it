@@ -9,7 +9,7 @@ import { ServiziPage } from "./pages/Servizi.jsx";
 import { EventiPage } from "./pages/Eventi.jsx";
 import { ProgettiPage } from "./pages/Progetti.jsx";
 import { ContattiPage } from "./pages/Contatti.jsx";
-import { LangNotice } from "./components/ui.jsx";
+import { Icon, LangNotice } from "./components/ui.jsx";
 import { NotFoundPage } from "./pages/NotFound.jsx";
 import { HomePage } from "./pages/Home.jsx";
 import { ExhibitionPage } from "./pages/Exhibition.jsx";
@@ -23,6 +23,7 @@ import { ARTICLES } from "./magazine.js";
 import { MagazinePage, ArticlePage } from "./pages/Magazine.jsx";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
+import { whatsappUrl } from "./social.js";
 
 import { PrivacyPolicy } from "./Privacy.jsx";
 
@@ -43,10 +44,10 @@ export default function App({ initialLoc } = {}) {
   const locRef = useRef(loc);
   locRef.current = loc;
 
-  const navigate = useCallback((key) => {
-    window.history.pushState({}, "", pathFor(key, getLang()));
+  const navigate = useCallback((key, hash) => {
+    window.history.pushState({}, "", pathFor(key, getLang()) + (hash ? `#${hash}` : ""));
     setLoc({ lang: getLang(), page: key });
-    scrollToTop();
+    if (!hash) scrollToTop();
   }, []);
 
   const switchLang = useCallback((l) => {
@@ -106,6 +107,14 @@ export default function App({ initialLoc } = {}) {
 
   useEffect(() => { refreshScroll(); }, [page]);
 
+  // link con ancora (es. /marketing-digitale#adv): porta alla sezione dopo il render
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id || id === "main-content") return;
+    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: "start" }));
+    return () => cancelAnimationFrame(frame);
+  }, [page, lang]);
+
   const renderPage = () => {
     const props = { setPage: navigate };
     if (Object.hasOwn(ARTICLES,page)) return <ArticlePage key={page} article={page} {...props}/>;
@@ -142,6 +151,13 @@ export default function App({ initialLoc } = {}) {
       <Header page={page} setPage={navigate} onSwitchLang={switchLang} />
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>
       <Footer page={page} setPage={navigate} onSwitchLang={switchLang} onOpenCookies={openCookiePreferences} />
+      {!showCookieBanner && (
+        <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={tr("Scrivici su WhatsApp")}
+          className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-cyan-400 text-black shadow-lg shadow-black/40 hover:bg-cyan-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300 md:hidden"
+          style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}>
+          <Icon name="whatsapp" size={26} />
+        </a>
+      )}
       {showCookieBanner && (
         <CookieBanner onChoose={handleAnalyticsConsent} onShowPrivacy={showPrivacy} />
       )}

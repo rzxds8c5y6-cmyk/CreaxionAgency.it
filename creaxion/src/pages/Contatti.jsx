@@ -1,4 +1,5 @@
-import { tr } from "../i18n.js";
+import { getLang, tr } from "../i18n.js";
+import { INSTAGRAM_URL, LINKEDIN_URL, whatsappUrl } from "../social.js";
 import { Container, Icon, SectionTitle } from "../components/ui.jsx";
 import { ContactForm } from "../components/ContactForm.jsx";
 
@@ -24,7 +25,7 @@ export function ContattiPage() {
                 {Array.isArray(text)
                   ? <div className="mt-2 space-y-1">
                       {text.map(([n, h]) => <a key={h} href={h} className="block text-white/60 hover:text-cyan-400 transition-colors">{n}</a>)}
-                      <a href="https://wa.me/393317839690" target="_blank" rel="noopener noreferrer" className="block text-cyan-400 hover:underline">{tr("Scrivici su WhatsApp")}</a>
+                      <a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className="block text-cyan-400 hover:underline">{tr("Scrivici su WhatsApp")}</a>
                     </div>
                   : href
                     ? <a href={href} className="mt-2 block text-white/60 hover:text-cyan-400 transition-colors">{text}</a>
@@ -35,12 +36,12 @@ export function ContattiPage() {
             <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-7">
               <h3 className="text-lg font-bold mb-4">{tr("Seguici")}</h3>
               <div className="flex gap-3">
-                <a href="https://www.instagram.com/creaxion.agency?igsh=MW1iZmZkczk3YXA1cQ%3D%3D&utm_source=qr"
+                <a href={INSTAGRAM_URL}
                   target="_blank" rel="noopener noreferrer" aria-label="Instagram"
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
                   <Icon name="instagram" size={18} />
                 </a>
-                <a href="https://www.linkedin.com/in/creaxion-agency-421803371/"
+                <a href={LINKEDIN_URL}
                   target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
                   className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
                   <Icon name="linkedin" size={18} />

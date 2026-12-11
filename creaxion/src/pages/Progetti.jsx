@@ -30,7 +30,7 @@ export function ProgettiPage({ setPage }) {
         <ClientsGrid />
       </section>
       <section className="py-20">
-        <SectionTitle eyebrow={tr("Il nostro approccio in numeri")} title={tr("Identità diverse, un approccio su misura.")} centered />
+        <SectionTitle eyebrow={tr("Il nostro approccio in numeri")} title={<>{tr("Un metodo,")}{" "}<span className="text-cyan-400">{tr("molte possibilità.")}</span></>} centered />
         <StatsGrid />
       </section>
       <CtaBanner setPage={setPage} />

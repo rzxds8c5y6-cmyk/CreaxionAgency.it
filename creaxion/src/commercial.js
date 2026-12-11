@@ -1032,12 +1032,19 @@ export const COMMERCIAL = {
       "intro": "Colleghiamo contenuti, campagne e percorsi di conversione agli obiettivi aziendali, con attenzione a budget, qualità dei contatti e risultati misurabili.",
       "services": [
         [
-          "Strategia e contenuti",
-          "Analisi del pubblico, piano editoriale, messaggi e creatività."
+          "Social media e contenuti",
+          "Analisi del pubblico, piano editoriale, messaggi e creatività per i canali social.",
+          "social"
         ],
         [
           "Advertising e acquisizione",
-          "Pianificazione di campagne, landing page e percorsi per generare contatti."
+          "Pianificazione di campagne e percorsi per generare contatti.",
+          "adv"
+        ],
+        [
+          "Siti web e landing page",
+          "Siti e landing page progettati in funzione degli obiettivi di comunicazione e acquisizione.",
+          "siti-web"
         ],
         [
           "Misurazione e ottimizzazione",
@@ -1063,12 +1070,19 @@ export const COMMERCIAL = {
       "intro": "We connect content, campaigns and conversion journeys to business objectives, with attention to budgets, lead quality and measurable results.",
       "services": [
         [
-          "Strategy and content",
-          "Audience analysis, editorial planning, messaging and creative assets."
+          "Social media and content",
+          "Audience analysis, editorial planning, messaging and creative assets for social channels.",
+          "social"
         ],
         [
           "Advertising and acquisition",
-          "Campaign planning, landing pages and lead generation journeys."
+          "Campaign planning and lead generation journeys.",
+          "adv"
+        ],
+        [
+          "Websites and landing pages",
+          "Websites and landing pages designed around your communication and acquisition goals.",
+          "siti-web"
         ],
         [
           "Measurement and optimisation",
@@ -1094,12 +1108,19 @@ export const COMMERCIAL = {
       "intro": "Wir verbinden Inhalte, Kampagnen und Conversion-Prozesse mit Unternehmenszielen und achten dabei auf Budget, Kontaktqualität und messbare Ergebnisse.",
       "services": [
         [
-          "Strategie und Inhalte",
-          "Zielgruppenanalyse, Redaktionsplanung, Botschaften und Kreativmaterialien."
+          "Social Media und Inhalte",
+          "Zielgruppenanalyse, Redaktionsplanung, Botschaften und Kreativmaterialien für Social-Media-Kanäle.",
+          "social"
         ],
         [
           "Werbung und Kundengewinnung",
-          "Kampagnenplanung, Landingpages und Prozesse zur Leadgenerierung."
+          "Kampagnenplanung und Prozesse zur Leadgenerierung.",
+          "adv"
+        ],
+        [
+          "Websites und Landingpages",
+          "Websites und Landingpages, ausgerichtet auf Ihre Kommunikations- und Akquiseziele.",
+          "siti-web"
         ],
         [
           "Messung und Optimierung",
@@ -1125,12 +1146,19 @@ export const COMMERCIAL = {
       "intro": "Nous relions contenus, campagnes et parcours de conversion aux objectifs de l’entreprise, en tenant compte du budget, de la qualité des contacts et des résultats mesurables.",
       "services": [
         [
-          "Stratégie et contenus",
-          "Analyse du public, planning éditorial, messages et créations."
+          "Réseaux sociaux et contenus",
+          "Analyse du public, planning éditorial, messages et créations pour les réseaux sociaux.",
+          "social"
         ],
         [
           "Publicité et acquisition",
-          "Planification des campagnes, pages d’atterrissage et parcours de génération de leads."
+          "Planification des campagnes et parcours de génération de leads.",
+          "adv"
+        ],
+        [
+          "Sites web et pages d’atterrissage",
+          "Sites et pages d’atterrissage conçus selon vos objectifs de communication et d’acquisition.",
+          "siti-web"
         ],
         [
           "Mesure et optimisation",

@@ -1,3 +1,4 @@
+import { trackEvent } from "../lib/analytics.js";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, reduceMotion, useReducedMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
@@ -74,7 +75,7 @@ export function HomeHero({ setPage }) {
           "Dalla strategia alla realizzazione, progettiamo comunicazione, eventi e fiere, online e offline, che generano risultati concreti per la tua azienda."
         )}</p>
         <div className="hero-rest mt-8 flex flex-wrap justify-center gap-4">
-          <Button onClick={() => setPage("contatti")}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>
+          <Button onClick={() => { trackEvent("click_book_call"); setPage("contatti"); }}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>
           <Button variant="secondary" onClick={() => setPage("servizi")}>{tr("Scopri come lavoriamo")}</Button>
         </div>
       </Container>

@@ -1,5 +1,5 @@
+import { trackEvent } from "../lib/analytics.js";
 import { imageAlt } from "../image-alt.js";
-import CountUp from "./reactbits/CountUp.jsx";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { gsap, reduceMotion } from "../lib/smooth.js";
 import { tr } from "../i18n.js";
@@ -11,10 +11,10 @@ import { clients, founders, offline, processSteps, services, stats } from "../da
 // ─── ANIMATED STAT ────────────────────────────────────────────────────────────────
 
 function AnimatedStat({ value, label, sub }) {
-  const [, prefix, num, suffix] = value.match(/^([+-]?)([\d.]+)(.*)$/);
+  // numero già scritto nell'HTML (niente conteggio da 0 via JavaScript)
   return (
     <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8 text-center">
-      <CountUp to={parseFloat(num)} prefix={prefix} suffix={suffix} decimals={num.includes(".") ? 1 : 0} duration={2} className="block text-5xl font-black text-cyan-400" />
+      <span className="block text-5xl font-black text-cyan-400">{value}</span>
       <div className="mt-4 font-semibold uppercase tracking-wide text-sm">{label}</div>
       <div className="mt-1.5 text-sm text-white/50">{sub}</div>
     </article>
@@ -275,7 +275,7 @@ export function CtaBanner({ setPage }) {
             <span className="bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text text-transparent">{tr("crescere")}</span>{" "}{tr("il tuo brand?")}</h2>
           <div className="lg:text-right">
             <p className="mb-6 text-lg leading-7 text-white/60">{tr("Parliamo del tuo progetto e costruiamo insieme la strategia giusta.")}</p>
-            <Button onClick={() => setPage("contatti")}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>
+            <Button onClick={() => { trackEvent("click_book_call"); setPage("contatti"); }}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>
           </div>
         </div>
       </div>

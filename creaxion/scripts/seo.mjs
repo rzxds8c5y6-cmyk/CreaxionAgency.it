@@ -12,6 +12,7 @@ import { COMMERCIAL, COMMERCIAL_KEYS } from "../src/commercial.js";
 import { FAIRS, FAIR_KEYS } from "../src/fairs.js";
 import { MARKETS, MARKET_KEYS } from "../src/markets.js";
 import { ARTICLES, ARTICLE_KEYS, articleDate } from "../src/magazine.js";
+import { INSTAGRAM_URL, LINKEDIN_URL } from "../src/social.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -26,7 +27,7 @@ const ld = (lang) => JSON.stringify({
   description: seoFor("home", lang).description,
   email: "info@creaxionagency.it", telephone: "+39 331 783 9690", vatID: "IT18247171004",
   address: { "@type": "PostalAddress", addressLocality: "San Cesareo", addressRegion: "RM", addressCountry: "IT" },
-  sameAs: ["https://www.instagram.com/creaxion.agency", "https://www.linkedin.com/in/creaxion-agency-421803371/"],
+  sameAs: [INSTAGRAM_URL, LINKEDIN_URL],
 });
 
 function block(page, lang) {

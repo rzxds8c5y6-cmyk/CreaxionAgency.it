@@ -37,7 +37,7 @@ export function CommercialPage({service,setPage}) {
       </div>}
     </section>
     <section className="border-y border-white/10 py-20"><SectionTitle title={u.heading}/>
-      <div className="mt-12 grid gap-6 lg:grid-cols-3">{c.services.map(([title,text],i)=><article key={title} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+      <div className={`mt-12 grid gap-6 ${c.services.length === 4 ? "md:grid-cols-2" : "lg:grid-cols-3"}`}>{c.services.map(([title,text,id],i)=><article key={title} id={id} className="card-glow scroll-mt-28 rounded-3xl border border-white/10 bg-white/[0.03] p-8">
         <p className="mb-5 text-xs font-semibold text-cyan-400">0{i+1}</p><h3 className="text-2xl font-bold">{title}</h3><p className="mt-4 leading-7 text-white/60">{text}</p>
       </article>)}</div>
     </section>

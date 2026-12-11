@@ -3,6 +3,7 @@ import { getLang, tr } from "../i18n.js";
 import { Container, Icon, LangSwitch, Logo, NavLink } from "./ui.jsx";
 import { pages } from "../data.js";
 import { MAGAZINE } from "../magazine.js";
+import { INSTAGRAM_URL, LINKEDIN_URL, whatsappUrl } from "../social.js";
 
 // ─── FOOTER ──────────────────────────────────────────────────────────────────────
 
@@ -23,12 +24,12 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
           <Logo size="lg" href={pathFor("home", getLang())} onClick={() => setPage("home")} />
           <p className="mt-4 text-sm leading-6 text-white/50">{tr("Agenzia di comunicazione, branding, eventi e marketing online e offline.")}</p>
           <div className="mt-5 flex gap-3">
-            <a href="https://www.instagram.com/creaxion.agency?igsh=MW1iZmZkczk3YXA1cQ%3D%3D&utm_source=qr"
+            <a href={INSTAGRAM_URL}
               target="_blank" rel="noopener noreferrer" aria-label="Instagram"
               className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 hover:border-cyan-400/30 hover:text-cyan-400 transition-colors">
               <Icon name="instagram" size={16} />
             </a>
-            <a href="https://www.linkedin.com/in/creaxion-agency-421803371/"
+            <a href={LINKEDIN_URL}
               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
               className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 hover:border-cyan-400/30 hover:text-cyan-400 transition-colors">
               <Icon name="linkedin" size={16} />
@@ -46,7 +47,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
         <div>
           <h3 className="text-xs font-semibold uppercase tracking-[0.25em] text-white/35">{tr("Servizi")}</h3>
           <ul className="mt-4 space-y-2.5 text-sm text-white/55">
-            {[["Branding","branding"], ["Social Media","digital"], [tr("ADV"),"digital"], [tr("Siti web"),"digital"], [tr("Eventi e congressi"),"eventi"], [tr("Stand fieristici"),"stand"], [tr("Stampe"),"print"]].map(([s,key]) => <li key={s}><NavLink page={key} onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{s}</NavLink></li>)}
+            {[["Branding","branding"], ["Social Media","digital","social"], [tr("ADV"),"digital","adv"], [tr("Siti web"),"digital","siti-web"], [tr("Eventi e congressi"),"eventi"], [tr("Stand fieristici"),"stand"], [tr("Stampe"),"print"]].map(([s,key,hash]) => <li key={s}><NavLink page={key} hash={hash} onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{s}</NavLink></li>)}
           </ul>
         </div>
         <div>
@@ -55,6 +56,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
             <li><a href="mailto:info@creaxionagency.it" className="text-white/55 hover:text-cyan-400 transition-colors">info@creaxionagency.it</a></li>
             <li><a href="tel:+393317839690" className="text-white/55 hover:text-cyan-400 transition-colors">331 783 9690</a></li>
             <li><a href="tel:+393896205964" className="text-white/55 hover:text-cyan-400 transition-colors">389 620 5964</a></li>
+            <li><a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className="text-white/55 hover:text-cyan-400 transition-colors">{tr("Scrivici su WhatsApp")}</a></li>
             <li className="text-white/55">{tr("Via Monte di Casa, San Cesareo, Roma")}</li>
           </ul>
         </div>
