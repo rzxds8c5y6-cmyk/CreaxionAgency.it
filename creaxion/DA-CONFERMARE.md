@@ -26,3 +26,13 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 - [ ] Helen Doron e Ullalà: una riga su cosa è stato fatto davvero per ciascuno.
 - [ ] Offerta "primo progetto": sì/no e quale.
 - [ ] Reel e caroselli Instagram da mostrare come prova della capacità creativa (quali?).
+
+# Fase 3 – Checklist da scaricare
+
+- [ ] Il PDF `public/checklist-fiera-2027-creaxion.pdf` è la versione **italiana** (LEAD_Checklist_fiera_2027_CreaXion.pdf).
+      Le pagine EN/DE/FR lo dicono ("PDF in italiano"). Quando esistono le versioni EN e DE, si possono collegare per lingua.
+- [ ] Le richieste arrivano su Formspree (stesso modulo dei contatti) con `tipo_richiesta: checklist_fiera`
+      e `consenso_marketing: sì/no`. Chi risponde "no" **non** va inserito in newsletter o sequenze email.
+- [ ] Privacy Policy: oggi dice "Non utilizziamo i dati per finalità di marketing senza il tuo consenso esplicito".
+      Se iniziate a mandare comunicazioni, aggiungere finalità, base giuridica (consenso), durata e strumento di invio.
+- [ ] Provare un invio vero dal sito pubblicato e controllare che arrivi la notifica Formspree.

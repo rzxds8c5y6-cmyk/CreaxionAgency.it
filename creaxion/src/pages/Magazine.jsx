@@ -2,6 +2,7 @@ import { getLang } from "../i18n.js";
 import { MAGAZINE, ARTICLES, ARTICLE_KEYS, articleDate, ARTICLE_SOURCES } from "../magazine.js";
 import { quoteHref } from "../quote.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
+import { ChecklistBox } from "./Checklist.jsx";
 const action="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors";
 export function GuideDirectory({setPage,except,showTitle=true}) {
   const lang=getLang(),c=MAGAZINE[lang];
@@ -28,5 +29,6 @@ export function ArticlePage({article,setPage}) {
     <div className="mt-12 space-y-12">{a.sections.map(([t,d])=><section key={t}><h2 className="text-2xl font-bold">{t}</h2><p className="mt-4 leading-8 text-white/70">{d}</p></section>)}</div>
     <section className="mt-12 border-t border-white/10 pt-8"><h2 className="text-lg font-bold">{c.source}</h2><ul className="mt-4 space-y-3">{ARTICLE_SOURCES[article].map(([label,url])=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-sm text-cyan-400 hover:underline">{label}</a></li>)}</ul></section>
     <div className="mt-10"><a href={quoteHref(lang)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
+    <ChecklistBox setPage={setPage} className="mt-12"/>
   </article><GuideDirectory setPage={setPage} except={article}/></Container>;
 }

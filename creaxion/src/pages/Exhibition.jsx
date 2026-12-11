@@ -1,3 +1,4 @@
+import { ChecklistBox } from "./Checklist.jsx";
 import { imageAlt } from "../image-alt.js";
 import { getLang, tr } from "../i18n.js";
 import { quoteHref } from "../quote.js";
@@ -44,6 +45,7 @@ export function ExhibitionPage({ setPage }) {
       <MarketDirectory setPage={setPage} />
       <FairDirectory setPage={setPage} />
       <GuideDirectory setPage={setPage}/>
+      <ChecklistBox setPage={setPage} className="mt-16" />
       <section className="py-20">
         <div className="flex flex-wrap items-center gap-5">
           <a href={quoteHref(getLang())} className="inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300 transition-colors">{c.cta}<Icon name="arrow" size={16} /></a>

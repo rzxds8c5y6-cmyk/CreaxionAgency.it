@@ -21,6 +21,7 @@ import { MARKETS } from "./markets.js";
 import { MarketPage } from "./pages/Market.jsx";
 import { ARTICLES } from "./magazine.js";
 import { MagazinePage, ArticlePage } from "./pages/Magazine.jsx";
+import { ChecklistPage } from "./pages/Checklist.jsx";
 import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 import { whatsappUrl } from "./social.js";
@@ -119,6 +120,7 @@ export default function App({ initialLoc } = {}) {
     const props = { setPage: navigate };
     if (Object.hasOwn(ARTICLES,page)) return <ArticlePage key={page} article={page} {...props}/>;
     if (page === "magazine") return <MagazinePage {...props}/>;
+    if (page === "checklist") return <ChecklistPage />;
     if (Object.hasOwn(MARKETS,page)) return <MarketPage key={page} market={page} {...props}/>;
     if (FAIRS[page]) return <FairPage key={page} fairKey={page} {...props} />;
     if (COMMERCIAL[page]) return <CommercialPage key={page} service={page} {...props} />;
