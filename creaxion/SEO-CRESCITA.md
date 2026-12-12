@@ -24,7 +24,7 @@ Bozza del 12/12/2026. Il sito non è ancora pubblicato, quindi non ci sono dati 
 |---|---|---|
 | ✅ | Allestimenti fieristici Rimini e Bologna (IT/EN/DE/FR) | Fatte il 12/12 |
 | ✅ | Eventi aziendali Roma e Milano (IT/EN/DE/FR, DE «Firmenevents in Rom/Mailand») | Fatte il 12/12 |
-| 4 | DE: «Firmenevent in Italien» | Stesso pubblico DACH delle landing Messe, lato eventi |
+| ✅ | DE: «Firmenevent in Italien» (anche IT/EN/FR) | Fatta il 12/12 |
 | 5 | Un articolo al mese nel magazine | Domande reali dei clienti (prezzi, tempi, regole delle fiere) |
 
 Ogni pagina nuova: date delle fiere verificate sui siti ufficiali, nessun numero inventato, link interni da home, pagina servizio e articoli correlati.

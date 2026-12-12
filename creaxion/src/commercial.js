@@ -2790,6 +2790,208 @@ export const COMMERCIAL = {
         ]
       ]
     }
+  },
+  "italy_events": {
+    "it": {
+      "slug": "eventi-aziendali-in-italia",
+      "label": "Eventi in Italia per aziende estere",
+      "title": "Eventi aziendali in Italia per aziende estere",
+      "description": "Convention, kick-off e lanci in Italia per aziende di Germania, Austria e Svizzera: un solo referente che parla tedesco, dalla sede al follow-up.",
+      "intro": "Molte aziende tedesche, austriache e svizzere scelgono l'Italia per convention, kick-off e lanci di prodotto. Da lontano è difficile valutare sedi, fornitori e tempi. Siamo il vostro referente in Italia: parliamo tedesco e inglese, coordiniamo i fornitori locali e vi teniamo aggiornati in modo chiaro.",
+      "services": [
+        [
+          "Un referente in tedesco",
+          "Un solo contatto per tutto il progetto, che vi scrive e vi parla in tedesco o in inglese e coordina i fornitori in italiano."
+        ],
+        [
+          "Sede, allestimento e materiali",
+          "Ricerca della location, layout della sala, palco, luci e audio-video; grafiche, inviti, segnaletica e kit per i partecipanti."
+        ],
+        [
+          "Regia e follow-up",
+          "Gestione dei tempi, un referente presente il giorno dell'evento, contenuti per i social e messaggi dopo l'evento."
+        ]
+      ],
+      "venueTitle": "Come lavoriamo con aziende estere",
+      "venue": [
+        [
+          "Dove",
+          "Roma e Milano, e altre città italiane in base al progetto."
+        ],
+        [
+          "Come ci coordiniamo",
+          "Videochiamate, un riepilogo scritto delle decisioni e un cronoprogramma con tutte le scadenze."
+        ],
+        [
+          "Cosa ci serve per un preventivo",
+          "Periodo, numero indicativo di ospiti, obiettivo dell'evento, budget e servizi richiesti."
+        ]
+      ],
+      "faq": [
+        [
+          "Parlate tedesco?",
+          "Sì. Il progetto può essere seguito interamente in tedesco o in inglese."
+        ],
+        [
+          "Dobbiamo venire in Italia per i sopralluoghi?",
+          "Non necessariamente: possiamo fare noi i sopralluoghi e mandarvi foto, video e una proposta scritta."
+        ],
+        [
+          "Potete seguire solo una parte dell'evento?",
+          "Sì: per esempio solo la sede e l'allestimento, oppure solo grafiche, inviti e materiali."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "corporate-events-in-italy",
+      "label": "Events in Italy for foreign companies",
+      "title": "Corporate events in Italy for international firms",
+      "description": "Conventions, kick-offs and launches in Italy for companies from Germany, Austria and Switzerland: one contact who speaks German, from venue to follow-up.",
+      "intro": "Many German, Austrian and Swiss companies choose Italy for conventions, kick-offs and product launches. From abroad it is hard to judge venues, suppliers and timing. We are your contact in Italy: we speak German and English, coordinate local suppliers and keep you clearly informed.",
+      "services": [
+        [
+          "A German-speaking contact",
+          "One contact for the whole project, who writes and talks to you in German or English and coordinates suppliers in Italian."
+        ],
+        [
+          "Venue, set-up and materials",
+          "Venue search, room layout, stage, lighting and audio-video; graphics, invitations, signage and attendee kits."
+        ],
+        [
+          "Coordination and follow-up",
+          "Timing management, a contact on site on the event day, social content and post-event messages."
+        ]
+      ],
+      "venueTitle": "How we work with companies from abroad",
+      "venue": [
+        [
+          "Where",
+          "Rome and Milan, and other Italian cities depending on the project."
+        ],
+        [
+          "How we coordinate",
+          "Video calls, a written summary of decisions and a timeline with every deadline."
+        ],
+        [
+          "What we need for a quote",
+          "Period, approximate number of guests, the event's goal, budget and services required."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you speak German?",
+          "Yes. The whole project can be run in German or English."
+        ],
+        [
+          "Do we need to travel to Italy for site visits?",
+          "Not necessarily: we can visit venues for you and send photos, videos and a written proposal."
+        ],
+        [
+          "Can you handle only part of the event?",
+          "Yes: for example only venue and set-up, or only graphics, invitations and materials."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenevent-italien",
+      "label": "Firmenevent in Italien",
+      "title": "Firmenevent in Italien mit deutschem Ansprechpartner",
+      "description": "Tagungen, Kick-offs und Produktlaunches in Italien für Unternehmen aus Deutschland, Österreich und der Schweiz: ein Ansprechpartner auf Deutsch.",
+      "intro": "Viele Unternehmen aus Deutschland, Österreich und der Schweiz wählen Italien für Tagungen, Kick-offs und Produktlaunches. Aus der Ferne sind Locations, Dienstleister und Zeitpläne schwer einzuschätzen. Wir sind Ihr Ansprechpartner in Italien: Wir sprechen Deutsch und Englisch, koordinieren die Dienstleister vor Ort und halten Sie klar auf dem Laufenden.",
+      "services": [
+        [
+          "Ein Ansprechpartner auf Deutsch",
+          "Ein Kontakt für das ganze Projekt, der mit Ihnen auf Deutsch oder Englisch kommuniziert und die Dienstleister auf Italienisch koordiniert."
+        ],
+        [
+          "Location, Ausstattung und Materialien",
+          "Suche der Location, Saalplan, Bühne, Licht und Medientechnik; Grafik, Einladungen, Beschilderung und Teilnehmer-Kits."
+        ],
+        [
+          "Regie und Follow-up",
+          "Zeitsteuerung, ein Ansprechpartner vor Ort am Veranstaltungstag, Social-Media-Inhalte und Nachbereitung."
+        ]
+      ],
+      "venueTitle": "So arbeiten wir mit Unternehmen aus dem Ausland",
+      "venue": [
+        [
+          "Wo",
+          "Rom und Mailand sowie weitere italienische Städte, je nach Projekt."
+        ],
+        [
+          "Wie wir uns abstimmen",
+          "Videocalls, eine schriftliche Zusammenfassung der Entscheidungen und ein Zeitplan mit allen Fristen."
+        ],
+        [
+          "Was wir für ein Angebot brauchen",
+          "Zeitraum, ungefähre Gästezahl, Ziel des Events, Budget und gewünschte Leistungen."
+        ]
+      ],
+      "faq": [
+        [
+          "Sprechen Sie Deutsch?",
+          "Ja. Das gesamte Projekt kann auf Deutsch oder Englisch betreut werden."
+        ],
+        [
+          "Müssen wir für Besichtigungen nach Italien reisen?",
+          "Nicht unbedingt: Wir besichtigen die Locations für Sie und schicken Fotos, Videos und einen schriftlichen Vorschlag."
+        ],
+        [
+          "Können Sie nur einen Teil des Events übernehmen?",
+          "Ja, zum Beispiel nur Location und Ausstattung oder nur Grafik, Einladungen und Materialien."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "evenement-entreprise-italie",
+      "label": "Événements en Italie pour entreprises étrangères",
+      "title": "Événement d’entreprise en Italie : un seul contact",
+      "description": "Conventions, kick-offs et lancements en Italie pour entreprises d'Allemagne, d'Autriche et de Suisse : un interlocuteur germanophone, du lieu au suivi.",
+      "intro": "De nombreuses entreprises allemandes, autrichiennes et suisses choisissent l'Italie pour leurs conventions, kick-offs et lancements de produit. À distance, il est difficile d'évaluer lieux, prestataires et délais. Nous sommes votre interlocuteur en Italie : nous parlons allemand et anglais, coordonnons les prestataires locaux et vous tenons informés clairement.",
+      "services": [
+        [
+          "Un interlocuteur germanophone",
+          "Un seul contact pour tout le projet, qui communique avec vous en allemand ou en anglais et coordonne les prestataires en italien."
+        ],
+        [
+          "Lieu, aménagement et supports",
+          "Recherche du lieu, plan de salle, scène, lumière et audiovisuel ; graphismes, invitations, signalétique et kits participants."
+        ],
+        [
+          "Coordination et suivi",
+          "Gestion des horaires, un interlocuteur présent le jour J, contenus pour les réseaux sociaux et messages après l'événement."
+        ]
+      ],
+      "venueTitle": "Comment nous travaillons avec les entreprises étrangères",
+      "venue": [
+        [
+          "Où",
+          "Rome et Milan, et d'autres villes italiennes selon le projet."
+        ],
+        [
+          "Comment nous nous coordonnons",
+          "Visioconférences, un compte rendu écrit des décisions et un calendrier avec toutes les échéances."
+        ],
+        [
+          "Ce qu'il nous faut pour un devis",
+          "Période, nombre approximatif d'invités, objectif de l'événement, budget et services souhaités."
+        ]
+      ],
+      "faq": [
+        [
+          "Parlez-vous allemand ?",
+          "Oui. Tout le projet peut être suivi en allemand ou en anglais."
+        ],
+        [
+          "Devons-nous venir en Italie pour les visites ?",
+          "Pas forcément : nous visitons les lieux pour vous et envoyons photos, vidéos et une proposition écrite."
+        ],
+        [
+          "Pouvez-vous gérer une partie seulement ?",
+          "Oui : par exemple uniquement le lieu et l'aménagement, ou uniquement graphismes, invitations et supports."
+        ]
+      ]
+    }
   }
 };
 export const COMMERCIAL_KEYS = Object.keys(COMMERCIAL);
@@ -2835,5 +3037,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"rome_events":["corporate","congress","milan_events"],"milan_events":["corporate","congress","rome_events"],"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","verona_stands","bologna_stands"],"verona_stands":["stand","milan_stands","bologna_stands"],"rimini_stands":["stand","bologna_stands","verona_stands"],"bologna_stands":["stand","rimini_stands","milan_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","rome_events","milan_events"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const RELATED = {"italy_events":["rome_events","milan_events","corporate"],"rome_events":["corporate","milan_events","italy_events"],"milan_events":["corporate","rome_events","italy_events"],"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","verona_stands","bologna_stands"],"verona_stands":["stand","milan_stands","bologna_stands"],"rimini_stands":["stand","bologna_stands","verona_stands"],"bologna_stands":["stand","rimini_stands","milan_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","rome_events","milan_events"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
 export const SERVICE_MEDIA = {"rome_stands":"/offline/expo.jpg","print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};
