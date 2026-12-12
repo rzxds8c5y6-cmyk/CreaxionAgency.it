@@ -2,6 +2,12 @@
 export const SEO_DESCRIPTION_MIN = 75;
 export const SEO_DESCRIPTION_MAX = 155;
 const DESCRIPTIONS = {
+  "fair_marmomac": {
+    "it": "Stand per Marmomac 2027 a Verona: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
+    "en": "Exhibition stands for Marmomac 2027 in Verona: design, graphics, production and logistics. Request a quote from CreaXion.",
+    "de": "Messestände für Marmomac 2027 in Verona: Planung, Grafik, Produktion und Logistik. Fragen Sie ein Angebot bei CreaXion an.",
+    "fr": "Stands pour Marmomac 2027 à Vérone : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
+  },
   "fair_fruitlogistica": {
     "it": "Stand per FRUIT LOGISTICA Berlin 2027: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
     "en": "Exhibition stands for FRUIT LOGISTICA Berlin 2027: design, graphics, production and logistics. Request a quote from CreaXion.",

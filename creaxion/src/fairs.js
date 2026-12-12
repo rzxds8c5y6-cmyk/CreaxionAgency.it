@@ -287,6 +287,38 @@ export const FAIRS = {
     },
     "slug": "vinitaly-verona-2027"
   },
+  "fair_marmomac": {
+    "name": "Marmomac",
+    "city": "Verona",
+    "country": "Italy",
+    "start": "2027-09-28",
+    "end": "2027-10-01",
+    "url": "https://www.marmomac.com/",
+    "source": "https://www.marmomac.com/en",
+    "sector": {
+      "it": [
+        "Pietra naturale, tecnologie e design",
+        "Progetta tenendo conto di pesi, portata dei supporti e movimentazione: lastre e macchinari richiedono mezzi di sollevamento da prenotare con i moduli dell'organizzatore. Verifica regolamento tecnico e orari di allestimento.",
+        "Prepara campioni, schede tecniche e materiali per architetti, progettisti e distributori, anche in inglese e tedesco."
+      ],
+      "en": [
+        "Natural stone, technology and design",
+        "Plan around weights, load capacity and handling: slabs and machinery need lifting equipment booked through the organiser's forms. Check the technical regulations and build-up times.",
+        "Prepare samples, technical sheets and materials for architects, designers and distributors, also in German and Italian."
+      ],
+      "de": [
+        "Naturstein, Technologie und Design",
+        "Planen Sie Gewichte, Tragfähigkeit und Handling von Anfang an mit: Platten und Maschinen erfordern Hebegeräte, die über die Formulare des Veranstalters gebucht werden. Prüfen Sie technische Richtlinien und Aufbauzeiten.",
+        "Bereiten Sie Muster, technische Datenblätter und Unterlagen für Architekten, Planer und Händler vor – auch auf Englisch und Italienisch."
+      ],
+      "fr": [
+        "Pierre naturelle, technologies et design",
+        "Tenez compte des poids, de la portance et de la manutention : dalles et machines nécessitent des engins de levage à réserver via les formulaires de l'organisateur. Vérifiez le règlement technique et les horaires de montage.",
+        "Préparez échantillons, fiches techniques et supports pour architectes, prescripteurs et distributeurs, aussi en anglais et en allemand."
+      ]
+    },
+    "slug": "marmomac-verona-2027"
+  },
   "fair_romabar": {
     "name": "Roma Bar Show",
     "city": "Roma",

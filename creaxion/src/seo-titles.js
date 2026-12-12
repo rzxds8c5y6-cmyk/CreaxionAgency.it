@@ -2,6 +2,12 @@
 export const SHORT_TITLES = {
   rome_stands: {it:'Allestimenti fieristici Roma',en:'Exhibition stand builder Rome',de:'Messebau Rom',fr:'Stands d’exposition à Rome'},
   article_cost: {it:'Quanto costa uno stand fieristico?',en:'How much does an exhibition stand cost?',de:'Was kostet ein Messestand?',fr:'Combien coûte un stand de salon ?'},
+  "fair_marmomac": {
+    "it": "Stand per Marmomac Verona 2027",
+    "en": "Exhibition stands for Marmomac Verona 2027",
+    "de": "Messestand für Marmomac Verona 2027",
+    "fr": "Stand pour Marmomac Vérone 2027"
+  },
   "fair_fruitlogistica": {
     "it": "Stand per FRUIT LOGISTICA Berlin 2027",
     "en": "Exhibition stands for FRUIT LOGISTICA Berlin 2027",

@@ -141,6 +141,542 @@ export const COMMERCIAL = {
     ]
   }
 },
+  "milan_stands": {
+  "it": {
+    "slug": "allestimenti-fieristici-milano",
+    "label": "Stand a Fiera Milano",
+    "title": "Stand per Fiera Milano (Rho): progettazione e allestimento",
+    "description": "Stand per le fiere di Fiera Milano a Rho: progetto, grafica, produzione e coordinamento del montaggio, con un unico referente. Richiedi un preventivo.",
+    "intro": "Fiera Milano a Rho ospita alcune delle fiere B2B più importanti d'Europa. Ti aiutiamo a preparare lo stand rispettando regolamento tecnico e scadenze della manifestazione, con un unico referente che coordina progetto, grafica, produzione e montaggio.",
+    "services": [
+      [
+        "Progetto sul tuo spazio",
+        "Partiamo dalla planimetria assegnata, dai lati aperti e dai prodotti da esporre. Prepariamo il progetto e la documentazione da inviare all'organizzatore entro le scadenze."
+      ],
+      [
+        "Grafica e materiali",
+        "Pannelli, stampe di grande formato, cataloghi e materiali per il team, coerenti tra loro e pronti in tempo per il montaggio."
+      ],
+      [
+        "Montaggio e logistica",
+        "Coordiniamo trasporto, montaggio e smontaggio con i fornitori, nelle finestre di accesso previste dalla manifestazione."
+      ]
+    ],
+    "venueTitle": "La sede",
+    "venue": [
+      [
+        "Indirizzo",
+        "Fiera Milano, Strada Statale del Sempione 28, 20017 Rho (MI)"
+      ],
+      [
+        "Come arrivare",
+        "Metropolitana M1, fermata Rho Fiera, e stazione ferroviaria Rho Fiera Milano."
+      ],
+      [
+        "Prima di progettare",
+        "Ogni manifestazione ha regolamento tecnico, scadenze e servizi obbligatori propri: li recuperiamo dall'area espositori dell'organizzatore prima di disegnare lo stand."
+      ]
+    ],
+    "eventsTitle": "Alcune fiere a Rho nel 2027",
+    "events": [
+      [
+        "Salone del Mobile.Milano",
+        "13–18 aprile 2027",
+        "https://www.salonemilano.it/"
+      ],
+      [
+        "HostMilano",
+        "22–26 ottobre 2027",
+        "https://host.fieramilano.it/"
+      ]
+    ],
+    "eventsNote": "Date dalle fonti ufficiali delle manifestazioni: verificale sempre prima di prenotare. Durante le fiere più grandi gli hotel di Milano si riempiono presto.",
+    "faq": [
+      [
+        "Siete partner ufficiali di Fiera Milano?",
+        "No. Siamo un fornitore indipendente: lavoriamo per l'espositore e rispettiamo le regole di ogni manifestazione e del quartiere."
+      ],
+      [
+        "Quanto prima devo contattarvi?",
+        "Per le fiere di Rho conviene partire circa 16 settimane prima: le scadenze tecniche per i progetti degli stand arrivano molto prima dell'apertura."
+      ],
+      [
+        "Lavorate anche a fieramilanocity o in altre sedi a Milano?",
+        "Sì, valutiamo progetti anche nel polo urbano e in altre sedi della città, per fiere, eventi aziendali e presentazioni."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "exhibition-stand-builder-milan",
+    "label": "Stands at Fiera Milano",
+    "title": "Exhibition stands for Fiera Milano (Rho): design and build",
+    "description": "Exhibition stands for trade fairs at Fiera Milano in Rho: design, graphics, production and build-up coordination with one point of contact.",
+    "intro": "Fiera Milano in Rho hosts some of Europe's most important B2B trade fairs. We help you prepare your stand in line with each show's technical regulations and deadlines, with one contact coordinating design, graphics, production and build-up.",
+    "services": [
+      [
+        "Design for your space",
+        "We start from the assigned floor plan, open sides and the products you want to show. We prepare the design and the documents the organiser needs before its deadlines."
+      ],
+      [
+        "Graphics and materials",
+        "Panels, large-format prints, brochures and team materials that match and arrive in time for build-up."
+      ],
+      [
+        "Build-up and logistics",
+        "We coordinate transport, build-up and dismantling with suppliers within the access windows set by the show."
+      ]
+    ],
+    "venueTitle": "The venue",
+    "venue": [
+      [
+        "Address",
+        "Fiera Milano, Strada Statale del Sempione 28, 20017 Rho (MI)"
+      ],
+      [
+        "Getting there",
+        "Metro line M1, Rho Fiera stop, and Rho Fiera Milano railway station."
+      ],
+      [
+        "Before the design",
+        "Every show has its own technical regulations, deadlines and mandatory services: we collect them from the organiser's exhibitor area before drawing the stand."
+      ]
+    ],
+    "eventsTitle": "Some trade fairs in Rho in 2027",
+    "events": [
+      [
+        "Salone del Mobile.Milano",
+        "13–18 April 2027",
+        "https://www.salonemilano.it/"
+      ],
+      [
+        "HostMilano",
+        "22–26 October 2027",
+        "https://host.fieramilano.it/"
+      ]
+    ],
+    "eventsNote": "Dates from the shows' official sources: always check them before booking. During the largest fairs, Milan hotels fill up early.",
+    "faq": [
+      [
+        "Are you an official partner of Fiera Milano?",
+        "No. We are an independent supplier: we work for the exhibitor and follow the rules of each show and of the venue."
+      ],
+      [
+        "How early should I contact you?",
+        "For fairs in Rho it is best to start about 16 weeks ahead: technical deadlines for stand designs come well before opening day."
+      ],
+      [
+        "Do you also work at fieramilanocity or other venues in Milan?",
+        "Yes, we also handle projects at the city venue and other locations in Milan, for fairs, corporate events and presentations."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "messe-mailand",
+    "label": "Messestand in Mailand",
+    "title": "Messestand in Mailand: Planung und Messebau für Fiera Milano",
+    "description": "Messestand in Mailand mit deutschsprachigem Ansprechpartner: Planung, Grafik, Produktion und Aufbau für Messen auf dem Gelände Fiera Milano in Rho.",
+    "intro": "Sie stellen auf einer Messe in Mailand aus und möchten nicht mit fünf italienischen Dienstleistern gleichzeitig verhandeln? Wir sind Ihr Ansprechpartner vor Ort, sprechen Deutsch und koordinieren Standplanung, Grafik, Produktion und Aufbau nach den Vorgaben der jeweiligen Messe.",
+    "services": [
+      [
+        "Planung für Ihre Fläche",
+        "Grundlage sind Ihr Hallenplan, die offenen Seiten und Ihre Exponate. Wir erstellen den Entwurf und die Unterlagen, die der Veranstalter fristgerecht verlangt."
+      ],
+      [
+        "Grafik und Druck",
+        "Wandgrafiken, Großformatdrucke, Kataloge und Unterlagen für Ihr Standteam – einheitlich gestaltet und rechtzeitig zum Aufbau vor Ort."
+      ],
+      [
+        "Aufbau und Logistik",
+        "Wir stimmen Transport, Auf- und Abbau mit den Gewerken ab, innerhalb der Zeitfenster der Messe. Sie erhalten die wichtigsten Informationen auf Deutsch."
+      ]
+    ],
+    "venueTitle": "Das Messegelände",
+    "venue": [
+      [
+        "Adresse",
+        "Fiera Milano, Strada Statale del Sempione 28, 20017 Rho (MI)"
+      ],
+      [
+        "Anreise",
+        "U-Bahn-Linie M1 bis Haltestelle Rho Fiera sowie Bahnhof Rho Fiera Milano."
+      ],
+      [
+        "Vor der Planung",
+        "Jede Messe hat eigene technische Richtlinien, Fristen und Pflichtleistungen. Wir holen sie aus dem Ausstellerbereich des Veranstalters und fassen sie für Sie auf Deutsch zusammen."
+      ]
+    ],
+    "eventsTitle": "Einige Messen in Rho 2027",
+    "events": [
+      [
+        "Salone del Mobile.Milano",
+        "13.–18. April 2027",
+        "https://www.salonemilano.it/"
+      ],
+      [
+        "HostMilano",
+        "22.–26. Oktober 2027",
+        "https://host.fieramilano.it/"
+      ]
+    ],
+    "eventsNote": "Termine laut offiziellen Quellen der Messen – bitte vor der Buchung prüfen. Während der großen Messen sind Hotels in Mailand früh ausgebucht.",
+    "faq": [
+      [
+        "Sind Sie offizieller Partner von Fiera Milano?",
+        "Nein. Wir sind ein unabhängiger Dienstleister, arbeiten für den Aussteller und halten die Regeln der jeweiligen Messe und des Geländes ein."
+      ],
+      [
+        "Wie früh sollte ich mich melden?",
+        "Für Messen in Rho am besten rund 16 Wochen vorher: Die technischen Fristen für Standentwürfe liegen deutlich vor der Eröffnung."
+      ],
+      [
+        "Kann ich mit Ihnen auf Deutsch kommunizieren?",
+        "Ja. Abstimmung, Angebote und die wichtigsten Unterlagen erhalten Sie auf Deutsch; mit den italienischen Partnern vor Ort sprechen wir Italienisch."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "stands-exposition-milan",
+    "label": "Stands à Fiera Milano",
+    "title": "Stands pour Fiera Milano (Rho) : conception et réalisation",
+    "description": "Stands pour les salons de Fiera Milano à Rho : conception, graphisme, production et coordination du montage, avec un seul interlocuteur.",
+    "intro": "Fiera Milano, à Rho, accueille certains des salons B2B les plus importants d'Europe. Nous vous aidons à préparer votre stand selon le règlement technique et les échéances de chaque salon, avec un interlocuteur unique pour la conception, le graphisme, la production et le montage.",
+    "services": [
+      [
+        "Conception sur votre espace",
+        "Nous partons du plan attribué, des côtés ouverts et des produits à exposer, et préparons le projet et les documents demandés par l'organisateur dans les délais."
+      ],
+      [
+        "Graphisme et supports",
+        "Panneaux, impressions grand format, catalogues et supports pour l'équipe, cohérents et prêts pour le montage."
+      ],
+      [
+        "Montage et logistique",
+        "Nous coordonnons transport, montage et démontage avec les prestataires, dans les créneaux prévus par le salon."
+      ]
+    ],
+    "venueTitle": "Le lieu",
+    "venue": [
+      [
+        "Adresse",
+        "Fiera Milano, Strada Statale del Sempione 28, 20017 Rho (MI)"
+      ],
+      [
+        "Accès",
+        "Métro M1, arrêt Rho Fiera, et gare Rho Fiera Milano."
+      ],
+      [
+        "Avant de concevoir",
+        "Chaque salon a son propre règlement technique, ses échéances et ses services obligatoires : nous les récupérons dans l'espace exposants de l'organisateur."
+      ]
+    ],
+    "eventsTitle": "Quelques salons à Rho en 2027",
+    "events": [
+      [
+        "Salone del Mobile.Milano",
+        "13–18 avril 2027",
+        "https://www.salonemilano.it/"
+      ],
+      [
+        "HostMilano",
+        "22–26 octobre 2027",
+        "https://host.fieramilano.it/"
+      ]
+    ],
+    "eventsNote": "Dates issues des sources officielles des salons : vérifiez-les avant de réserver. Pendant les grands salons, les hôtels de Milan se remplissent vite.",
+    "faq": [
+      [
+        "Êtes-vous partenaire officiel de Fiera Milano ?",
+        "Non. Nous sommes un prestataire indépendant : nous travaillons pour l'exposant et respectons les règles de chaque salon et du site."
+      ],
+      [
+        "Combien de temps à l'avance faut-il vous contacter ?",
+        "Pour les salons de Rho, idéalement 16 semaines avant : les échéances techniques des projets de stand arrivent bien avant l'ouverture."
+      ],
+      [
+        "Travaillez-vous aussi à fieramilanocity ou ailleurs à Milan ?",
+        "Oui, nous étudions aussi des projets dans le pôle urbain et d'autres lieux de Milan, pour salons, événements d'entreprise et présentations."
+      ]
+    ]
+  }
+},
+  "verona_stands": {
+  "it": {
+    "slug": "allestimenti-fieristici-verona",
+    "label": "Stand a Veronafiere",
+    "title": "Stand per Veronafiere: Vinitaly, Marmomac e altre fiere",
+    "description": "Stand per le fiere di Veronafiere, da Vinitaly a Marmomac: progetto, grafica, produzione e montaggio con un unico referente. Richiedi un preventivo.",
+    "intro": "A Verona si svolgono fiere di riferimento come Vinitaly per il vino e Marmomac per la pietra naturale. Ogni settore ha esigenze diverse: aree degustazione, materiali pesanti, spazi per incontri. Coordiniamo progetto, grafica, produzione e montaggio rispettando le regole di ogni manifestazione.",
+    "services": [
+      [
+        "Progetto per il tuo settore",
+        "Per il vino separiamo degustazione e incontri; per la pietra progettiamo con attenzione a pesi, movimentazione e supporti. Sempre partendo dallo spazio assegnato."
+      ],
+      [
+        "Grafica e materiali",
+        "Grafiche dello stand, schede prodotto, listini e materiali per importatori e distributori, anche in inglese e tedesco."
+      ],
+      [
+        "Montaggio e logistica",
+        "Coordiniamo trasporto, movimentazione merci, montaggio e smontaggio nelle finestre previste dall'organizzatore."
+      ]
+    ],
+    "venueTitle": "La sede",
+    "venue": [
+      [
+        "Indirizzo",
+        "Veronafiere, Viale del Lavoro 8, 37135 Verona"
+      ],
+      [
+        "Prima di progettare",
+        "Regolamento tecnico, scadenze e moduli (per esempio la richiesta di mezzi di sollevamento per la movimentazione merci) sono pubblicati nell'area espositori di ogni manifestazione."
+      ]
+    ],
+    "eventsTitle": "Alcune fiere a Verona nel 2027",
+    "events": [
+      [
+        "Vinitaly",
+        "11–14 aprile 2027",
+        "https://www.vinitaly.com/"
+      ],
+      [
+        "Marmomac",
+        "28 settembre – 1 ottobre 2027",
+        "https://www.marmomac.com/"
+      ],
+      [
+        "Motor Bike Expo",
+        "22–24 gennaio 2027",
+        "https://www.veronafiere.it/"
+      ]
+    ],
+    "eventsNote": "Date dalle fonti ufficiali delle manifestazioni: verificale sempre prima di prenotare.",
+    "fairLinks": [
+      "fair_vinitaly",
+      "fair_marmomac"
+    ],
+    "faq": [
+      [
+        "Siete partner ufficiali di Veronafiere?",
+        "No. Siamo un fornitore indipendente: lavoriamo per l'espositore e rispettiamo le regole di ogni manifestazione e del quartiere."
+      ],
+      [
+        "Seguite anche aziende estere a Vinitaly o Marmomac?",
+        "Sì. Per aziende di Germania, Svizzera e Austria coordiniamo il progetto in Italia e comunichiamo in tedesco o in inglese."
+      ],
+      [
+        "Posso chiedere solo grafiche e materiali?",
+        "Sì, anche se lo stand è fornito dall'organizzatore o da un altro allestitore."
+      ]
+    ]
+  },
+  "en": {
+    "slug": "exhibition-stand-builder-verona",
+    "label": "Stands at Veronafiere",
+    "title": "Exhibition stands for Veronafiere: Vinitaly, Marmomac and more",
+    "description": "Exhibition stands for trade fairs at Veronafiere, from Vinitaly to Marmomac: design, graphics, production and build-up with one point of contact.",
+    "intro": "Verona hosts leading trade fairs such as Vinitaly for wine and Marmomac for natural stone. Each sector has different needs: tasting areas, heavy materials, meeting space. We coordinate design, graphics, production and build-up in line with each show's rules.",
+    "services": [
+      [
+        "Design for your sector",
+        "For wine we separate tasting from meetings; for stone we design around weights, handling and supports. Always starting from your assigned space."
+      ],
+      [
+        "Graphics and materials",
+        "Stand graphics, product sheets, price lists and materials for importers and distributors, also in German and Italian."
+      ],
+      [
+        "Build-up and logistics",
+        "We coordinate transport, goods handling, build-up and dismantling within the organiser's time slots."
+      ]
+    ],
+    "venueTitle": "The venue",
+    "venue": [
+      [
+        "Address",
+        "Veronafiere, Viale del Lavoro 8, 37135 Verona"
+      ],
+      [
+        "Before the design",
+        "Technical regulations, deadlines and forms (for example requests for lifting equipment for goods handling) are published in each show's exhibitor area."
+      ]
+    ],
+    "eventsTitle": "Some trade fairs in Verona in 2027",
+    "events": [
+      [
+        "Vinitaly",
+        "11–14 April 2027",
+        "https://www.vinitaly.com/"
+      ],
+      [
+        "Marmomac",
+        "28 September – 1 October 2027",
+        "https://www.marmomac.com/"
+      ],
+      [
+        "Motor Bike Expo",
+        "22–24 January 2027",
+        "https://www.veronafiere.it/"
+      ]
+    ],
+    "eventsNote": "Dates from the shows' official sources: always check them before booking.",
+    "fairLinks": [
+      "fair_vinitaly",
+      "fair_marmomac"
+    ],
+    "faq": [
+      [
+        "Are you an official partner of Veronafiere?",
+        "No. We are an independent supplier: we work for the exhibitor and follow the rules of each show and of the venue."
+      ],
+      [
+        "Do you work with foreign exhibitors at Vinitaly or Marmomac?",
+        "Yes. For companies from Germany, Switzerland and Austria we coordinate the project in Italy and communicate in German or English."
+      ],
+      [
+        "Can I ask for graphics and materials only?",
+        "Yes, even if the stand itself is supplied by the organiser or another builder."
+      ]
+    ]
+  },
+  "de": {
+    "slug": "messe-verona",
+    "label": "Messestand in Verona",
+    "title": "Messestand in Verona: für Vinitaly, Marmomac und weitere Messen",
+    "description": "Messestand in Verona mit deutschsprachigem Ansprechpartner: Planung, Grafik und Aufbau für Vinitaly, Marmomac und weitere Messen bei Veronafiere.",
+    "intro": "Vinitaly für Wein, Marmomac für Naturstein: In Verona finden Messen statt, auf denen viele Aussteller aus Deutschland, Österreich und der Schweiz vertreten sind. Wir koordinieren Ihren Auftritt vor Ort – auf Deutsch, mit Blick auf die Besonderheiten Ihrer Branche und die Vorgaben der Messe.",
+    "services": [
+      [
+        "Planung für Ihre Branche",
+        "Bei Wein trennen wir Verkostung und Gespräche; bei Naturstein planen wir Gewichte, Transport und Unterkonstruktion von Anfang an mit. Immer ausgehend von Ihrer Fläche."
+      ],
+      [
+        "Grafik und Unterlagen",
+        "Standgrafik, Produktblätter, Preislisten und Unterlagen für Importeure und Händler – auf Deutsch, Englisch und Italienisch."
+      ],
+      [
+        "Aufbau und Logistik",
+        "Wir koordinieren Transport, Warenhandling, Auf- und Abbau innerhalb der Zeitfenster des Veranstalters."
+      ]
+    ],
+    "venueTitle": "Das Messegelände",
+    "venue": [
+      [
+        "Adresse",
+        "Veronafiere, Viale del Lavoro 8, 37135 Verona"
+      ],
+      [
+        "Vor der Planung",
+        "Technische Richtlinien, Fristen und Formulare – etwa für Hebegeräte beim Warenhandling – stehen im Ausstellerbereich jeder Messe. Wir fassen das Wichtigste für Sie auf Deutsch zusammen."
+      ]
+    ],
+    "eventsTitle": "Einige Messen in Verona 2027",
+    "events": [
+      [
+        "Vinitaly",
+        "11.–14. April 2027",
+        "https://www.vinitaly.com/"
+      ],
+      [
+        "Marmomac",
+        "28. September – 1. Oktober 2027",
+        "https://www.marmomac.com/"
+      ],
+      [
+        "Motor Bike Expo",
+        "22.–24. Januar 2027",
+        "https://www.veronafiere.it/"
+      ]
+    ],
+    "eventsNote": "Termine laut offiziellen Quellen der Messen – bitte vor der Buchung prüfen.",
+    "fairLinks": [
+      "fair_vinitaly",
+      "fair_marmomac"
+    ],
+    "faq": [
+      [
+        "Sind Sie offizieller Partner von Veronafiere?",
+        "Nein. Wir sind ein unabhängiger Dienstleister, arbeiten für den Aussteller und halten die Regeln der jeweiligen Messe und des Geländes ein."
+      ],
+      [
+        "Betreuen Sie Aussteller aus Deutschland, Österreich und der Schweiz?",
+        "Ja. Wir koordinieren das Projekt in Italien und sind für Sie auf Deutsch erreichbar."
+      ],
+      [
+        "Kann ich nur Grafik und Druck beauftragen?",
+        "Ja, auch wenn der Stand vom Veranstalter oder einem anderen Messebauer gestellt wird."
+      ]
+    ]
+  },
+  "fr": {
+    "slug": "stands-exposition-verona",
+    "label": "Stands à Veronafiere",
+    "title": "Stands pour Veronafiere : Vinitaly, Marmomac et autres salons",
+    "description": "Stands pour les salons de Veronafiere, de Vinitaly à Marmomac : conception, graphisme, production et montage avec un seul interlocuteur.",
+    "intro": "Vérone accueille des salons de référence comme Vinitaly pour le vin et Marmomac pour la pierre naturelle. Chaque secteur a ses besoins : espaces de dégustation, matériaux lourds, zones de rendez-vous. Nous coordonnons conception, graphisme, production et montage selon les règles de chaque salon.",
+    "services": [
+      [
+        "Conception selon votre secteur",
+        "Pour le vin, nous séparons dégustation et rendez-vous ; pour la pierre, nous tenons compte des poids, de la manutention et des supports. Toujours à partir de votre espace."
+      ],
+      [
+        "Graphisme et supports",
+        "Graphismes du stand, fiches produits, tarifs et supports pour importateurs et distributeurs, aussi en anglais et en allemand."
+      ],
+      [
+        "Montage et logistique",
+        "Nous coordonnons transport, manutention, montage et démontage dans les créneaux de l'organisateur."
+      ]
+    ],
+    "venueTitle": "Le lieu",
+    "venue": [
+      [
+        "Adresse",
+        "Veronafiere, Viale del Lavoro 8, 37135 Verona"
+      ],
+      [
+        "Avant de concevoir",
+        "Règlement technique, échéances et formulaires (par exemple la demande d'engins de levage pour la manutention) sont publiés dans l'espace exposants de chaque salon."
+      ]
+    ],
+    "eventsTitle": "Quelques salons à Vérone en 2027",
+    "events": [
+      [
+        "Vinitaly",
+        "11–14 avril 2027",
+        "https://www.vinitaly.com/"
+      ],
+      [
+        "Marmomac",
+        "28 septembre – 1er octobre 2027",
+        "https://www.marmomac.com/"
+      ],
+      [
+        "Motor Bike Expo",
+        "22–24 janvier 2027",
+        "https://www.veronafiere.it/"
+      ]
+    ],
+    "eventsNote": "Dates issues des sources officielles des salons : vérifiez-les avant de réserver.",
+    "fairLinks": [
+      "fair_vinitaly",
+      "fair_marmomac"
+    ],
+    "faq": [
+      [
+        "Êtes-vous partenaire officiel de Veronafiere ?",
+        "Non. Nous sommes un prestataire indépendant : nous travaillons pour l'exposant et respectons les règles de chaque salon et du site."
+      ],
+      [
+        "Accompagnez-vous des exposants étrangers à Vinitaly ou Marmomac ?",
+        "Oui. Pour les entreprises d'Allemagne, de Suisse et d'Autriche, nous coordonnons le projet en Italie et communiquons en allemand ou en anglais."
+      ],
+      [
+        "Puis-je demander uniquement graphismes et supports ?",
+        "Oui, même si le stand est fourni par l'organisateur ou un autre standiste."
+      ]
+    ]
+  }
+},
   "partnerships": {
   "it": {
     "slug": "partnership-agenzie",
@@ -1347,5 +1883,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"rome_stands":["stand","partnerships","print"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const RELATED = {"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","rome_stands","verona_stands"],"verona_stands":["stand","milan_stands","rome_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
 export const SERVICE_MEDIA = {"rome_stands":"/offline/expo.jpg","print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};
