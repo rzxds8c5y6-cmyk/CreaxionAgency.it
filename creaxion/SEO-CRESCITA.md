@@ -44,3 +44,4 @@ Ogni pagina nuova: date delle fiere verificate sui siti ufficiali, nessun numero
 
 - ✅ 12/12/2026: articolo «Organizzare un evento aziendale in Italia: la checklist» (DE «Firmenevent in Italien planen»), primo articolo del magazine sugli eventi.
 - ✅ 12/12/2026: articolo «Come promuovere la presenza in fiera: prima, durante e dopo» (DE «Messeauftritt bewerben»), fonte AUMA cap. 5.
+- ✅ 12/12/2026: pagina «Stand per Artigiano in Fiera 2027» (4–12/12/2027, Rho; fonte: calendario fiere 2027 Regione Lombardia) in 4 lingue, collegata da Milano e Italia. Nuovi titoli e descrizioni per le pagine costi (Search Console: tante impressioni, pochi clic). Aggiunto `llms.txt` per i motori AI.

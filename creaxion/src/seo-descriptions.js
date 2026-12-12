@@ -2,6 +2,18 @@
 export const SEO_DESCRIPTION_MIN = 75;
 export const SEO_DESCRIPTION_MAX = 155;
 const DESCRIPTIONS = {
+  "article_cost": {
+    "it": "Superficie, progetto, strutture, grafica, trasporto, montaggio e servizi della fiera: le voci che fanno il prezzo di uno stand, spiegate una per una.",
+    "en": "Floor space, design, build, graphics, transport, installation and organiser services: what drives exhibition stand cost, explained item by item.",
+    "de": "Fläche, Planung, Standbau, Grafik, Transport, Auf- und Abbau, Messeservices: alle Posten, die den Preis eines Messestands bestimmen, einzeln erklärt.",
+    "fr": "Surface, conception, structure, graphisme, transport, montage et services du salon : les postes qui font le prix d’un stand, expliqués un par un."
+  },
+  "fair_artigiano": {
+    "it": "Stand per Artigiano in Fiera 2027 a Rho, 4–12 dicembre: progetto, grafica, insegne e allestimento per espositori. Preventivo scritto voce per voce.",
+    "en": "Stands for Artigiano in Fiera 2027 in Milan (Rho), 4–12 December: design, graphics, signage and build for exhibitors. Itemised written quote.",
+    "de": "Messestand für Artigiano in Fiera 2027 in Mailand (Rho), 4.–12. Dezember: Planung, Grafik, Beschilderung und Standbau. Schriftliches Angebot.",
+    "fr": "Stand pour Artigiano in Fiera 2027 à Milan (Rho), 4–12 décembre : conception, graphisme, enseignes et montage pour exposants. Devis détaillé."
+  },
   "fair_marmomac": {
     "it": "Stand per Marmomac 2027 a Verona: progettazione, grafica, produzione e logistica per espositori. Richiedi un preventivo a CreaXion.",
     "en": "Exhibition stands for Marmomac 2027 in Verona: design, graphics, production and logistics. Request a quote from CreaXion.",

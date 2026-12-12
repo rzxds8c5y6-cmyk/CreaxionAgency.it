@@ -231,5 +231,5 @@ export const MARKET_COPY = {
     "scope": "Nous sommes une agence indépendante basée en Italie. Prestations, disponibilités et autorisations éventuelles sont évaluées pour chaque projet."
   }
 };
-export const MARKET_FAIRS = {market_italy:['fair_sigep','fair_cosmoprof','fair_vinitaly','fair_romabar'],market_germany:['fair_fruitlogistica','fair_hannovermesse','fair_ligna','fair_itma','fair_anuga','fair_sps','fair_agritechnica']};
+export const MARKET_FAIRS = {market_italy:['fair_sigep','fair_cosmoprof','fair_vinitaly','fair_romabar','fair_artigiano'],market_germany:['fair_fruitlogistica','fair_hannovermesse','fair_ligna','fair_itma','fair_anuga','fair_sps','fair_agritechnica']};
 export const MARKET_SOURCES = {market_italy:[['SIGEP – area espositori','https://my.sigep.it/'],['Cosmoprof – Terminal','https://terminal.cosmoprof.com/en/terminal-info.php']],market_germany:[['AUMA – Exhibiting in Germany','https://www.auma.de/en/exhibit/exhibit-in-germany/'],['Messe Frankfurt – Technical information','https://builder.messefrankfurt.com/frankfurt/en/general-information.html']]};

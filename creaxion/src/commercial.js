@@ -188,7 +188,15 @@ export const COMMERCIAL = {
         "HostMilano",
         "22–26 ottobre 2027",
         "https://host.fieramilano.it/"
+      ],
+      [
+        "Artigiano in Fiera",
+        "4–12 dicembre 2027",
+        "https://artigianoinfiera.it/"
       ]
+    ],
+    "fairLinks": [
+      "fair_artigiano"
     ],
     "eventsNote": "Date dalle fonti ufficiali delle manifestazioni: verificale sempre prima di prenotare. Durante le fiere più grandi gli hotel di Milano si riempiono presto.",
     "faq": [
@@ -252,7 +260,15 @@ export const COMMERCIAL = {
         "HostMilano",
         "22–26 October 2027",
         "https://host.fieramilano.it/"
+      ],
+      [
+        "Artigiano in Fiera",
+        "4–12 December 2027",
+        "https://artigianoinfiera.it/"
       ]
+    ],
+    "fairLinks": [
+      "fair_artigiano"
     ],
     "eventsNote": "Dates from the shows' official sources: always check them before booking. During the largest fairs, Milan hotels fill up early.",
     "faq": [
@@ -316,7 +332,15 @@ export const COMMERCIAL = {
         "HostMilano",
         "22.–26. Oktober 2027",
         "https://host.fieramilano.it/"
+      ],
+      [
+        "Artigiano in Fiera",
+        "4.–12. Dezember 2027",
+        "https://artigianoinfiera.it/"
       ]
+    ],
+    "fairLinks": [
+      "fair_artigiano"
     ],
     "eventsNote": "Termine laut offiziellen Quellen der Messen – bitte vor der Buchung prüfen. Während der großen Messen sind Hotels in Mailand früh ausgebucht.",
     "faq": [
@@ -380,7 +404,15 @@ export const COMMERCIAL = {
         "HostMilano",
         "22–26 octobre 2027",
         "https://host.fieramilano.it/"
+      ],
+      [
+        "Artigiano in Fiera",
+        "4–12 décembre 2027",
+        "https://artigianoinfiera.it/"
       ]
+    ],
+    "fairLinks": [
+      "fair_artigiano"
     ],
     "eventsNote": "Dates issues des sources officielles des salons : vérifiez-les avant de réserver. Pendant les grands salons, les hôtels de Milan se remplissent vite.",
     "faq": [

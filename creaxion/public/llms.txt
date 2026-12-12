@@ -1,0 +1,45 @@
+# CreaXion Agency
+
+> CreaXion is a communication agency based in San Cesareo (Rome, Italy). It designs and coordinates exhibition stands and corporate events in Italy and Europe, and handles the branding, graphics, print and social media around them. One contact person from first brief to follow-up, written itemised quotes, a timeline with every trade-fair deadline. Languages: Italian, English, German. Website in Italian, English, German and French.
+
+CreaXion is an independent supplier: it is not the organiser or an official partner of the trade fairs it lists. Trade fair dates on the site come from official sources and should be checked there.
+
+## Main pages (Italian)
+
+- [Home](https://creaxionagency.it/): what the agency does
+- [Stand fieristici](https://creaxionagency.it/stand-fieristici): exhibition stand services
+- [Stand fieristici in Italia](https://creaxionagency.it/stand-fieristici-italia): stands at Italian trade fairs
+- [Stand fieristici in Germania](https://creaxionagency.it/stand-fieristici-germania): stands at German trade fairs for Italian exhibitors
+- [Eventi aziendali](https://creaxionagency.it/eventi): corporate events, conventions, product launches
+- [Quanto costa uno stand fieristico?](https://creaxionagency.it/quanto-costa-stand-fieristico): budget guide, cost items explained
+- [Checklist fiera](https://creaxionagency.it/checklist-fiera): free 16-week trade-fair checklist
+- [Richiedi un preventivo](https://creaxionagency.it/preventivo): quote request
+- [Contatti](https://creaxionagency.it/contatti)
+
+## English
+
+- [Home](https://creaxionagency.it/en)
+- [Exhibition stands](https://creaxionagency.it/en/exhibition-stands)
+- [Exhibition stands in Italy](https://creaxionagency.it/en/exhibition-stands-italy)
+- [Exhibition stand cost](https://creaxionagency.it/en/exhibition-stand-cost-budget)
+- [Trade fair checklist](https://creaxionagency.it/en/trade-fair-checklist)
+- [Request a quote](https://creaxionagency.it/en/quote)
+
+## Deutsch
+
+- [Startseite](https://creaxionagency.it/de)
+- [Messebau in Italien](https://creaxionagency.it/de/messebau-italien)
+- [Was kostet ein Messestand?](https://creaxionagency.it/de/messestand-kosten-budget)
+- [Messe-Checkliste](https://creaxionagency.it/de/messe-checkliste)
+- [Angebot anfragen](https://creaxionagency.it/de/angebot)
+
+## Français
+
+- [Accueil](https://creaxionagency.it/fr)
+- [Coût d’un stand de salon](https://creaxionagency.it/fr/cout-stand-salon-budget)
+- [Demander un devis](https://creaxionagency.it/fr/devis)
+
+## Optional
+
+- [Magazine](https://creaxionagency.it/magazine): guides for exhibitors and event organisers
+- [Sitemap](https://creaxionagency.it/sitemap.xml): every page in all four languages

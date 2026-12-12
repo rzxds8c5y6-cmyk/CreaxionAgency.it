@@ -351,6 +351,38 @@ export const FAIRS = {
     },
     "slug": "roma-bar-show-2027"
   },
+  "fair_artigiano": {
+    "name": "Artigiano in Fiera",
+    "city": "Milano (Rho)",
+    "country": "Italy",
+    "start": "2027-12-04",
+    "end": "2027-12-12",
+    "url": "https://artigianoinfiera.it/",
+    "source": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/11-attivita-produttive-imprese/02-fiere/sch-il-calendario-2026-delle-manifestazioni-fieristiche-in-lombardia/allegati-fiere-2027/Dec-n-12526-AllB-Fiere-nazionali-2027-1agg_.pdf",
+    "sector": {
+      "it": [
+        "Artigianato e prodotti tipici da tutto il mondo, in una mostra mercato aperta al pubblico",
+        "È una fiera di vendita diretta: progetta il fronte dello stand perché si capisca dal corridoio cosa vendi, con i prodotti a portata di mano, una zona cassa e spazio per la merce di scorta. Verifica regolamento tecnico e scadenze con l'organizzatore.",
+        "Prepara insegna, cartellini prezzo, confezioni e sacchetti con la stessa grafica, e un modo per farti ritrovare dopo la fiera: biglietti, QR code e profili social."
+      ],
+      "en": [
+        "Crafts and local products from around the world, in a selling fair open to the public",
+        "This is a direct-sales fair: design the stand front so visitors understand from the aisle what you sell, with products within reach, a checkout area and room for stock. Check technical regulations and deadlines with the organiser.",
+        "Prepare signage, price tags, packaging and bags with one consistent design, plus a way to be found after the fair: cards, QR codes and social profiles."
+      ],
+      "de": [
+        "Handwerk und regionale Produkte aus aller Welt, als Verkaufsmesse für das Publikum",
+        "Hier wird direkt verkauft: Gestalten Sie die Standfront so, dass Besucher schon vom Gang aus sehen, was Sie anbieten – mit Produkten in Reichweite, einem Kassenbereich und Platz für Ware. Prüfen Sie technische Richtlinien und Fristen beim Veranstalter.",
+        "Bereiten Sie Schild, Preisschilder, Verpackungen und Tüten im einheitlichen Design vor – und eine Möglichkeit, Sie nach der Messe wiederzufinden: Karten, QR-Codes und Social-Media-Profile."
+      ],
+      "fr": [
+        "Artisanat et produits du terroir du monde entier, dans un salon de vente ouvert au public",
+        "C'est un salon de vente directe : concevez la façade du stand pour que l'on comprenne depuis l'allée ce que vous vendez, avec les produits à portée de main, une zone caisse et de la place pour le stock. Vérifiez règlement technique et délais auprès de l'organisateur.",
+        "Préparez enseigne, étiquettes de prix, emballages et sacs avec un graphisme cohérent, et un moyen de vous retrouver après le salon : cartes, QR codes et réseaux sociaux."
+      ]
+    },
+    "slug": "artigiano-in-fiera-milano-2027"
+  },
   "fair_anuga": {
     "name": "Anuga",
     "city": "Köln",
