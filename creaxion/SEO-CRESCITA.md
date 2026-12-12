@@ -23,7 +23,7 @@ Bozza del 12/12/2026. Il sito non è ancora pubblicato, quindi non ci sono dati 
 | # | Pagina | Perché |
 |---|---|---|
 | ✅ | Allestimenti fieristici Rimini e Bologna (IT/EN/DE/FR) | Fatte il 12/12 |
-| 3 | Eventi aziendali Roma / Milano | La home ora parla anche di eventi: servono pagine locali dedicate |
+| ✅ | Eventi aziendali Roma e Milano (IT/EN/DE/FR, DE «Firmenevents in Rom/Mailand») | Fatte il 12/12 |
 | 4 | DE: «Firmenevent in Italien» | Stesso pubblico DACH delle landing Messe, lato eventi |
 | 5 | Un articolo al mese nel magazine | Domande reali dei clienti (prezzi, tempi, regole delle fiere) |
 

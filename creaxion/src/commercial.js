@@ -2386,6 +2386,410 @@ export const COMMERCIAL = {
         ]
       ]
     }
+  },
+  "rome_events": {
+    "it": {
+      "slug": "eventi-aziendali-roma",
+      "label": "Eventi aziendali a Roma",
+      "title": "Eventi aziendali a Roma: convention e lanci",
+      "description": "Eventi aziendali a Roma: convention, kick-off, congressi e lanci di prodotto con un solo referente, dalla sede al follow-up. Richiedi un preventivo.",
+      "intro": "Organizziamo eventi aziendali a Roma per reti vendita, partner, clienti e dipendenti. Lavoriamo da San Cesareo, alle porte di Roma: possiamo fare sopralluoghi e incontrare i fornitori della sede in tempi brevi. Un solo referente segue sede, allestimento, grafiche, inviti e follow-up.",
+      "services": [
+        [
+          "Sede e allestimento",
+          "Ricerca della location, layout della sala, palco, arredi, luci e audio-video con i fornitori della sede."
+        ],
+        [
+          "Identità e materiali",
+          "Visual dell'evento, inviti, segnaletica, badge, programmi e kit per i partecipanti, coerenti con il brand."
+        ],
+        [
+          "Regia e follow-up",
+          "Gestione dei tempi e dei fornitori, un referente presente il giorno dell'evento, contenuti per i social e messaggi dopo l'evento."
+        ]
+      ],
+      "venueTitle": "Come lavoriamo a Roma",
+      "venue": [
+        [
+          "Tipi di evento",
+          "Convention e meeting, kick-off di inizio anno, congressi e convegni, lanci di prodotto."
+        ],
+        [
+          "Cosa ci serve per un preventivo",
+          "Data o periodo, numero indicativo di ospiti, obiettivo dell'evento, budget e servizi richiesti."
+        ],
+        [
+          "Lingue",
+          "Seguiamo eventi con ospiti internazionali in italiano, inglese e tedesco."
+        ]
+      ],
+      "faq": [
+        [
+          "Avete una sede a Roma?",
+          "Sì: siamo a San Cesareo, alle porte di Roma."
+        ],
+        [
+          "Trovate anche la location?",
+          "Sì. Proponiamo sedi adatte al numero di ospiti e al formato, oppure lavoriamo nella sede che avete già scelto."
+        ],
+        [
+          "Potete seguire solo una parte dell'evento?",
+          "Sì: per esempio solo grafiche e materiali, solo inviti e iscrizioni, oppure solo i contenuti per i social."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "corporate-events-rome",
+      "label": "Corporate events in Rome",
+      "title": "Corporate events in Rome: conventions and launches",
+      "description": "Corporate events in Rome: conventions, kick-offs, conferences and product launches with one point of contact, from venue to follow-up.",
+      "intro": "We organise corporate events in Rome for sales teams, partners, clients and employees. We are based in San Cesareo, just outside Rome, so we can visit venues and meet their suppliers at short notice. One point of contact handles venue, set-up, graphics, invitations and follow-up.",
+      "services": [
+        [
+          "Venue and set-up",
+          "Venue search, room layout, stage, furniture, lighting and audio-video with the venue's suppliers."
+        ],
+        [
+          "Identity and materials",
+          "Event visual, invitations, signage, badges, programmes and attendee kits, consistent with your brand."
+        ],
+        [
+          "Coordination and follow-up",
+          "Timing and supplier management, a contact on site on the event day, social content and post-event messages."
+        ]
+      ],
+      "venueTitle": "How we work in Rome",
+      "venue": [
+        [
+          "Event types",
+          "Conventions and meetings, annual kick-offs, conferences, product launches."
+        ],
+        [
+          "What we need for a quote",
+          "Date or period, approximate number of guests, the event's goal, budget and services required."
+        ],
+        [
+          "Languages",
+          "We run events with international guests in Italian, English and German."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you have an office in Rome?",
+          "Yes: we are in San Cesareo, just outside Rome."
+        ],
+        [
+          "Do you also find the venue?",
+          "Yes. We suggest venues that suit the number of guests and the format, or we work in the venue you have already chosen."
+        ],
+        [
+          "Can you handle only part of the event?",
+          "Yes: for example only graphics and materials, only invitations and registration, or only social content."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenevents-rom",
+      "label": "Firmenevents in Rom",
+      "title": "Firmenevents in Rom: Tagungen und Launches",
+      "description": "Firmenevents in Rom: Tagungen, Kick-offs, Kongresse und Produktlaunches mit einem Ansprechpartner auf Deutsch, von der Location bis zum Follow-up.",
+      "intro": "Wir organisieren Firmenevents in Rom für Vertriebsteams, Partner, Kunden und Mitarbeitende. Unser Sitz ist in San Cesareo bei Rom: Besichtigungen und Abstimmungen mit den Dienstleistern der Location sind kurzfristig möglich. Ein Ansprechpartner betreut Location, Ausstattung, Grafik, Einladungen und Follow-up.",
+      "services": [
+        [
+          "Location und Ausstattung",
+          "Suche der Location, Saalplan, Bühne, Möbel, Licht und Medientechnik mit den Dienstleistern vor Ort."
+        ],
+        [
+          "Auftritt und Materialien",
+          "Visual des Events, Einladungen, Beschilderung, Badges, Programme und Teilnehmer-Kits im Stil Ihrer Marke."
+        ],
+        [
+          "Regie und Follow-up",
+          "Zeit- und Dienstleistersteuerung, ein Ansprechpartner vor Ort am Veranstaltungstag, Social-Media-Inhalte und Nachbereitung."
+        ]
+      ],
+      "venueTitle": "So arbeiten wir in Rom",
+      "venue": [
+        [
+          "Eventformate",
+          "Tagungen und Meetings, Kick-offs zum Jahresbeginn, Kongresse, Produktlaunches."
+        ],
+        [
+          "Was wir für ein Angebot brauchen",
+          "Datum oder Zeitraum, ungefähre Gästezahl, Ziel des Events, Budget und gewünschte Leistungen."
+        ],
+        [
+          "Sprachen",
+          "Wir betreuen Events mit internationalen Gästen auf Italienisch, Englisch und Deutsch."
+        ]
+      ],
+      "faq": [
+        [
+          "Haben Sie ein Büro in Rom?",
+          "Ja: Wir sitzen in San Cesareo bei Rom."
+        ],
+        [
+          "Finden Sie auch die Location?",
+          "Ja. Wir schlagen passende Locations für Gästezahl und Format vor oder arbeiten in der Location, die Sie bereits gewählt haben."
+        ],
+        [
+          "Können Sie nur einen Teil des Events übernehmen?",
+          "Ja, zum Beispiel nur Grafik und Materialien, nur Einladungen und Anmeldung oder nur Social-Media-Inhalte."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "evenements-entreprise-rome",
+      "label": "Événements d'entreprise à Rome",
+      "title": "Événements d’entreprise à Rome : conventions",
+      "description": "Événements d'entreprise à Rome : conventions, kick-offs, congrès et lancements de produit avec un seul interlocuteur, du lieu au suivi.",
+      "intro": "Nous organisons des événements d'entreprise à Rome pour équipes commerciales, partenaires, clients et collaborateurs. Nous sommes à San Cesareo, aux portes de Rome : visites des lieux et rendez-vous avec leurs prestataires dans des délais courts. Un seul interlocuteur gère lieu, aménagement, graphismes, invitations et suivi.",
+      "services": [
+        [
+          "Lieu et aménagement",
+          "Recherche du lieu, plan de salle, scène, mobilier, lumière et audiovisuel avec les prestataires du lieu."
+        ],
+        [
+          "Identité et supports",
+          "Visuel de l'événement, invitations, signalétique, badges, programmes et kits participants, cohérents avec votre marque."
+        ],
+        [
+          "Coordination et suivi",
+          "Gestion des horaires et des prestataires, un interlocuteur présent le jour J, contenus pour les réseaux sociaux et messages après l'événement."
+        ]
+      ],
+      "venueTitle": "Comment nous travaillons à Rome",
+      "venue": [
+        [
+          "Types d'événements",
+          "Conventions et réunions, kick-offs de début d'année, congrès, lancements de produit."
+        ],
+        [
+          "Ce qu'il nous faut pour un devis",
+          "Date ou période, nombre approximatif d'invités, objectif de l'événement, budget et services souhaités."
+        ],
+        [
+          "Langues",
+          "Nous gérons des événements avec des invités internationaux en italien, anglais et allemand."
+        ]
+      ],
+      "faq": [
+        [
+          "Avez-vous un bureau à Rome ?",
+          "Oui : nous sommes à San Cesareo, aux portes de Rome."
+        ],
+        [
+          "Trouvez-vous aussi le lieu ?",
+          "Oui. Nous proposons des lieux adaptés au nombre d'invités et au format, ou nous travaillons dans le lieu déjà choisi."
+        ],
+        [
+          "Pouvez-vous gérer une partie seulement ?",
+          "Oui : par exemple uniquement graphismes et supports, uniquement invitations et inscriptions, ou uniquement contenus pour les réseaux sociaux."
+        ]
+      ]
+    }
+  },
+  "milan_events": {
+    "it": {
+      "slug": "eventi-aziendali-milano",
+      "label": "Eventi aziendali a Milano",
+      "title": "Eventi aziendali a Milano: convention e lanci",
+      "description": "Eventi aziendali a Milano: convention, kick-off, congressi e lanci di prodotto con un solo referente, dalla sede al follow-up. Richiedi un preventivo.",
+      "intro": "Organizziamo eventi aziendali a Milano per reti vendita, partner, clienti e dipendenti. Coordiniamo il progetto da Roma e veniamo a Milano per sopralluoghi, prove e per il giorno dell'evento. Un solo referente segue sede, allestimento, grafiche, inviti e follow-up.",
+      "services": [
+        [
+          "Sede e allestimento",
+          "Ricerca della location, layout della sala, palco, arredi, luci e audio-video con i fornitori della sede."
+        ],
+        [
+          "Identità e materiali",
+          "Visual dell'evento, inviti, segnaletica, badge, programmi e kit per i partecipanti, coerenti con il brand."
+        ],
+        [
+          "Regia e follow-up",
+          "Gestione dei tempi e dei fornitori, un referente presente il giorno dell'evento, contenuti per i social e messaggi dopo l'evento."
+        ]
+      ],
+      "venueTitle": "Come lavoriamo a Milano",
+      "venue": [
+        [
+          "Tipi di evento",
+          "Convention e meeting, kick-off di inizio anno, congressi e convegni, lanci di prodotto."
+        ],
+        [
+          "Cosa ci serve per un preventivo",
+          "Data o periodo, numero indicativo di ospiti, obiettivo dell'evento, budget e servizi richiesti."
+        ],
+        [
+          "Lingue",
+          "Seguiamo eventi con ospiti internazionali in italiano, inglese e tedesco."
+        ]
+      ],
+      "faq": [
+        [
+          "Avete una sede a Milano?",
+          "No. Siamo vicino a Roma e lavoriamo a Milano con sopralluoghi e con i fornitori della sede scelta."
+        ],
+        [
+          "Trovate anche la location?",
+          "Sì. Proponiamo sedi adatte al numero di ospiti e al formato, oppure lavoriamo nella sede che avete già scelto."
+        ],
+        [
+          "Potete seguire solo una parte dell'evento?",
+          "Sì: per esempio solo grafiche e materiali, solo inviti e iscrizioni, oppure solo i contenuti per i social."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "corporate-events-milan",
+      "label": "Corporate events in Milan",
+      "title": "Corporate events in Milan: conventions and launches",
+      "description": "Corporate events in Milan: conventions, kick-offs, conferences and product launches with one point of contact, from venue to follow-up.",
+      "intro": "We organise corporate events in Milan for sales teams, partners, clients and employees. We coordinate the project from Rome and come to Milan for site visits, rehearsals and the event day. One point of contact handles venue, set-up, graphics, invitations and follow-up.",
+      "services": [
+        [
+          "Venue and set-up",
+          "Venue search, room layout, stage, furniture, lighting and audio-video with the venue's suppliers."
+        ],
+        [
+          "Identity and materials",
+          "Event visual, invitations, signage, badges, programmes and attendee kits, consistent with your brand."
+        ],
+        [
+          "Coordination and follow-up",
+          "Timing and supplier management, a contact on site on the event day, social content and post-event messages."
+        ]
+      ],
+      "venueTitle": "How we work in Milan",
+      "venue": [
+        [
+          "Event types",
+          "Conventions and meetings, annual kick-offs, conferences, product launches."
+        ],
+        [
+          "What we need for a quote",
+          "Date or period, approximate number of guests, the event's goal, budget and services required."
+        ],
+        [
+          "Languages",
+          "We run events with international guests in Italian, English and German."
+        ]
+      ],
+      "faq": [
+        [
+          "Do you have an office in Milan?",
+          "No. We are near Rome and work in Milan with site visits and with the chosen venue's suppliers."
+        ],
+        [
+          "Do you also find the venue?",
+          "Yes. We suggest venues that suit the number of guests and the format, or we work in the venue you have already chosen."
+        ],
+        [
+          "Can you handle only part of the event?",
+          "Yes: for example only graphics and materials, only invitations and registration, or only social content."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenevents-mailand",
+      "label": "Firmenevents in Mailand",
+      "title": "Firmenevents in Mailand: Tagungen und Launches",
+      "description": "Firmenevents in Mailand: Tagungen, Kick-offs, Kongresse und Produktlaunches mit einem Ansprechpartner auf Deutsch, von der Location bis zum Follow-up.",
+      "intro": "Wir organisieren Firmenevents in Mailand für Vertriebsteams, Partner, Kunden und Mitarbeitende. Wir koordinieren das Projekt von Rom aus und kommen für Besichtigungen, Proben und den Veranstaltungstag nach Mailand. Ein Ansprechpartner betreut Location, Ausstattung, Grafik, Einladungen und Follow-up.",
+      "services": [
+        [
+          "Location und Ausstattung",
+          "Suche der Location, Saalplan, Bühne, Möbel, Licht und Medientechnik mit den Dienstleistern vor Ort."
+        ],
+        [
+          "Auftritt und Materialien",
+          "Visual des Events, Einladungen, Beschilderung, Badges, Programme und Teilnehmer-Kits im Stil Ihrer Marke."
+        ],
+        [
+          "Regie und Follow-up",
+          "Zeit- und Dienstleistersteuerung, ein Ansprechpartner vor Ort am Veranstaltungstag, Social-Media-Inhalte und Nachbereitung."
+        ]
+      ],
+      "venueTitle": "So arbeiten wir in Mailand",
+      "venue": [
+        [
+          "Eventformate",
+          "Tagungen und Meetings, Kick-offs zum Jahresbeginn, Kongresse, Produktlaunches."
+        ],
+        [
+          "Was wir für ein Angebot brauchen",
+          "Datum oder Zeitraum, ungefähre Gästezahl, Ziel des Events, Budget und gewünschte Leistungen."
+        ],
+        [
+          "Sprachen",
+          "Wir betreuen Events mit internationalen Gästen auf Italienisch, Englisch und Deutsch."
+        ]
+      ],
+      "faq": [
+        [
+          "Haben Sie ein Büro in Mailand?",
+          "Nein. Wir sitzen bei Rom und arbeiten in Mailand mit Besichtigungen und den Dienstleistern der gewählten Location."
+        ],
+        [
+          "Finden Sie auch die Location?",
+          "Ja. Wir schlagen passende Locations für Gästezahl und Format vor oder arbeiten in der Location, die Sie bereits gewählt haben."
+        ],
+        [
+          "Können Sie nur einen Teil des Events übernehmen?",
+          "Ja, zum Beispiel nur Grafik und Materialien, nur Einladungen und Anmeldung oder nur Social-Media-Inhalte."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "evenements-entreprise-milan",
+      "label": "Événements d'entreprise à Milan",
+      "title": "Événements d’entreprise à Milan : conventions",
+      "description": "Événements d'entreprise à Milan : conventions, kick-offs, congrès et lancements de produit avec un seul interlocuteur, du lieu au suivi.",
+      "intro": "Nous organisons des événements d'entreprise à Milan pour équipes commerciales, partenaires, clients et collaborateurs. Nous coordonnons le projet depuis Rome et venons à Milan pour les visites, les répétitions et le jour de l'événement. Un seul interlocuteur gère lieu, aménagement, graphismes, invitations et suivi.",
+      "services": [
+        [
+          "Lieu et aménagement",
+          "Recherche du lieu, plan de salle, scène, mobilier, lumière et audiovisuel avec les prestataires du lieu."
+        ],
+        [
+          "Identité et supports",
+          "Visuel de l'événement, invitations, signalétique, badges, programmes et kits participants, cohérents avec votre marque."
+        ],
+        [
+          "Coordination et suivi",
+          "Gestion des horaires et des prestataires, un interlocuteur présent le jour J, contenus pour les réseaux sociaux et messages après l'événement."
+        ]
+      ],
+      "venueTitle": "Comment nous travaillons à Milan",
+      "venue": [
+        [
+          "Types d'événements",
+          "Conventions et réunions, kick-offs de début d'année, congrès, lancements de produit."
+        ],
+        [
+          "Ce qu'il nous faut pour un devis",
+          "Date ou période, nombre approximatif d'invités, objectif de l'événement, budget et services souhaités."
+        ],
+        [
+          "Langues",
+          "Nous gérons des événements avec des invités internationaux en italien, anglais et allemand."
+        ]
+      ],
+      "faq": [
+        [
+          "Avez-vous un bureau à Milan ?",
+          "Non. Nous sommes près de Rome et travaillons à Milan avec des visites et les prestataires du lieu choisi."
+        ],
+        [
+          "Trouvez-vous aussi le lieu ?",
+          "Oui. Nous proposons des lieux adaptés au nombre d'invités et au format, ou nous travaillons dans le lieu déjà choisi."
+        ],
+        [
+          "Pouvez-vous gérer une partie seulement ?",
+          "Oui : par exemple uniquement graphismes et supports, uniquement invitations et inscriptions, ou uniquement contenus pour les réseaux sociaux."
+        ]
+      ]
+    }
   }
 };
 export const COMMERCIAL_KEYS = Object.keys(COMMERCIAL);
@@ -2431,5 +2835,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","verona_stands","bologna_stands"],"verona_stands":["stand","milan_stands","bologna_stands"],"rimini_stands":["stand","bologna_stands","verona_stands"],"bologna_stands":["stand","rimini_stands","milan_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const RELATED = {"rome_events":["corporate","congress","milan_events"],"milan_events":["corporate","congress","rome_events"],"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","verona_stands","bologna_stands"],"verona_stands":["stand","milan_stands","bologna_stands"],"rimini_stands":["stand","bologna_stands","verona_stands"],"bologna_stands":["stand","rimini_stands","milan_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","rome_events","milan_events"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
 export const SERVICE_MEDIA = {"rome_stands":"/offline/expo.jpg","print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};
