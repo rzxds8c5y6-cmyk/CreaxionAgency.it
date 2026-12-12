@@ -1,5 +1,8 @@
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { getLang } from "../i18n.js";
-import { Container } from "./ui.jsx";
+import { gsap, reduceMotion } from "../lib/smooth.js";
+import SplitText from "./reactbits/SplitText.jsx";
+import { Badge, Container } from "./ui.jsx";
 import { QuoteButton, WhatsAppButton, btnPrimary, btnSecondary, homeCopy } from "./HomeSections.jsx";
 
 // Etichette della planimetria (esempio illustrativo, non un progetto reale)
@@ -42,23 +45,84 @@ function HallPlan({ compact = false }) {
 export function HomeHero() {
   const c = homeCopy().hero;
   const t = PLAN[getLang()] || PLAN.it;
+  const root = useRef(null);
+  const [visible, setVisible] = useState(true);
+  useEffect(() => {
+    if (!("IntersectionObserver" in window)) return;
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(root.current);
+    return () => observer.disconnect();
+  }, []);
+  useLayoutEffect(() => {
+    if (reduceMotion()) return;
+    const el = root.current;
+    const ctx = gsap.context(() => {
+      gsap.timeline({ defaults: { ease: "power3.out" } })
+        .from(".hero-floor", { opacity: 0, duration: 0.65 }, 0)
+        .from(".hero-sun", { y: 240, opacity: 0, duration: 0.85 }, 0)
+        .from(".hero-accent", { y: 18, opacity: 0.55, duration: 0.45 }, 0)
+        .from(".hero-rest", { y: 12, opacity: 0.75, duration: 0.35, stagger: 0.035 }, 0)
+        .from(".hero-plan", { y: 30, opacity: 0, duration: 0.8 }, 0.15);
+      gsap.to(".hero-bg", { y: 140, opacity: 0.15, ease: "none",
+        scrollTrigger: { trigger: el, start: "top top", end: "bottom top", scrub: true } });
+      // lo sfondo e la planimetria seguono leggermente il mouse
+      if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+      const par = el.querySelector(".hero-par");
+      const plan = el.querySelector(".hero-plan-tilt");
+      const xTo = gsap.quickTo(par, "x", { duration: 1.2, ease: "power3" });
+      const yTo = gsap.quickTo(par, "y", { duration: 1.2, ease: "power3" });
+      gsap.set(plan, { transformPerspective: 1100 });
+      const rx = gsap.quickTo(plan, "rotationX", { duration: 1, ease: "power3" });
+      const ry = gsap.quickTo(plan, "rotationY", { duration: 1, ease: "power3" });
+      let frame = 0, x = 0, y = 0;
+      const move = (e) => {
+        x = e.clientX; y = e.clientY;
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          frame = 0;
+          const r = el.getBoundingClientRect();
+          if (!r.width || !r.height) return;
+          const dx = (x - r.left) / r.width - 0.5, dy = (y - r.top) / r.height - 0.5;
+          xTo(dx * -50); yTo(dy * -30);
+          ry(dx * 10); rx(dy * -8);
+        });
+      };
+      const leave = () => { rx(0); ry(0); };
+      el.addEventListener("mousemove", move, { passive: true });
+      el.addEventListener("mouseleave", leave);
+      return () => { el.removeEventListener("mousemove", move); el.removeEventListener("mouseleave", leave); cancelAnimationFrame(frame); };
+    }, root);
+    return () => ctx.revert();
+  }, []);
   return (
-    <section className="flex min-h-[calc(100svh-4.5rem)] items-center border-b border-white/10">
+    <section ref={root} className={`relative isolate flex min-h-[calc(100svh-4.5rem)] items-center overflow-hidden ${visible ? "" : "hero-offscreen"}`}>
+      <div aria-hidden="true" className="hero-bg pointer-events-none absolute inset-0 -z-10">
+        <div className="hero-par absolute inset-0">
+          <div className="hero-sun absolute bottom-[14%] left-1/2 -ml-[23rem] h-[46rem] w-[46rem]">
+            <div className="hero-sun-pulse h-full w-full rounded-full bg-[radial-gradient(circle,rgba(167,123,250,0.45),rgba(0,255,246,0.12)_55%,transparent_70%)]" />
+          </div>
+          <div className="hero-floor" />
+        </div>
+        <div className="hero-scan" />
+      </div>
       <Container className="grid w-full items-center gap-12 py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
-        <div className="hero-in">
-          <p className="text-sm text-white/50">{c.badge}</p>
-          <h1 className="mt-4 max-w-[13ch] text-[clamp(2.5rem,5.6vw,4.75rem)] font-bold leading-[1.04] tracking-tight">
-            {c.title.replace("-", "\u2011")}{" "}<span className="text-white/55">{c.accent}</span>
+        <div>
+          <Badge>{c.badge}</Badge>
+          <h1 className="mt-6 max-w-[14ch] text-[clamp(2.5rem,5.6vw,4.75rem)] font-extrabold leading-[1.04] tracking-tight">
+            <SplitText tag="span" text={c.title.replace("-", "\u2011")} textAlign="left" splitType="words" delay={35} duration={0.55} trigger="load" rootMargin="0px" className="block" />{" "}
+            <span className="hero-accent mt-3 block pb-2 text-aqua">{c.accent}</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-8 text-white/70">{c.sub}</p>
-          <div className="mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row">
+          <p className="hero-rest mt-6 max-w-xl text-lg leading-8 text-white/70">{c.sub}</p>
+          <div className="hero-rest mt-9 flex w-full flex-col items-stretch gap-3 sm:w-auto sm:flex-row">
             <QuoteButton className={`${btnPrimary} justify-center py-4 text-base`}>{c.quote}</QuoteButton>
             <WhatsAppButton className={`${btnSecondary} justify-center py-4 text-base`}>{c.whatsapp}</WhatsAppButton>
           </div>
         </div>
-        <figure className="hero-in [animation-delay:80ms]">
-          <div className="hidden sm:block"><HallPlan /></div>
-          <div className="rounded-2xl border border-white/10 p-4 sm:hidden"><HallPlan compact /></div>
+        <figure className="hero-plan">
+          <div className="hero-plan-tilt rounded-3xl border border-white/10 bg-black/50 p-4 shadow-[0_0_80px_-20px_rgba(0,255,246,0.35)] backdrop-blur-sm sm:p-6">
+            <div className="hidden sm:block"><HallPlan /></div>
+            <div className="sm:hidden"><HallPlan compact /></div>
+          </div>
           <figcaption className="mt-3 text-sm text-white/60">{t.note}</figcaption>
         </figure>
       </Container>

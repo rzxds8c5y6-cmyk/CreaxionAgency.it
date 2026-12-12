@@ -57,10 +57,10 @@ function ChecklistForm() {
 
   if (status === "success") {
     return (
-      <div role="status" className="rounded-2xl border border-aqua/30 bg-white/[0.03] p-8">
+      <div role="status" className="rounded-3xl border border-aqua/30 bg-white/[0.03] p-8">
         <h2 className="text-2xl font-bold">{c.successTitle}</h2>
         <p className="mt-3 leading-7 text-white/65">{c.successText}</p>
-        <a href={CHECKLIST_PDF} download className="mt-6 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black hover:bg-aqua/85">
+        <a href={CHECKLIST_PDF} download className="mt-6 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]">
           {c.download}<Icon name="arrow" size={16} />
         </a>
         <p className="mt-8 border-t border-white/10 pt-6 text-white/70">{c.next}</p>
@@ -79,7 +79,7 @@ function ChecklistForm() {
   );
 
   return (
-    <form onSubmit={submit} noValidate className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+    <form onSubmit={submit} noValidate className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
       <h2 className="text-2xl font-bold">{c.title}</h2>
       <div className="mt-6 space-y-4">
         {field("nome", c.name, "text", "name")}
@@ -139,13 +139,13 @@ export function ChecklistPage() {
 export function ChecklistBox({ setPage, className = "" }) {
   const c = copy().box;
   return (
-    <aside className={`flex flex-col gap-6 rounded-2xl border border-aqua/25 bg-white/[0.03] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9 ${className}`}>
+    <aside className={`flex flex-col gap-6 rounded-3xl border border-aqua/25 bg-white/[0.03] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9 ${className}`}>
       <div className="max-w-xl">
         <h2 className="text-2xl font-bold">{c.title}</h2>
         <p className="mt-2 leading-7 text-white/65">{c.text}</p>
       </div>
       <NavLink page="checklist" onNavigate={setPage}
-        className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-aqua px-6 py-4 text-sm font-semibold text-black hover:bg-aqua/85">
+        className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-aqua px-6 py-4 text-sm font-semibold text-black hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]">
         {c.cta}<Icon name="arrow" size={16} />
       </NavLink>
     </aside>

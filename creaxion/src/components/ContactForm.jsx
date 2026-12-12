@@ -75,7 +75,7 @@ export function ContactForm() {
   const quoteField = (key,label,type="text") => <label className="block text-sm text-white/70">{label}<input className={inputStyle+" mt-2"} name={key} type={type} min={type==="number"?"0":undefined} step={type==="number"?"any":undefined} maxLength={type==="text"?150:undefined} value={details[key]} onChange={e=>update(key,e.target.value)}/></label>;
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-aqua/20 bg-aqua/5 p-12 text-center">
+      <div className="flex flex-col items-center justify-center gap-5 rounded-3xl border border-aqua/20 bg-aqua/5 p-12 text-center">
         <div className="flex h-16 w-16 items-center justify-center rounded-full border border-aqua/30 bg-aqua/10 text-aqua"><Icon name="check" size={28} /></div>
         <h3 className="text-2xl font-bold">{tr("Messaggio inviato!")}</h3>
         <p className="text-white/60">{tr("Ti risponderemo entro 24 ore per fissare una call conoscitiva.")}</p>
@@ -85,7 +85,7 @@ export function ContactForm() {
   }
 
   return (
-    <form id="quote-form" onSubmit={handleSubmit} noValidate className="scroll-mt-24 rounded-2xl border border-white/10 bg-white/[0.03] p-8">
+    <form id="quote-form" onSubmit={handleSubmit} noValidate className="scroll-mt-24 rounded-3xl border border-white/10 bg-white/[0.03] p-8">
       <h3 className="text-xl font-bold mb-6">{tr("Raccontaci il tuo progetto")}</h3>
       <FormSelect className="mb-5" label={c.kind} value={kind} onChange={setKind} options={[{value:"general",label:c.general},{value:"stand",label:c.stand}]} />
       <div className="grid gap-4 md:grid-cols-2">

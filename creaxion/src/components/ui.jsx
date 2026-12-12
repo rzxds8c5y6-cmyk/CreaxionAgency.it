@@ -74,10 +74,10 @@ export function Container({ children, className = "" }) {
 }
 
 export function Button({ children, onClick, variant = "primary", type = "button", disabled = false, className = "" }) {
-  const base = "inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua focus-visible:ring-offset-2 focus-visible:ring-offset-black";
+  const base = "inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua focus-visible:ring-offset-2 focus-visible:ring-offset-black";
   const variants = {
-    primary:   "bg-aqua text-black hover:bg-aqua/85 active:scale-[0.98]",
-    secondary: "border border-white/20 text-white hover:border-white/40 hover:bg-white/5 active:scale-[0.98]",
+    primary:   "bg-aqua text-black hover:shadow-[0_0_32px_rgba(0,255,246,0.45)] hover:scale-[1.02] active:scale-[0.98]",
+    secondary: "border border-white/20 text-white hover:border-aqua hover:bg-white/5 active:scale-[0.98]",
   };
   return (
     <button type={type} onClick={onClick} disabled={disabled} className={`${base} ${variants[variant]} ${className}`}>
@@ -89,8 +89,8 @@ export function Button({ children, onClick, variant = "primary", type = "button"
 export function SectionTitle({ eyebrow, title, text, centered = false, as: Heading = "h2" }) {
   return (
     <div className={`max-w-3xl ${centered ? "mx-auto text-center" : ""}`}>
-      {eyebrow && <p className="mb-4 text-sm text-white/50">{eyebrow}</p>}
-      <Heading className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">{title}</Heading>
+      {eyebrow && <p className="mb-4 text-xs font-semibold uppercase tracking-[0.35em] text-aqua">{eyebrow}</p>}
+      <Heading className="text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{title}</Heading>
       {text && <p className="mt-5 text-lg leading-8 text-white/60">{text}</p>}
     </div>
   );

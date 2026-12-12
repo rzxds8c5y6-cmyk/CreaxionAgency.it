@@ -14,7 +14,7 @@ export function ProgettiPage({ setPage }) {
         />
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {projects().map(([title, client, category, summary]) => (
-            <article key={title} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-8">
+            <article key={title} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8">
               <Badge>{category}</Badge>
               <h3 className="mt-5 text-2xl font-bold">{title}</h3>
               <p className="mt-1 text-xs text-white/60 font-medium">{client}</p>

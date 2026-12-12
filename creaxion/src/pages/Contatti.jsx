@@ -19,7 +19,7 @@ export function ContattiPage() {
           <ContactForm />
           <div className="space-y-5">
             {contacts.map(([icon, title, text, href]) => (
-              <article key={title} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-7">
+              <article key={title} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-7">
                 <div className="mb-4 text-aqua"><Icon name={icon} /></div>
                 <h3 className="text-lg font-bold">{title}</h3>
                 {Array.isArray(text)
@@ -33,7 +33,7 @@ export function ContattiPage() {
                 }
               </article>
             ))}
-            <article className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-7">
+            <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-7">
               <h3 className="text-lg font-bold mb-4">{tr("Seguici")}</h3>
               <div className="flex gap-3">
                 <a href={INSTAGRAM_URL}

@@ -119,9 +119,9 @@ export function PreventivoPage({ setPage }) {
     return (
       <Container>
         <section className="mx-auto max-w-2xl scroll-mt-24 py-20">
-          <h1 ref={heading} tabIndex={-1} className="text-4xl font-bold leading-tight tracking-tight outline-none md:text-5xl">{t.title}</h1>
+          <h1 ref={heading} tabIndex={-1} className="text-4xl font-extrabold leading-tight tracking-tight outline-none md:text-5xl">{t.title}</h1>
           <p className="mt-5 text-lg leading-8 text-white/70">{t.text}</p>
-          <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-4 text-base font-semibold text-black hover:bg-aqua/85">
+          <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-4 text-base font-semibold text-black hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]">
             <Icon name="whatsapp" size={18} />{t.whatsapp}
           </a>
           <div className="mt-12 border-t border-white/10 pt-8">
@@ -151,7 +151,7 @@ export function PreventivoPage({ setPage }) {
     <Container>
       <section className="mx-auto max-w-2xl scroll-mt-24 py-16 md:py-20">
         <p className="text-sm font-semibold text-aqua">{c.eyebrow}</p>
-        <h1 className="mt-3 text-4xl font-bold leading-tight tracking-tight md:text-5xl">{c.title}</h1>
+        <h1 className="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{c.title}</h1>
         <p className="mt-4 text-lg leading-8 text-white/65">{c.intro}</p>
 
         <div className="mt-10" aria-hidden="true">

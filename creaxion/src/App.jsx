@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
-import { scrollToTop } from "./lib/smooth.js";
+import { refreshScroll, scrollToTop } from "./lib/smooth.js";
 import { applySeo } from "./seo.js";
 import { getAnalyticsConsent, notePage, setAnalyticsConsent, trackPageView, trackEvent } from "./lib/analytics.js";
 import { AgenziaPage } from "./pages/Agenzia.jsx";
@@ -116,6 +116,7 @@ export default function App({ initialLoc } = {}) {
     document.getElementById("main-content")?.focus({ preventScroll: true });
   }, [page, lang]);
 
+  useEffect(() => { refreshScroll(); }, [page]);
 
   // link con ancora (es. /marketing-digitale#adv): porta alla sezione dopo il render
   useEffect(() => {
@@ -155,13 +156,18 @@ export default function App({ initialLoc } = {}) {
   return (
     <div key={lang} className="min-h-screen bg-black text-white">
       <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-aqua focus:px-4 focus:py-2 focus:font-semibold focus:text-black">{tr("Vai al contenuto")}</a>
+      <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+        <div className="absolute -top-40 left-1/3 h-80 w-80 animate-[glowPulse_4s_ease-in-out_infinite] rounded-full bg-aqua/10 blur-3xl" />
+        <div className="absolute top-96 right-0 h-96 w-96 animate-[glowPulse_4s_ease-in-out_infinite_1.5s] rounded-full bg-violet/8 blur-3xl" />
+        <div className="absolute bottom-1/3 left-0 h-64 w-64 animate-[glowPulse_4s_ease-in-out_infinite_3s] rounded-full bg-aqua/6 blur-3xl" />
+      </div>
       <Header page={page} setPage={navigate} onSwitchLang={switchLang} />
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>
       <Footer page={page} setPage={navigate} onSwitchLang={switchLang} onOpenCookies={openCookiePreferences} />
       {/* pulsante WhatsApp fisso su mobile, non nelle pagine con un modulo (coprirebbe i pulsanti) */}
       {!showCookieBanner && scrolledPastHero && !["preventivo", "checklist", "contatti"].includes(page) && (
         <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={tr("Scrivici su WhatsApp")}
-          className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-aqua text-black shadow-lg shadow-black/40 hover:bg-aqua/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua md:hidden"
+          className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-aqua text-black shadow-lg shadow-black/40 hover:shadow-[0_0_32px_rgba(0,255,246,0.45)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua md:hidden"
           style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}>
           <Icon name="whatsapp" size={26} />
         </a>

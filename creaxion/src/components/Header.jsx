@@ -34,7 +34,7 @@ export function Header({ page, setPage, onSwitchLang }) {
         </nav>
         <div className="flex items-center gap-3">
           <LangSwitch page={page} onSwitch={onSwitchLang} className="hidden sm:flex" />
-          <Button variant="secondary" onClick={() => setPage("contatti")} className="hidden sm:inline-flex lg:hidden xl:inline-flex">{tr("Prenota una call")}</Button>
+          <Button onClick={() => setPage("contatti")} className="hidden sm:inline-flex lg:hidden xl:inline-flex">{tr("Prenota una call")}</Button>
           <button onClick={() => setOpen(!open)} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition hover:border-white/25 lg:hidden" aria-label={open ? tr("Chiudi menu") : tr("Apri menu")} aria-expanded={open}>
             <Icon name={open ? "close" : "menu"} size={18} />
           </button>

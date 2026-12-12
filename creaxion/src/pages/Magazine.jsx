@@ -3,12 +3,12 @@ import { MAGAZINE, ARTICLES, ARTICLE_KEYS, articleDate, ARTICLE_SOURCES } from "
 import { quoteHref } from "../quote.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 import { ChecklistBox } from "./Checklist.jsx";
-const action="inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black hover:bg-aqua/85 transition-colors";
+const action="inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black transition-shadow hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]";
 export function GuideDirectory({setPage,except,showTitle=true}) {
   const lang=getLang(),c=MAGAZINE[lang];
   return <section className="border-y border-white/10 py-16">
     {showTitle&&<SectionTitle title={except?c.related:c.guides}/>}
-    <div className="mt-8 grid gap-6 md:grid-cols-2">{ARTICLE_KEYS.filter(k=>k!==except).map(key=>{const a=ARTICLES[key][lang];return <NavLink key={key} page={key} onNavigate={setPage} className="card-glow block rounded-2xl border border-white/10 bg-white/[0.03] p-8">
+    <div className="mt-8 grid gap-6 md:grid-cols-2">{ARTICLE_KEYS.filter(k=>k!==except).map(key=>{const a=ARTICLES[key][lang];return <NavLink key={key} page={key} onNavigate={setPage} className="card-glow block rounded-3xl border border-white/10 bg-white/[0.03] p-8">
       <h3 className="flex items-start justify-between gap-4 text-xl font-bold">{a.title}<span className="shrink-0 text-aqua"><Icon name="arrow" size={16}/></span></h3><p className="mt-4 leading-7 text-white/60">{a.description}</p>
     </NavLink>;})}</div>
     {showTitle&&<NavLink page="magazine" onNavigate={setPage} className="mt-8 inline-block text-sm text-aqua hover:underline">{c.all}</NavLink>}
