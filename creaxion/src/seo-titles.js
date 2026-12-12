@@ -33,10 +33,10 @@ export const SHORT_TITLES = {
     "fr": "Stand pour AGRITECHNICA 2027"
   },
   "home": {
-    "it": "Comunicazione, eventi e stand a Roma",
-    "en": "Communication, events and exhibition stands in Rome",
-    "de": "Kommunikation, Events und Messebau in Rom",
-    "fr": "Communication, événements et stands à Rome"
+    "it": "Stand fieristici ed eventi aziendali in Italia",
+    "en": "Exhibition stands and corporate events in Italy",
+    "de": "Messestand und Firmenevents in Italien",
+    "fr": "Stands de salon et événements d'entreprise en Italie"
   },
   "servizi": {
     "it": "Branding, marketing, eventi e stand",

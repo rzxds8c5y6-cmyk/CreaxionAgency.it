@@ -31,7 +31,7 @@ export const META = {
     notfound: ["Page not found", "The page you're looking for doesn't exist or has moved."],
   },
   de: {
-    home: ["CreaXion Agency — Kommunikation, Events und Messestände in Rom", "Agentur für Kommunikation, Branding, Events, Kongresse und Messestände in Rom. Strategie, Kreativität und Performance, online wie offline, in mehreren Sprachen und Ländern."],
+    home: ["CreaXion Agency — Messestand und Firmenevents in Italien", "Messestand in Italien mit einem deutschsprachigen Ansprechpartner: Planung, Grafik, Firmenevents und Follow-up aus einer Hand."],
     agenzia: ["Agentur und Methode", "Das Team hinter CreaXion und unsere Arbeitsweise: Branding, Kommunikation, Events und Messestände – geführt von einer Methode: Think, Create, Convert."],
     servizi: ["Leistungen: Branding, Social Media, Werbung, Events und Messestände", "Branding, Social Media, Werbung, Websites, Events, Kongresse, Messestände, Druck und Messebau – alles unter einer kreativen Leitung."],
     eventi: ["Events, Kongresse und Messestände", "Wir planen und realisieren Firmenevents, Kongresse und Messestände in mehreren Sprachen und Ländern – mit Rundum-Service aus einer Hand."],
