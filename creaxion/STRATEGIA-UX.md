@@ -137,8 +137,8 @@ Formato: *Crediamo che [azione] per [chi] porti a [risultato]. Lo sapremo quando
 
 | Categoria | Segnale | Metrica | Stato |
 |---|---|---|---|
-| **Successo del compito** | Chi apre il configuratore lo completa | % completamento per passo | ❌ da aggiungere: evento per ogni passo |
-| **Adozione** | Chi arriva trova la strada per il preventivo | Richieste per pagina di partenza | ❌ da aggiungere: pagina di provenienza nell'evento `generate_lead` |
+| **Successo del compito** | Chi apre il configuratore lo completa | % completamento per passo | ✅ evento `quote_step` per ogni passo (da registrare in GA4, vedi ANALYTICS-DEPLOYMENT.md) |
+| **Adozione** | Chi arriva trova la strada per il preventivo | Richieste per pagina di partenza | ✅ `lead_source` negli eventi e `pagina_provenienza` nelle email Formspree |
 
 Felicità, coinvolgimento e ritorno per ora non servono: il sito non è un prodotto da usare ogni giorno.
 

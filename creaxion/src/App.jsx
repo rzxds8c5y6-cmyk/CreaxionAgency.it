@@ -3,7 +3,7 @@ import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
 import { scrollToTop } from "./lib/smooth.js";
 import { applySeo } from "./seo.js";
-import { getAnalyticsConsent, setAnalyticsConsent, trackPageView, trackEvent } from "./lib/analytics.js";
+import { getAnalyticsConsent, notePage, setAnalyticsConsent, trackPageView, trackEvent } from "./lib/analytics.js";
 import { AgenziaPage } from "./pages/Agenzia.jsx";
 import { ServiziPage } from "./pages/Servizi.jsx";
 import { EventiPage } from "./pages/Eventi.jsx";
@@ -105,6 +105,7 @@ export default function App({ initialLoc } = {}) {
   useEffect(() => {
     applySeo(page, lang);
     document.documentElement.lang = lang;
+    notePage();
     trackPageView();
   }, [page, lang]);
 

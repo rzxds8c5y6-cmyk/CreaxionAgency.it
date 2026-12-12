@@ -4,7 +4,9 @@ const DISABLE_KEY = "ga-disable-" + GA_ID;
 const HOST = "creaxionagency.it";
 const DENIED = { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };
 const GRANTED = { ...DENIED, analytics_storage: "granted" };
-const EVENTS = new Set(["generate_lead", "click_email", "click_phone", "click_whatsapp", "click_book_call", "download_checklist"]);
+const EVENTS = new Set(["generate_lead", "click_email", "click_phone", "click_whatsapp", "click_book_call", "download_checklist", "quote_step"]);
+// Parametri ammessi negli eventi: solo percorsi del sito e codici, mai dati personali.
+const PARAMS = new Set(["lead_source", "form", "step_number", "step_name"]);
 let initialized = false;
 let lastPage = "";
 let sessionChoice = null;
@@ -95,7 +97,30 @@ export function trackPageView() {
   });
 }
 
-export function trackEvent(eventName) {
+export function trackEvent(eventName, params = {}) {
   if (!EVENTS.has(eventName) || !eligible() || !initialized || window[DISABLE_KEY]) return;
-  window.gtag("event", eventName, { send_to: GA_ID, page_location: pageLocation() });
+  const extra = Object.fromEntries(Object.entries(params).filter(([k, v]) => PARAMS.has(k) && (typeof v === "string" || typeof v === "number")));
+  window.gtag("event", eventName, { send_to: GA_ID, page_location: pageLocation(), ...extra });
+}
+
+// Pagina interna da cui si è arrivati alla pagina attuale (solo in memoria, nessun cookie).
+// Serve a sapere da dove parte una richiesta: home, landing, articolo…
+let currentPath = "";
+function sameSiteReferrerPath() {
+  try {
+    const ref = document.referrer ? new URL(document.referrer) : null;
+    return ref && ref.origin === window.location.origin && ref.pathname !== window.location.pathname ? ref.pathname : "";
+  } catch { return ""; }
+}
+let previousPath = "";
+export function notePage() {
+  if (typeof window === "undefined") return;
+  const path = window.location.pathname;
+  if (path === currentPath) return;
+  // primo caricamento: se si arriva da un'altra pagina del sito (link che ricarica la pagina), usa il referrer
+  previousPath = currentPath || sameSiteReferrerPath();
+  currentPath = path;
+}
+export function leadSource() {
+  return previousPath || "(ingresso diretto)";
 }

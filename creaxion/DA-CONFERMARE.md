@@ -53,3 +53,8 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 - **Pagina Eventi**: confermare i servizi elencati (sede, inviti e iscrizioni, regia, foto/video, gadget, follow-up) e che seguiamo eventi anche all'estero.
 - **5 nuovi articoli** (16 settimane, follow-up 48 ore, stand aperto/chiuso, 6 segnali d'allarme, fiere in Italia per aziende estere), tutti datati 12/12/2026. Il «48 ore» è presentato come nostro consiglio, non come dato. Deciso il 12/12/2026: si pubblicano tutti insieme.
 - L'articolo «6 segnali d'allarme» dice «Noi indichiamo sempre quando un'immagine è un esempio»: va mantenuto vero su tutto il sito.
+
+## Misurazione (dopo la pubblicazione)
+
+- In GA4 registrare le dimensioni personalizzate lead_source, form, step_name, step_number (istruzioni in ANALYTICS-DEPLOYMENT.md).
+- Le email di Formspree ora contengono «pagina_provenienza» (la pagina del sito da cui parte la richiesta). Non è un dato personale, ma valutare se citarlo nell'informativa privacy.

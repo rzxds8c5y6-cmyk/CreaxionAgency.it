@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { getLang, tr } from "../i18n.js";
 import { Button, Icon } from "./ui.jsx";
 import { FormSelect } from "./FormSelect.jsx";
-import { trackEvent } from "../lib/analytics.js";
+import { leadSource, trackEvent } from "../lib/analytics.js";
 import { pathFor } from "../routes.js";
 import { FAIRS, FAIR_KEYS } from "../fairs.js";
 import { QUOTE_COPY, SERVICE_IDS, emptyQuote, quoteFromSearch, quotePayload } from "../quote.js";
@@ -46,11 +46,11 @@ export function ContactForm() {
       const res = await fetch("https://formspree.io/f/mgorqden", {
         method: "POST",
         headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ ...form, ...quotePayload(kind,details), lingua: getLang() }),
+        body: JSON.stringify({ ...form, ...quotePayload(kind,details), lingua: getLang(), pagina_provenienza: leadSource() }),
       });
       if (!res.ok) throw new Error("Errore");
       setStatus("success");
-      trackEvent("generate_lead");
+      trackEvent("generate_lead", { form: "contatti", lead_source: leadSource() });
       setForm({ nome: "", azienda: "", email: "", telefono: "", messaggio: "", privacy: false });
       setErrors({});
       setDetails(emptyQuote());

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { getLang } from "../i18n.js";
 import { pathFor } from "../routes.js";
-import { trackEvent } from "../lib/analytics.js";
+import { leadSource, trackEvent } from "../lib/analytics.js";
 import { whatsappUrl } from "../social.js";
 import { FAIRS, FAIR_KEYS } from "../fairs.js";
 import { CONFIG, NEEDS, BUDGETS, CONTACT_LANGS } from "../configurator.js";
@@ -44,6 +44,11 @@ export function PreventivoPage({ setPage }) {
     const fair = new URLSearchParams(window.location.search).get("fair") || "";
     if (Object.hasOwn(FAIRS, fair)) setData((d) => ({ ...d, fair, needs: d.needs.length ? d.needs : ["stand"] }));
   }, []);
+  // un evento per ogni passo raggiunto: mostra dove le persone abbandonano il configuratore
+  useEffect(() => {
+    if (status === "success") return;
+    trackEvent("quote_step", { step_number: step + 1, step_name: STEPS[step], lead_source: leadSource() });
+  }, [step, status]);
   // a ogni cambio di passo il focus va al titolo del passo (tastiera e screen reader)
   useEffect(() => {
     if (!moved.current) return;
@@ -97,12 +102,13 @@ export function PreventivoPage({ setPage }) {
           nome: data.nome, azienda: data.azienda, email: data.email, telefono: data.telefono, messaggio: data.messaggio,
           consenso_privacy: true,
           lingua_sito: lang,
+          pagina_provenienza: leadSource(),
         }),
       });
       if (!res.ok) throw new Error("send failed");
       moved.current = true;
       setStatus("success");
-      trackEvent("generate_lead");
+      trackEvent("generate_lead", { form: "configuratore", lead_source: leadSource() });
     } catch {
       setStatus("error");
     } finally { sending.current = false; }

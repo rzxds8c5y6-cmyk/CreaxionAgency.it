@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { getLang } from "../i18n.js";
 import { pathFor } from "../routes.js";
 import { quoteHref } from "../quote.js";
-import { trackEvent } from "../lib/analytics.js";
+import { leadSource, trackEvent } from "../lib/analytics.js";
 import { CHECKLIST, CHECKLIST_PDF } from "../checklist.js";
 import { Button, Container, Icon, NavLink, SectionTitle } from "../components/ui.jsx";
 
@@ -37,6 +37,7 @@ function ChecklistForm() {
         body: JSON.stringify({
           _subject: "Download checklist fiera",
           tipo_richiesta: "checklist_fiera",
+          pagina_provenienza: leadSource(),
           nome: form.nome, azienda: form.azienda, email: form.email,
           consenso_privacy: true,
           consenso_marketing: form.marketing ? "sì" : "no",
@@ -45,7 +46,7 @@ function ChecklistForm() {
       });
       if (!res.ok) throw new Error("send failed");
       setStatus("success");
-      trackEvent("download_checklist");
+      trackEvent("download_checklist", { lead_source: leadSource() });
       // il PDF arriva comunque, con o senza consenso marketing
       const a = document.createElement("a");
       a.href = CHECKLIST_PDF; a.download = ""; document.body.appendChild(a); a.click(); a.remove();
