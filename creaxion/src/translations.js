@@ -89,6 +89,7 @@ export const entries = [
   ["Comunicazione, eventi e fiere", "Communication, events and trade shows", "Kommunikation, Events und Messen", "Communication, événements et salons"],
   ["Costruiamo brand che si fanno notare.", "We build brands that stand out.", "Wir bauen Marken, die auffallen.", "Nous construisons des marques qui se démarquent."],
   ["E che vendono.", "And drive sales.", "Und Umsatz bringen.", "Et qui font vendre."],
+  ["Brand, eventi e stand fieristici.", "Brand, events and exhibition stands.", "Marke, Events und Messestände.", "Marque, événements et stands de salon."],
   ["Dalla strategia alla realizzazione, progettiamo comunicazione, eventi e fiere, online e offline, che generano risultati concreti per la tua azienda.", "From strategy through to delivery, we create communication, events and trade show presences – online and offline – that deliver measurable results for your business.", "Von der Strategie bis zur Umsetzung entwickeln wir Kommunikation, Events und Messeauftritte, online wie offline, die für Ihr Unternehmen messbare Ergebnisse liefern.", "De la stratégie à la réalisation, nous concevons communication, événements et présence sur les salons, en ligne comme hors ligne, pour des résultats concrets au service de votre entreprise."],
   ["Scopri come lavoriamo", "See how we work", "So arbeiten wir", "Découvrir notre méthode"],
   // Cerchio 360 e fascia eventi

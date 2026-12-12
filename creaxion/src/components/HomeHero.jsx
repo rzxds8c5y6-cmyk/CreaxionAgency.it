@@ -74,8 +74,8 @@ export function HomeHero({ setPage }) {
       <Container className="flex flex-1 flex-col items-center justify-center py-16 text-center">
         <Badge>Think. Create. Convert.</Badge>
         <h1 className="mt-6 max-w-5xl text-[clamp(2.75rem,7.4vw,6rem)] font-extrabold leading-[1.02] tracking-tight">
-          <SplitText tag="span" text={tr("Costruiamo brand che si fanno notare.")} textAlign="center" splitType="words" delay={35} duration={0.55} trigger="load" rootMargin="0px" className="block" />
-          <span className="hero-accent mt-2 block bg-gradient-to-r from-aqua to-violet bg-clip-text pb-2 text-transparent">{tr("E che vendono.")}</span>
+          <span lang="en" className="block"><SplitText tag="span" text="Be impossible to ignore." textAlign="center" splitType="words" delay={35} duration={0.55} trigger="load" rootMargin="0px" className="block" /></span>
+          <span className="hero-accent mt-3 block text-[0.55em] leading-tight bg-gradient-to-r from-aqua to-violet bg-clip-text pb-2 text-transparent">{tr("Brand, eventi e stand fieristici.")}</span>
         </h1>
         <div className="hero-rest mt-6 h-8 text-xl font-medium text-aqua">
           {still ? heroLines()[0] : <TextType text={heroLines()} typingSpeed={45} deletingSpeed={25} pauseDuration={1600} cursorCharacter="_" startOnVisible />}
