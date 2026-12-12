@@ -139,9 +139,9 @@ export function FoundersSection() {
     <section className="py-20">
       <SectionTitle
         eyebrow={tr("Chi siamo")}
-        title={<>{tr("Le persone dietro")}{" "}<span className="text-aqua">CreaXion.</span></>}
+        title={<>{tr("Le persone dietro")}{" "}CreaXion.</>}
         text={tr(
-          "Due professionisti con una visione comune: costruire brand che lasciano il segno e generano risultati concreti."
+          "Ennio e Paola seguono personalmente ogni progetto, dal primo contatto al follow-up dopo la fiera."
         )}
       />
       <div className="mt-12 grid gap-8 md:grid-cols-2 max-w-4xl">
@@ -158,7 +158,7 @@ export function FoundersSection() {
             </div>
             <div className="p-7">
               <h3 className="text-2xl font-bold">{f.name}</h3>
-              <p className="mt-1 text-sm font-semibold text-aqua">{f.role}</p>
+              <p className="mt-1 text-sm font-medium text-white/60">{f.role}</p>
               <p className="mt-4 leading-7 text-white/60">{f.bio}</p>
             </div>
           </article>

@@ -78,7 +78,7 @@ export function Timeline() {
         {c.steps.map(([when, what, phase], i) => (
           <li key={when} className="flex flex-col bg-black p-7">
             <div className="flex items-baseline justify-between gap-4">
-              <span className="text-sm font-semibold text-white/40">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-sm font-semibold text-white/60">{String(i + 1).padStart(2, "0")}</span>
               <span className={`text-sm font-bold ${PHASES[phase][1]}`}>{PHASES[phase][0]}</span>
             </div>
             <h3 className="mt-6 text-xl font-bold">{when}</h3>
@@ -143,7 +143,7 @@ export function HomeFaq({ setPage }) {
           <details key={q} className="group py-5">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
               {q}
-              <span className="shrink-0 text-aqua transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              <span className="shrink-0 text-white/50 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
             </summary>
             <p className="mt-4 leading-7 text-white/65">{a}</p>
           </details>

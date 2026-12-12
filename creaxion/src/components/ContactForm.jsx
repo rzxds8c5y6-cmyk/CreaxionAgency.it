@@ -64,7 +64,7 @@ export function ContactForm() {
     <div className={span ? "md:col-span-2" : ""}>
       <input type={type} name={key} aria-label={placeholder} autoComplete={key==="nome"?"name":key==="azienda"?"organization":key==="email"?"email":key==="telefono"?"tel":"off"} value={form[key]} placeholder={placeholder}
         onChange={(ev) => { setForm((f) => ({ ...f, [key]: ev.target.value })); setErrors((er) => ({ ...er, [key]: "" })); }}
-        className={`w-full rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors[key] ? "border-red-400/60" : "border-white/10"}`}
+        className={`w-full rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/50 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors[key] ? "border-red-400/60" : "border-white/10"}`}
       />
       {errors[key] && <p className="mt-1.5 text-xs text-red-400">{errors[key]}</p>}
     </div>
@@ -111,7 +111,7 @@ export function ContactForm() {
         <div className="md:col-span-2">
           <textarea name="messaggio" aria-label={c.message} value={form.messaggio} placeholder={tr("Di cosa hai bisogno? Raccontaci il tuo progetto... *")}
             onChange={(ev) => { setForm((f) => ({ ...f, messaggio: ev.target.value })); setErrors((er) => ({ ...er, messaggio: "" })); }}
-            rows={5} className={`w-full resize-none rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors.messaggio ? "border-red-400/60" : "border-white/10"}`}
+            rows={5} className={`w-full resize-none rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/50 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors.messaggio ? "border-red-400/60" : "border-white/10"}`}
           />
           {errors.messaggio && <p className="mt-1.5 text-xs text-red-400">{errors.messaggio}</p>}
         </div>

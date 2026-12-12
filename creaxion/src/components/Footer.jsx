@@ -22,37 +22,37 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
       <Container className="grid gap-10 py-14 lg:grid-cols-4">
         <div>
           <Logo size="lg" href={pathFor("home", getLang())} onClick={() => setPage("home")} />
-          <p className="mt-4 text-sm leading-6 text-white/50">{tr("Agenzia di comunicazione, branding, eventi e marketing online e offline.")}</p>
+          <p className="mt-4 text-sm leading-6 text-white/50">{tr("Stand fieristici ed eventi aziendali in Italia. Un solo referente, in italiano, inglese e tedesco.")}</p>
           <div className="mt-5 flex gap-3">
             <a href={INSTAGRAM_URL}
               target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 hover:border-aqua/30 hover:text-aqua transition-colors">
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 text-white/60 hover:border-aqua/30 hover:text-aqua transition-colors">
               <Icon name="instagram" size={16} />
             </a>
             <a href={LINKEDIN_URL}
               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-white/40 hover:border-aqua/30 hover:text-aqua transition-colors">
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/10 text-white/60 hover:border-aqua/30 hover:text-aqua transition-colors">
               <Icon name="linkedin" size={16} />
             </a>
           </div>
         </div>
         <div>
-          <h3 className="text-sm font-medium text-white/35">{tr("Link")}</h3>
-          <ul className="mt-4 space-y-2.5">
+          <h3 className="text-sm font-medium text-white/60">{tr("Link")}</h3>
+          <ul className="mt-2">
             {[...pages(),["magazine",MAGAZINE[getLang()].label],["partnerships",tr("Collaborazioni tra agenzie")]].map(([key, label]) => (
-              <li key={key}><NavLink page={key} onNavigate={setPage} className="text-sm text-white/55 hover:text-white transition-colors">{label}</NavLink></li>
+              <li key={key}><NavLink page={key} onNavigate={setPage} className="inline-block py-3 lg:py-1.5 text-sm text-white/55 hover:text-white transition-colors">{label}</NavLink></li>
             ))}
           </ul>
         </div>
         <div>
-          <h3 className="text-sm font-medium text-white/35">{tr("Servizi")}</h3>
-          <ul className="mt-4 space-y-2.5 text-sm text-white/55">
+          <h3 className="text-sm font-medium text-white/60">{tr("Servizi")}</h3>
+          <ul className="mt-2 text-sm text-white/55 [&_a]:inline-block [&_a]:py-3 lg:[&_a]:py-1.5">
             {[["Branding","branding"], ["Social Media","digital","social"], [tr("ADV"),"digital","adv"], [tr("Siti web"),"digital","siti-web"], [tr("Eventi e congressi"),"eventi"], [tr("Stand fieristici"),"stand"], [tr("Stampe"),"print"]].map(([s,key,hash]) => <li key={s}><NavLink page={key} hash={hash} onNavigate={setPage} className="hover:text-aqua transition-colors">{s}</NavLink></li>)}
           </ul>
         </div>
         <div>
-          <h3 className="text-sm font-medium text-white/35">{tr("Contatti")}</h3>
-          <ul className="mt-4 space-y-2.5 text-sm">
+          <h3 className="text-sm font-medium text-white/60">{tr("Contatti")}</h3>
+          <ul className="mt-2 text-sm [&_a]:inline-block [&_a]:py-3 lg:[&_a]:py-1.5 [&>li:last-child]:py-3">
             <li><a href="mailto:info@creaxionagency.it" className="text-white/55 hover:text-aqua transition-colors">info@creaxionagency.it</a></li>
             <li><a href="tel:+393317839690" className="text-white/55 hover:text-aqua transition-colors">331 783 9690</a></li>
             <li><a href="tel:+393896205964" className="text-white/55 hover:text-aqua transition-colors">389 620 5964</a></li>
@@ -61,12 +61,12 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
           </ul>
         </div>
       </Container>
-      <div className="border-t border-white/10 py-5">
-        <Container className="flex flex-col gap-2 text-xs text-white/30 sm:flex-row sm:justify-between sm:items-center">
+      <div className="border-t border-white/10 pb-24 pt-5 md:py-5">
+        <Container className="flex flex-col gap-2 text-xs text-white/60 sm:flex-row sm:justify-between sm:items-center">
           <span>© {year}{" "}{tr("CreaXion Agency di Schweizer Ennio Federico. Tutti i diritti riservati.")}</span>
-          <div className="flex flex-wrap gap-4">
-            <NavLink page="privacy" onNavigate={setPage} className="hover:text-aqua transition-colors">{tr("Privacy Policy")}</NavLink>
-            <button type="button" onClick={onOpenCookies} className="hover:text-aqua transition-colors">{cookieCopy().settings}</button>
+          <div className="flex flex-wrap items-center gap-x-4">
+            <NavLink page="privacy" onNavigate={setPage} className="py-3 hover:text-white transition-colors">{tr("Privacy Policy")}</NavLink>
+            <button type="button" onClick={onOpenCookies} className="py-3 hover:text-white transition-colors">{cookieCopy().settings}</button>
             <LangSwitch page={page} onSwitch={onSwitchLang} />
             <span>{tr("P.IVA 18247171004")}</span>
           </div>

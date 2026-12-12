@@ -43,7 +43,7 @@ export function EventiPage({ setPage }) {
         <ol className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 md:grid-cols-5">
           {c.process.map(([title, text], i) => (
             <li key={title} className="bg-black p-6">
-              <span className="text-sm font-semibold text-white/40">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-sm font-semibold text-white/60">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-4 text-lg font-bold">{title}</h3>
               <p className="mt-2 text-sm leading-6 text-white/60">{text}</p>
             </li>
@@ -61,7 +61,7 @@ export function EventiPage({ setPage }) {
           {c.faq.map(([q, a]) => (
             <details key={q} className="group py-5">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
-                {q}<span className="shrink-0 text-aqua transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                {q}<span className="shrink-0 text-white/50 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
               </summary>
               <p className="mt-4 leading-7 text-white/65">{a}</p>
             </details>

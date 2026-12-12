@@ -7,7 +7,7 @@ import { CHECKLIST, CHECKLIST_PDF } from "../checklist.js";
 import { Button, Container, Icon, NavLink, SectionTitle } from "../components/ui.jsx";
 
 const copy = () => CHECKLIST[getLang()] || CHECKLIST.it;
-const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
+const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/50 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
 
 // ─── FORM ─────────────────────────────────────────────────────────────────────────
 

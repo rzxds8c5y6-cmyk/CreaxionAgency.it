@@ -38,6 +38,14 @@ function initialLocation() {
 export default function App({ initialLoc } = {}) {
   const [loc, setLoc] = useState(() => initialLoc ?? initialLocation());
   const [showCookieBanner, setShowCookieBanner] = useState(false);
+  // il pulsante WhatsApp fisso compare dopo l'hero, per non duplicare quello in pagina
+  const [scrolledPastHero, setScrolledPastHero] = useState(false);
+  useEffect(() => {
+    const onScroll = () => setScrolledPastHero(window.scrollY > window.innerHeight * 0.8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   useEffect(() => {
     setShowCookieBanner(!["granted", "denied"].includes(getAnalyticsConsent()));
   }, []);
@@ -150,7 +158,7 @@ export default function App({ initialLoc } = {}) {
       <main className="relative outline-none" id="main-content" tabIndex={-1}>{renderPage()}</main>
       <Footer page={page} setPage={navigate} onSwitchLang={switchLang} onOpenCookies={openCookiePreferences} />
       {/* pulsante WhatsApp fisso su mobile, non nelle pagine con un modulo (coprirebbe i pulsanti) */}
-      {!showCookieBanner && !["preventivo", "checklist", "contatti"].includes(page) && (
+      {!showCookieBanner && scrolledPastHero && !["preventivo", "checklist", "contatti"].includes(page) && (
         <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={tr("Scrivici su WhatsApp")}
           className="fixed right-4 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-aqua text-black shadow-lg shadow-black/40 hover:bg-aqua/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aqua md:hidden"
           style={{ bottom: "max(1rem, env(safe-area-inset-bottom))" }}>

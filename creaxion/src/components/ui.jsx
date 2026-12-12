@@ -124,7 +124,7 @@ export function LangSwitch({ page, onSwitch, className = "" }) {
         <a key={l} href={pathFor(page === "notfound" ? "home" : page, l)} hrefLang={l} lang={l} title={LANG_NAMES[l]}
           aria-current={l === cur ? "true" : undefined}
           onClick={(e) => { if (isModifiedClick(e)) return; e.preventDefault(); onSwitch(l); }}
-          className={`rounded px-2 py-1 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua ${l === cur ? "bg-aqua/15 text-aqua" : "text-white/55 hover:text-white"}`}>
+          className={`inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded lg:min-h-0 lg:min-w-0 lg:px-2 lg:py-1 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua ${l === cur ? "bg-aqua/15 text-aqua" : "text-white/55 hover:text-white"}`}>
           {l.toUpperCase()}
         </a>
       ))}

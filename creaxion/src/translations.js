@@ -123,7 +123,7 @@ export const entries = [
   // Agenzia
   ["Chi siamo", "About us", "Über uns", "Qui sommes-nous"],
   ["Le persone dietro", "The people behind", "Die Menschen hinter", "Les visages derrière"],
-  ["Due professionisti con una visione comune: costruire brand che lasciano il segno e generano risultati concreti.", "Two professionals with one shared vision: building brands that leave a mark and deliver real results.", "Zwei Profis, eine gemeinsame Vision: Marken aufbauen, die Eindruck hinterlassen und messbare Ergebnisse bringen.", "Deux professionnels, une vision commune\u00a0: construire des marques qui marquent les esprits et produisent des résultats concrets."],
+  ["Ennio e Paola seguono personalmente ogni progetto, dal primo contatto al follow-up dopo la fiera.", "Ennio and Paola personally handle every project, from the first contact to the follow-up after the fair.", "Ennio und Paola betreuen jedes Projekt persönlich – vom ersten Kontakt bis zum Follow-up nach der Messe.", "Ennio et Paola suivent personnellement chaque projet, du premier contact au suivi après le salon."],
   ["Pronto a far", "Ready to", "Bereit, Ihre Marke", "Prêt à faire"],
   ["crescere", "grow", "wachsen", "grandir"],
   ["il tuo brand?", "your brand?", "zu lassen?", "votre marque\u00a0?"],
@@ -195,7 +195,7 @@ export const entries = [
   ["Seguici", "Follow us", "Folgen Sie uns", "Suivez-nous"],
   ["Scrivici su WhatsApp", "Message us on WhatsApp", "Schreiben Sie uns auf WhatsApp", "Écrivez-nous sur WhatsApp"],
   // Footer, cookie, pagine di servizio
-  ["Agenzia di comunicazione, branding, eventi e marketing online e offline.", "Communication, branding, events and marketing agency – online and offline.", "Agentur für Kommunikation, Branding, Events und Marketing – online und offline.", "Agence de communication, branding, événementiel et marketing, en ligne et hors ligne."],
+  ["Stand fieristici ed eventi aziendali in Italia. Un solo referente, in italiano, inglese e tedesco.", "Exhibition stands and corporate events in Italy. One point of contact, in Italian, English and German.", "Messestände und Firmenevents in Italien. Ein Ansprechpartner – auf Italienisch, Englisch und Deutsch.", "Stands de salon et événements d'entreprise en Italie. Un seul interlocuteur, en italien, anglais et allemand."],
   ["Link", "Links", "Links", "Liens"],
   ["Siti web", "Websites", "Websites", "Sites web"],
   ["Stampe", "Print", "Druck", "Impression"],

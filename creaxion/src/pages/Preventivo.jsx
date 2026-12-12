@@ -10,7 +10,7 @@ import { FormSelect } from "../components/FormSelect.jsx";
 
 const STEPS = ["needs", "event", "size", "budget", "lang", "contact"];
 const copy = () => CONFIG[getLang()] || CONFIG.it;
-const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
+const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/50 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
 const choiceClass = (on) => `flex min-h-[3.5rem] w-full cursor-pointer items-center gap-3 rounded-2xl border px-5 py-3 text-left text-base transition-colors ${on ? "border-aqua bg-aqua/10 text-white" : "border-white/15 text-white/80 hover:border-white/40"}`;
 
 const initialData = (lang) => ({

@@ -17,7 +17,7 @@ export function ProgettiPage({ setPage }) {
             <article key={title} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-8">
               <Badge>{category}</Badge>
               <h3 className="mt-5 text-2xl font-bold">{title}</h3>
-              <p className="mt-1 text-xs text-white/40 font-medium">{client}</p>
+              <p className="mt-1 text-xs text-white/60 font-medium">{client}</p>
               <p className="mt-5 leading-7 text-white/55">{summary}</p>
             </article>
           ))}

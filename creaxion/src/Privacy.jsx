@@ -53,7 +53,7 @@ export function PrivacyPolicy() {
           </div>
         ))}
 
-        <p className="mt-8 text-xs text-white/35">Ultimo aggiornamento: Dicembre 2026</p>
+        <p className="mt-8 text-xs text-white/60">Ultimo aggiornamento: Dicembre 2026</p>
       </section>
     </div>
   );

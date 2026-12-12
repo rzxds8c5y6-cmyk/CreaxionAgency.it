@@ -59,7 +59,7 @@ export function HomeHero() {
         <figure className="hero-in [animation-delay:80ms]">
           <div className="hidden sm:block"><HallPlan /></div>
           <div className="rounded-2xl border border-white/10 p-4 sm:hidden"><HallPlan compact /></div>
-          <figcaption className="mt-3 text-sm text-white/40">{t.note}</figcaption>
+          <figcaption className="mt-3 text-sm text-white/60">{t.note}</figcaption>
         </figure>
       </Container>
     </section>
