@@ -1,4 +1,5 @@
 import { ChecklistBox } from "./Checklist.jsx";
+import { HallPlan, PLAN } from "../components/HallPlan.jsx";
 import { imageAlt } from "../image-alt.js";
 import { getLang, tr } from "../i18n.js";
 import { quoteHref } from "../quote.js";
@@ -20,9 +21,13 @@ export function ExhibitionPage({ setPage }) {
             <a href={quoteHref(getLang())} className="inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black transition-shadow hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]">{c.cta}<Icon name="arrow" size={16} /></a>
           </div>
         </div>
-        <div className="overflow-hidden rounded-3xl border border-white/10">
-          <img src="/offline/expo.jpg" alt={imageAlt("expo")} decoding="async" className="aspect-[4/3] w-full object-cover" />
-        </div>
+        <figure>
+          <div className="rounded-3xl border border-white/10 bg-black/50 p-4 shadow-[0_0_80px_-20px_rgba(0,255,246,0.35)] sm:p-6">
+            <div className="hidden sm:block"><HallPlan /></div>
+            <div className="sm:hidden"><HallPlan compact /></div>
+          </div>
+          <figcaption className="mt-3 text-sm text-white/60">{(PLAN[getLang()] || PLAN.it).note}</figcaption>
+        </figure>
       </section>
       <section className="border-y border-white/10 py-20">
         <SectionTitle title={c.heading} />

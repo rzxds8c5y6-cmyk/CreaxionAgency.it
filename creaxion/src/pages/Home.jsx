@@ -10,7 +10,7 @@ import { AudienceCards, Benefits, FinalCta, HomeFaq, Timeline, TrustSection } fr
 export function HomePage({ setPage }) {
   return (
     <>
-      <HomeHero />
+      <HomeHero setPage={setPage} />
       <Container className="relative z-10">
         <AudienceCards setPage={setPage} />
         <Benefits />
