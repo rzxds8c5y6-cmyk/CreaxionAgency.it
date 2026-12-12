@@ -146,6 +146,12 @@ export const SHORT_TITLES = {
     "de": "Messebauer auswählen: 6 Warnsignale",
     "fr": "Choisir son standiste : 6 signaux d'alerte"
   },
+  "article_promo": {
+    "it": "Promuovere la presenza in fiera: prima e dopo",
+    "en": "Promoting your trade fair presence",
+    "de": "Messeauftritt bewerben: vorher und nachher",
+    "fr": "Promouvoir sa présence sur un salon"
+  },
   "article_events": {
     "it": "Organizzare un evento aziendale in Italia",
     "en": "Organising a corporate event in Italy",

@@ -1110,10 +1110,140 @@ export const ARTICLES = {
         ]
       ]
     }
+  },
+  "article_promo": {
+    "it": {
+      "slug": "promuovere-presenza-in-fiera",
+      "title": "Come promuovere la presenza in fiera: prima, durante e dopo",
+      "description": "Come far sapere ai clienti che sarete in fiera: messaggi, inviti, social, contenuti durante l'evento e comunicazione dopo la chiusura.",
+      "intro": "Uno stand ben fatto non basta se i visitatori giusti non sanno che ci siete. La comunicazione inizia settimane prima della fiera e continua dopo la chiusura. Qui trovi l'ordine che consigliamo: le indicazioni pratiche sono nostre, i riferimenti all'AUMA sono indicati.",
+      "sections": [
+        [
+          "Prima i messaggi, poi i canali",
+          "L'AUMA, l'associazione tedesca del settore fieristico, suggerisce di definire nel concetto di partecipazione obiettivi, messaggi e misure, e di scegliere canali e media in base agli obiettivi. In pratica: decidi una o due cose da dire, a chi, e solo dopo dove dirle."
+        ],
+        [
+          "Invita chi conta, con nome e numero dello stand",
+          "Scrivi ai clienti e ai contatti che vuoi incontrare con un invito personale: padiglione, numero dello stand, giorni e un motivo concreto per passare, come una novità o una demo. Proponi un appuntamento invece di un generico «vieni a trovarci»."
+        ],
+        [
+          "Usa i canali che hai già",
+          "Firma delle email, una pagina o un banner sul sito, post su LinkedIn e sugli altri social nelle settimane prima della fiera, con lo stesso visual dello stand. L'AUMA consiglia un mix mirato di formati analogici e digitali per aumentare la portata."
+        ],
+        [
+          "Durante la fiera, racconta poco ma spesso",
+          "Foto dello stand, brevi video, una presentazione, un ospite. Bastano contenuti semplici pubblicati ogni giorno, preparati con un piano e un formato già pronti, così il team allo stand non perde tempo."
+        ],
+        [
+          "Dopo la chiusura, chiudi il cerchio",
+          "Un post di ringraziamento con le foto migliori, un riepilogo per chi non è passato e i messaggi personali ai contatti raccolti. I contenuti girati in fiera servono anche nei mesi successivi."
+        ],
+        [
+          "Collega tutto allo stesso racconto",
+          "Inviti, social, stand, materiali stampati e follow-up dovrebbero sembrare parte della stessa campagna. L'AUMA ricorda che tutte le misure vanno collegate tra loro: è la parte che più spesso si perde quando ogni fornitore lavora per conto suo."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "promoting-your-trade-fair-presence",
+      "title": "How to promote your trade fair presence: before, during and after",
+      "description": "How to let customers know you will be at the fair: messages, invitations, social media, content during the event and communication afterwards.",
+      "intro": "A well-built stand is not enough if the right visitors do not know you are there. Communication starts weeks before the fair and continues after it closes. Here is the order we recommend: the practical advice is ours, references to AUMA are marked.",
+      "sections": [
+        [
+          "Messages first, then channels",
+          "AUMA, the German trade fair industry association, suggests defining objectives, messages and measures in the participation concept and choosing channels and media according to the objectives. In practice: decide one or two things to say, to whom, and only then where to say them."
+        ],
+        [
+          "Invite the people who matter, with hall and stand number",
+          "Write to the customers and contacts you want to meet with a personal invitation: hall, stand number, days and a concrete reason to stop by, such as a new product or a demo. Suggest an appointment rather than a generic “come and see us”."
+        ],
+        [
+          "Use the channels you already have",
+          "Email signatures, a page or banner on your website, posts on LinkedIn and other social media in the weeks before the fair, with the same visual as the stand. AUMA recommends a targeted mix of analogue and digital formats to increase reach."
+        ],
+        [
+          "During the fair, post little but often",
+          "Stand photos, short videos, a presentation, a guest. Simple content published every day is enough, prepared with a plan and ready-made formats so the stand team does not lose time."
+        ],
+        [
+          "After the fair, close the loop",
+          "A thank-you post with the best photos, a recap for those who did not visit and personal messages to the contacts you collected. Content filmed at the fair is useful for months afterwards."
+        ],
+        [
+          "Tie everything to one story",
+          "Invitations, social media, stand, printed materials and follow-up should feel like parts of the same campaign. AUMA points out that all measures should be interlinked: this is what most often gets lost when every supplier works on their own."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messeauftritt-bewerben",
+      "title": "Messeauftritt bewerben: vor, während und nach der Messe",
+      "description": "So erfahren Ihre Kunden, dass Sie auf der Messe sind: Botschaften, Einladungen, Social Media, Inhalte während der Messe und Kommunikation danach.",
+      "intro": "Ein guter Messestand reicht nicht, wenn die richtigen Besucher nicht wissen, dass Sie da sind. Die Kommunikation beginnt Wochen vor der Messe und geht nach Messeschluss weiter. Hier ist die Reihenfolge, die wir empfehlen: Die praktischen Hinweise stammen von uns, Verweise auf den AUMA sind gekennzeichnet.",
+      "sections": [
+        [
+          "Erst die Botschaften, dann die Kanäle",
+          "Der AUMA, der Verband der deutschen Messewirtschaft, empfiehlt, im Beteiligungskonzept Ziele, Botschaften und Maßnahmen festzulegen und Kanäle und Medien nach den Zielen auszuwählen. Praktisch heißt das: ein oder zwei Aussagen festlegen, für wen, und erst dann, wo."
+        ],
+        [
+          "Die Richtigen einladen, mit Halle und Standnummer",
+          "Schreiben Sie den Kunden und Kontakten, die Sie treffen möchten, eine persönliche Einladung: Halle, Standnummer, Tage und ein konkreter Grund für den Besuch, etwa eine Neuheit oder eine Demo. Schlagen Sie einen Termin vor statt eines allgemeinen „Besuchen Sie uns“."
+        ],
+        [
+          "Die vorhandenen Kanäle nutzen",
+          "E-Mail-Signatur, eine Seite oder ein Banner auf der Website, Beiträge auf LinkedIn und anderen sozialen Netzwerken in den Wochen vor der Messe, im selben Look wie der Stand. Der AUMA empfiehlt einen gezielten Mix aus analogen und digitalen Formaten, um die Reichweite zu erhöhen."
+        ],
+        [
+          "Während der Messe: wenig, aber regelmäßig",
+          "Fotos vom Stand, kurze Videos, eine Präsentation, ein Gast. Einfache Inhalte, jeden Tag veröffentlicht, reichen aus, mit einem Plan und vorbereiteten Formaten, damit das Standteam keine Zeit verliert."
+        ],
+        [
+          "Nach der Messe den Kreis schließen",
+          "Ein Dankesbeitrag mit den besten Fotos, eine Zusammenfassung für alle, die nicht da waren, und persönliche Nachrichten an die gesammelten Kontakte. Auf der Messe gedrehte Inhalte sind noch Monate später nützlich."
+        ],
+        [
+          "Alles zu einer Geschichte verbinden",
+          "Einladungen, Social Media, Stand, Drucksachen und Follow-up sollten wie Teile derselben Kampagne wirken. Der AUMA weist darauf hin, dass alle Maßnahmen miteinander verknüpft sein sollten: Genau das geht am häufigsten verloren, wenn jeder Dienstleister für sich arbeitet."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "promouvoir-presence-salon",
+      "title": "Promouvoir sa présence sur un salon : avant, pendant et après",
+      "description": "Comment faire savoir à vos clients que vous serez au salon : messages, invitations, réseaux sociaux, contenus pendant l'événement et communication après.",
+      "intro": "Un beau stand ne suffit pas si les bons visiteurs ne savent pas que vous êtes là. La communication commence des semaines avant le salon et continue après sa fermeture. Voici l'ordre que nous recommandons : les conseils pratiques sont les nôtres, les références à l'AUMA sont indiquées.",
+      "sections": [
+        [
+          "D'abord les messages, ensuite les canaux",
+          "L'AUMA, l'association allemande du secteur des salons, conseille de définir dans le concept de participation les objectifs, les messages et les actions, et de choisir canaux et médias selon les objectifs. En pratique : décidez une ou deux choses à dire, à qui, et seulement ensuite où les dire."
+        ],
+        [
+          "Invitez ceux qui comptent, avec hall et numéro de stand",
+          "Écrivez aux clients et contacts que vous voulez rencontrer avec une invitation personnelle : hall, numéro de stand, jours et une raison concrète de passer, comme une nouveauté ou une démonstration. Proposez un rendez-vous plutôt qu'un « venez nous voir » générique."
+        ],
+        [
+          "Utilisez les canaux que vous avez déjà",
+          "Signature e-mail, une page ou une bannière sur le site, publications sur LinkedIn et les autres réseaux dans les semaines avant le salon, avec le même visuel que le stand. L'AUMA recommande un mélange ciblé de formats analogiques et numériques pour élargir la portée."
+        ],
+        [
+          "Pendant le salon, peu mais souvent",
+          "Photos du stand, courtes vidéos, une présentation, un invité. Des contenus simples publiés chaque jour suffisent, préparés avec un plan et des formats prêts à l'emploi pour que l'équipe du stand ne perde pas de temps."
+        ],
+        [
+          "Après le salon, bouclez la boucle",
+          "Une publication de remerciement avec les meilleures photos, un résumé pour ceux qui ne sont pas venus et des messages personnels aux contacts recueillis. Les contenus tournés au salon restent utiles pendant des mois."
+        ],
+        [
+          "Reliez tout à une même histoire",
+          "Invitations, réseaux sociaux, stand, imprimés et suivi doivent ressembler aux éléments d'une même campagne. L'AUMA rappelle que toutes les actions doivent être reliées entre elles : c'est ce qui se perd le plus souvent quand chaque prestataire travaille de son côté."
+        ]
+      ]
+    }
   }
 };
 export const ARTICLE_KEYS = Object.keys(ARTICLES);
 export const ARTICLE_DATE = '2026-12-02';
-const NEW_ARTICLES = ['article_timeline','article_followup','article_standtype','article_redflags','article_italy','article_events'];
+const NEW_ARTICLES = ['article_timeline','article_followup','article_standtype','article_redflags','article_italy','article_events','article_promo'];
 export const articleDate = key => key === 'article_cost' ? '2026-12-03' : NEW_ARTICLES.includes(key) ? '2026-12-12' : ARTICLE_DATE;
-export const ARTICLE_SOURCES = {article_events:[["Convention Bureau Italia", "https://www.conventionbureauitalia.com/en/"], ["Federcongressi&eventi", "https://www.federcongressi.it/"]],article_timeline:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"], ["AUMA – Trade fair briefings", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/4-trade-fair-briefings/"]],article_followup:[["AUMA – Trade fair lead management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/3-trade-fair-lead-management/"], ["AUMA – Monitoring success", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/9-monitoring-success-making-measurement-measurable/"], ["AUMA Toolbox – Follow-up analysis", "https://toolbox.auma.de/index.php?L=1&id=143"]],article_standtype:[["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_redflags:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"]],article_italy:[["AUMA – Foreign trade fairs", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/8-foreign-trade-fairs-opportunities-challenges-and-special-features/"], ["Fiera Milano", "https://www.fieramilano.it/"], ["Veronafiere", "https://www.veronafiere.it/"]],article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
+export const ARTICLE_SOURCES = {article_promo:[["AUMA – The participation concept", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/5-the-centrepiece-the-participation-concept/"], ["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_events:[["Convention Bureau Italia", "https://www.conventionbureauitalia.com/en/"], ["Federcongressi&eventi", "https://www.federcongressi.it/"]],article_timeline:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"], ["AUMA – Trade fair briefings", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/4-trade-fair-briefings/"]],article_followup:[["AUMA – Trade fair lead management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/3-trade-fair-lead-management/"], ["AUMA – Monitoring success", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/9-monitoring-success-making-measurement-measurable/"], ["AUMA Toolbox – Follow-up analysis", "https://toolbox.auma.de/index.php?L=1&id=143"]],article_standtype:[["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_redflags:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"]],article_italy:[["AUMA – Foreign trade fairs", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/8-foreign-trade-fairs-opportunities-challenges-and-special-features/"], ["Fiera Milano", "https://www.fieramilano.it/"], ["Veronafiere", "https://www.veronafiere.it/"]],article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
