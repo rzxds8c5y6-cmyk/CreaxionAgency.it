@@ -14,6 +14,7 @@ import { MARKETS, MARKET_KEYS } from "../src/markets.js";
 import { ARTICLES, ARTICLE_KEYS, articleDate } from "../src/magazine.js";
 import { INSTAGRAM_URL, LINKEDIN_URL } from "../src/social.js";
 import { homeFaqLd } from "../src/home.js";
+import { eventsFaqLd } from "../src/events.js";
 import { renderPage } from "../.prerender/entry-server.js";
 
 const SITE = (process.env.SITE_URL || DEFAULT_SITE).replace(/\/$/, "");
@@ -51,6 +52,7 @@ function block(page, lang) {
   if (Object.hasOwn(ARTICLES,page)) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Article",headline:ARTICLES[page][lang].title,description,url,mainEntityOfPage:url,datePublished:articleDate(page),inLanguage:lang,author:{"@type":"Organization",name:"CreaXion Agency",url:SITE},publisher:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
   if (page === "home") head.push(`<script type="application/ld+json">${JSON.stringify(homeFaqLd(lang))}</script>`);
+  if (page === "eventi") head.push(`<script type="application/ld+json">${JSON.stringify(eventsFaqLd(lang))}</script>`);
   if (COMMERCIAL[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:COMMERCIAL[page][lang].title,description:COMMERCIAL[page][lang].description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
   if (Object.hasOwn(MARKETS,page)) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:title,description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE},areaServed:{"@type":"Country",name:page==="market_italy"?"Italy":"Germany"}})}</script>`);
   if (FAIRS[page]) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Service",name:title,description,url,provider:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);

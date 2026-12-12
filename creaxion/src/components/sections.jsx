@@ -62,34 +62,6 @@ export function ThinkCreateConvert({ active = -1, onSelect } = {}) {
   );
 }
 
-export function Ring360() {
-  const ring = useRef(null);
-  const [visible, setVisible] = useState(false);
-  useEffect(() => {
-    if (!("IntersectionObserver" in window)) { setVisible(true); return; }
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
-    observer.observe(ring.current);
-    return () => observer.disconnect();
-  }, []);
-  const items = [tr("Strategia"), tr("Creatività"), tr("Digital e ADV"), tr("Stampe e materiali"), tr("Allestimenti"), tr("Sampling e attivazioni")];
-  return (
-    <div ref={ring} className={`relative mx-auto aspect-square w-full max-w-md ${visible ? "" : "ring-offscreen"}`} style={{ "--r": "min(36vw, 180px)" }} aria-label={tr("Service a 360 gradi")} role="img">
-      <div className="ring-orbit absolute inset-[14%] animate-[spin_40s_linear_infinite] rounded-full border border-dashed border-cyan-400/40" />
-      <div className="ring-orbit absolute inset-[26%] animate-[spin_30s_linear_infinite_reverse] rounded-full border border-fuchsia-500/30" />
-      <div className="absolute inset-0 flex items-center justify-center">
-        <span className="bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text text-6xl font-black text-transparent">360°</span>
-      </div>
-      {items.map((t, i) => {
-        const deg = (i * 360) / items.length;
-        return (
-          <div key={t} className="absolute left-1/2 top-1/2" style={{ transform: `rotate(${deg}deg) translateY(calc(var(--r) * -1)) rotate(-${deg}deg)` }}>
-            <span className="absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full border border-cyan-400/30 bg-black/80 px-3 py-1.5 text-xs text-white/80">{t}</span>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
 
 
 

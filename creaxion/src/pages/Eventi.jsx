@@ -1,49 +1,74 @@
-import { tr } from "../i18n.js";
-import SpotlightCard from "../components/reactbits/SpotlightCard.jsx";
-import { Container, SectionTitle, NavLink } from "../components/ui.jsx";
-import { CtaBanner, Ring360 } from "../components/sections.jsx";
+import { getLang } from "../i18n.js";
+import { EVENTS_PAGE } from "../events.js";
+import { Container, Icon, NavLink, SectionTitle } from "../components/ui.jsx";
+import { QuoteButton, WhatsAppButton } from "../components/HomeSections.jsx";
 
+// Pagina eventi ampliata: tipi di evento, processo, servizi multilingue, FAQ (schema FAQPage in scripts/seo.mjs)
 export function EventiPage({ setPage }) {
-  const items = [
-    [tr("Eventi aziendali"), tr(
-      "Dal concept alla realizzazione: eventi per clienti, partner e dipendenti, coerenti con l'identità del tuo brand."
-    )],
-    [tr("Congressi"), tr(
-      "Congressi e convegni organizzati in ogni dettaglio, per un'esperienza chiara e curata per tutti i partecipanti."
-    )],
-    [tr("Stand fieristici"), tr(
-      "Stand e spazi progettati per attirare attenzione, valorizzare il brand e generare contatti qualificati."
-    )],
-    [tr("Organizzazione multilingue"), tr(
-      "Eventi pensati per un pubblico internazionale, organizzati in più lingue e in più paesi."
-    )],
-  ];
+  const c = EVENTS_PAGE[getLang()] || EVENTS_PAGE.it;
   return (
     <Container>
       <section className="py-20">
-        <SectionTitle as="h1" eyebrow={tr("Eventi, fiere e congressi")}
-          title={tr("Eventi, stand fieristici e congressi. In più lingue, in più paesi.")}
-          text={tr(
-            "Oltre alla comunicazione organizziamo l'evento intero, con un service a 360 gradi."
-          )}
-        />
-        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
-          {items.map(([t, d]) => (
-            <SpotlightCard key={t} spotlightColor="#22d3ee" className="rounded-3xl p-8">
-              <h3 className="text-2xl font-bold">{[tr("Stand fieristici"), tr("Eventi aziendali"), tr("Congressi")].includes(t) ? <NavLink page={t === tr("Stand fieristici") ? "stand" : t === tr("Congressi") ? "congress" : "corporate"} onNavigate={setPage} className="hover:text-cyan-400 transition-colors">{t}</NavLink> : t}</h3>
-              <p className="mt-3 leading-7 text-white/55">{d}</p>
-            </SpotlightCard>
+        <SectionTitle as="h1" eyebrow={c.eyebrow} title={c.title} text={c.intro} />
+        <div className="mt-8 flex flex-wrap gap-4"><QuoteButton>{c.cta}</QuoteButton><WhatsAppButton>WhatsApp</WhatsAppButton></div>
+      </section>
+
+      <section className="border-t border-white/10 py-20">
+        <SectionTitle title={c.typesTitle} />
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {c.types.map(([title, text, page]) => (
+            <article key={title} className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+              <h3 className="text-2xl font-bold">{title}</h3>
+              <p className="mt-3 flex-1 leading-7 text-white/60">{text}</p>
+              <NavLink page={page} onNavigate={setPage} className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-400 hover:underline">{c.more}<Icon name="arrow" size={14} /></NavLink>
+            </article>
           ))}
         </div>
       </section>
-      <section className="grid items-center gap-12 border-y border-white/10 py-20 lg:grid-cols-2">
-        <Ring360 />
-        <SectionTitle title={<>{tr("Service a")}{" "}<span className="text-cyan-400">{tr("360 gradi.")}</span></>}
-          text={tr(
-            "Strategia, creatività, comunicazione, stampe, allestimenti e attivazioni in un'unica direzione, dall'idea alla realizzazione."
-          )} />
+
+      <section className="border-t border-white/10 py-20">
+        <SectionTitle title={c.servicesTitle} />
+        <dl className="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
+          {c.services.map(([title, text]) => (
+            <div key={title} className="border-t border-white/10 pt-6">
+              <dt className="text-lg font-bold">{title}</dt>
+              <dd className="mt-2 leading-7 text-white/60">{text}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
-      <CtaBanner setPage={setPage} />
+
+      <section className="border-t border-white/10 py-20">
+        <SectionTitle title={c.processTitle} />
+        <ol className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 md:grid-cols-5">
+          {c.process.map(([title, text], i) => (
+            <li key={title} className="bg-black p-6">
+              <span className="text-sm font-semibold text-white/40">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="mt-4 text-lg font-bold">{title}</h3>
+              <p className="mt-2 text-sm leading-6 text-white/60">{text}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="border-t border-white/10 py-20">
+        <SectionTitle title={c.langTitle} text={c.langText} />
+      </section>
+
+      <section className="border-t border-white/10 py-20">
+        <SectionTitle title={c.faqTitle} />
+        <div className="mt-10 max-w-3xl divide-y divide-white/10 border-y border-white/10">
+          {c.faq.map(([q, a]) => (
+            <details key={q} className="group py-5">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
+                {q}<span className="shrink-0 text-cyan-400 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <p className="mt-4 leading-7 text-white/65">{a}</p>
+            </details>
+          ))}
+        </div>
+        <div className="mt-10"><QuoteButton>{c.cta}</QuoteButton></div>
+      </section>
     </Container>
   );
 }
