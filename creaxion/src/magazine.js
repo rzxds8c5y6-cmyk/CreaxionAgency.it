@@ -410,9 +410,564 @@ export const ARTICLES = {
         ]
       ]
     }
+  },
+  "article_timeline": {
+    "it": {
+      "slug": "checklist-fiera-16-settimane",
+      "title": "Preparare una fiera in 16 settimane: il calendario per espositori",
+      "description": "Cosa fare 16, 12, 8, 4 settimane prima della fiera e nei giorni successivi: un calendario pratico per stand, materiali, team e follow-up.",
+      "intro": "Molte scadenze di una fiera arrivano molto prima dell'apertura: progetti dello stand da approvare, servizi tecnici da ordinare, materiali da stampare. Questo calendario indicativo ti aiuta a non arrivare all'ultimo momento. Adatta i tempi al regolamento della tua manifestazione.",
+      "sections": [
+        [
+          "16 settimane prima: obiettivi e brief",
+          "Decidi cosa deve portare la fiera: nuovi contatti, incontri con distributori, lancio di un prodotto. Raccogli planimetria, metratura, lati aperti e regolamento tecnico, e prepara un brief per chi progetterà lo stand."
+        ],
+        [
+          "12 settimane prima: progetto e preventivi",
+          "Confronta proposte e preventivi a parità di servizi. Verifica le scadenze dell'organizzatore per l'approvazione del progetto e per gli ordini di elettricità, acqua, appendimenti e pulizie."
+        ],
+        [
+          "8 settimane prima: materiali e inviti",
+          "Approva grafiche e testi, ordina stampe e gadget, prepara schede prodotto nelle lingue dei visitatori. Invita clienti e potenziali clienti e fissa già alcuni appuntamenti."
+        ],
+        [
+          "4 settimane prima: logistica e team",
+          "Conferma trasporto, montaggio, hotel e turni dello stand. Definisci come il team raccoglierà i contatti e quali informazioni annotare per ogni conversazione."
+        ],
+        [
+          "Dopo la fiera: follow-up",
+          "Il lavoro non finisce allo smontaggio. Contatta subito i lead più caldi, invia i materiali promessi e confronta i risultati con gli obiettivi iniziali. Puoi scaricare la nostra checklist con 18 punti per prima, durante e dopo la fiera."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "trade-fair-planning-16-weeks",
+      "title": "Planning a trade fair in 16 weeks: a timeline for exhibitors",
+      "description": "What to do 16, 12, 8 and 4 weeks before a trade fair and in the days after: a practical timeline for stand, materials, team and follow-up.",
+      "intro": "Many trade fair deadlines fall well before opening day: stand designs to approve, technical services to order, materials to print. This indicative timeline helps you avoid the last-minute rush. Adjust it to the rules of your show.",
+      "sections": [
+        [
+          "16 weeks before: goals and brief",
+          "Decide what the fair must deliver: new contacts, distributor meetings, a product launch. Gather floor plan, size, open sides and technical regulations, and prepare a brief for whoever will design the stand."
+        ],
+        [
+          "12 weeks before: design and quotes",
+          "Compare proposals and quotes for the same scope. Check the organiser's deadlines for design approval and for ordering power, water, rigging and cleaning."
+        ],
+        [
+          "8 weeks before: materials and invitations",
+          "Approve graphics and copy, order prints and gadgets, prepare product sheets in your visitors' languages. Invite customers and prospects and book some meetings in advance."
+        ],
+        [
+          "4 weeks before: logistics and team",
+          "Confirm transport, build-up, hotels and stand shifts. Agree how the team will capture contacts and what to note down after each conversation."
+        ],
+        [
+          "After the fair: follow-up",
+          "The work does not end at dismantling. Contact the hottest leads first, send the materials you promised and compare results with your initial goals. You can download our checklist with 18 points for before, during and after the fair."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messevorbereitung-16-wochen",
+      "title": "Messevorbereitung in 16 Wochen: Zeitplan für Aussteller",
+      "description": "Was 16, 12, 8 und 4 Wochen vor der Messe und danach zu tun ist: ein praktischer Zeitplan für Stand, Unterlagen, Team und Follow-up.",
+      "intro": "Viele Fristen einer Messe liegen lange vor der Eröffnung: Standentwürfe zur Freigabe, technische Leistungen, Druckmaterialien. Dieser Richtwert-Zeitplan hilft gegen Last-Minute-Stress. Passen Sie ihn an die Vorgaben Ihrer Messe an.",
+      "sections": [
+        [
+          "16 Wochen vorher: Ziele und Briefing",
+          "Legen Sie fest, was die Messe bringen soll: neue Kontakte, Händlergespräche, eine Produkteinführung. Sammeln Sie Hallenplan, Fläche, offene Seiten und technische Richtlinien und erstellen Sie ein Briefing für die Standplanung."
+        ],
+        [
+          "12 Wochen vorher: Entwurf und Angebote",
+          "Vergleichen Sie Entwürfe und Angebote mit gleichem Leistungsumfang. Prüfen Sie die Fristen des Veranstalters für die Standfreigabe und für Strom, Wasser, Abhängungen und Reinigung."
+        ],
+        [
+          "8 Wochen vorher: Unterlagen und Einladungen",
+          "Grafiken und Texte freigeben, Druck und Werbeartikel bestellen, Produktblätter in den Sprachen der Besucher vorbereiten. Laden Sie Kunden und Interessenten ein und vereinbaren Sie erste Termine."
+        ],
+        [
+          "4 Wochen vorher: Logistik und Team",
+          "Transport, Aufbau, Hotels und Standdienste bestätigen. Klären Sie, wie das Team Kontakte erfasst und was nach jedem Gespräch notiert wird."
+        ],
+        [
+          "Nach der Messe: Follow-up",
+          "Mit dem Abbau ist die Arbeit nicht vorbei. Melden Sie sich zuerst bei den wichtigsten Kontakten, senden Sie zugesagte Unterlagen und vergleichen Sie die Ergebnisse mit Ihren Zielen. Unsere Checkliste mit 18 Punkten steht zum Download bereit."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "preparer-salon-16-semaines",
+      "title": "Préparer un salon en 16 semaines : le calendrier de l'exposant",
+      "description": "Que faire 16, 12, 8 et 4 semaines avant un salon et dans les jours qui suivent : un calendrier pratique pour stand, supports, équipe et suivi.",
+      "intro": "Beaucoup d'échéances d'un salon tombent bien avant l'ouverture : projets de stand à valider, services techniques à commander, supports à imprimer. Ce calendrier indicatif vous aide à éviter l'urgence. Adaptez-le au règlement de votre salon.",
+      "sections": [
+        [
+          "16 semaines avant : objectifs et brief",
+          "Définissez ce que le salon doit apporter : nouveaux contacts, rendez-vous distributeurs, lancement de produit. Rassemblez plan, surface, côtés ouverts et règlement technique, et préparez un brief pour la conception du stand."
+        ],
+        [
+          "12 semaines avant : projet et devis",
+          "Comparez propositions et devis à prestations égales. Vérifiez les échéances de l'organisateur pour la validation du projet et les commandes d'électricité, d'eau, d'accroches et de nettoyage."
+        ],
+        [
+          "8 semaines avant : supports et invitations",
+          "Validez graphismes et textes, commandez impressions et goodies, préparez des fiches produits dans les langues des visiteurs. Invitez clients et prospects et fixez déjà des rendez-vous."
+        ],
+        [
+          "4 semaines avant : logistique et équipe",
+          "Confirmez transport, montage, hôtels et planning du stand. Décidez comment l'équipe enregistrera les contacts et ce qu'elle notera après chaque échange."
+        ],
+        [
+          "Après le salon : le suivi",
+          "Le travail ne s'arrête pas au démontage. Contactez d'abord les prospects les plus chauds, envoyez les documents promis et comparez les résultats aux objectifs. Notre checklist de 18 points est disponible au téléchargement."
+        ]
+      ]
+    }
+  },
+  "article_followup": {
+    "it": {
+      "slug": "follow-up-dopo-la-fiera",
+      "title": "Follow-up dopo la fiera: perché conviene partire entro 48 ore",
+      "description": "Come organizzare il follow-up dei contatti raccolti in fiera: criteri decisi prima, messaggi personalizzati, priorità e misura dei risultati.",
+      "intro": "Durante la fiera raccogli decine di contatti. Dopo, la casella di posta si riempie e i visitatori tornano al lavoro. Ti consigliamo di partire con il follow-up entro 48 ore dalla chiusura, finché la conversazione è ancora fresca per entrambi. È una nostra indicazione pratica, non una regola di settore.",
+      "sections": [
+        [
+          "Decidi i criteri prima della fiera",
+          "AUMA, l'associazione tedesca del settore fieristico, consiglia di definire prima della fiera i criteri con cui valutare i contatti. Per esempio: caldo (richiesta concreta), tiepido (interesse), da coltivare (primo contatto)."
+        ],
+        [
+          "Annota ogni conversazione",
+          "Un biglietto da visita senza note vale poco. Per ogni contatto segna cosa ha chiesto, il prodotto di interesse, il passo successivo concordato e chi del team lo segue."
+        ],
+        [
+          "Personalizza il primo messaggio",
+          "Richiama la conversazione avuta allo stand e invia ciò che avevi promesso: listino, scheda tecnica, proposta di appuntamento. Un messaggio generico uguale per tutti si confonde con gli altri."
+        ],
+        [
+          "Misura e chiudi il cerchio",
+          "Confronta contatti qualificati, appuntamenti e offerte con gli obiettivi iniziali e con il costo della fiera. Annota cosa migliorare: è il punto di partenza per la prossima partecipazione."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "trade-fair-follow-up",
+      "title": "Trade fair follow-up: why it pays to start within 48 hours",
+      "description": "How to organise follow-up for the contacts you collect at a trade fair: criteria set in advance, personal messages, priorities and measuring results.",
+      "intro": "During the fair you collect dozens of contacts. Afterwards inboxes fill up and visitors go back to work. We recommend starting follow-up within 48 hours of the close, while the conversation is still fresh for both sides. This is our practical advice, not an industry rule.",
+      "sections": [
+        [
+          "Set the criteria before the fair",
+          "AUMA, the German trade fair industry association, advises defining lead evaluation criteria before the fair. For example: hot (concrete request), warm (interest), nurture (first contact)."
+        ],
+        [
+          "Note down every conversation",
+          "A business card without notes is worth little. For each contact, record what they asked, the product of interest, the agreed next step and who on your team owns it."
+        ],
+        [
+          "Personalise the first message",
+          "Refer back to the conversation at the stand and send what you promised: price list, technical sheet, a meeting proposal. A generic message sent to everyone gets lost among the others."
+        ],
+        [
+          "Measure and close the loop",
+          "Compare qualified leads, meetings and offers with your initial goals and with the cost of the fair. Note what to improve: it is the starting point for your next show."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messe-follow-up",
+      "title": "Messe-Follow-up: warum Sie innerhalb von 48 Stunden starten sollten",
+      "description": "So organisieren Sie das Follow-up der Messekontakte: Kriterien vorab festlegen, persönliche Nachrichten, Prioritäten und Erfolgsmessung.",
+      "intro": "Auf der Messe sammeln Sie Dutzende Kontakte. Danach füllen sich die Postfächer und die Besucher sind wieder im Tagesgeschäft. Wir empfehlen, das Follow-up innerhalb von 48 Stunden nach Messeende zu starten, solange das Gespräch noch präsent ist. Das ist unsere Praxisempfehlung, keine Branchenregel.",
+      "sections": [
+        [
+          "Kriterien vor der Messe festlegen",
+          "Der AUMA, der Verband der deutschen Messewirtschaft, empfiehlt, Kriterien für die Bewertung von Kontakten schon vor der Messe festzulegen. Zum Beispiel: heiß (konkrete Anfrage), warm (Interesse), entwickeln (Erstkontakt)."
+        ],
+        [
+          "Jedes Gespräch notieren",
+          "Eine Visitenkarte ohne Notizen ist wenig wert. Halten Sie fest, was gefragt wurde, welches Produkt interessiert, welcher nächste Schritt vereinbart ist und wer im Team zuständig ist."
+        ],
+        [
+          "Die erste Nachricht persönlich halten",
+          "Beziehen Sie sich auf das Gespräch am Stand und senden Sie, was Sie zugesagt haben: Preisliste, Datenblatt, Terminvorschlag. Eine Standardmail an alle geht unter."
+        ],
+        [
+          "Messen und auswerten",
+          "Vergleichen Sie qualifizierte Kontakte, Termine und Angebote mit Ihren Zielen und den Messekosten. Notieren Sie, was besser laufen kann – die Grundlage für die nächste Messe."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "suivi-apres-salon",
+      "title": "Suivi après un salon : pourquoi commencer dans les 48 heures",
+      "description": "Comment organiser le suivi des contacts recueillis sur un salon : critères fixés à l'avance, messages personnalisés, priorités et mesure des résultats.",
+      "intro": "Pendant le salon, vous recueillez des dizaines de contacts. Ensuite, les boîtes mail se remplissent et les visiteurs reprennent le travail. Nous conseillons de lancer le suivi dans les 48 heures après la clôture, tant que l'échange est encore frais. C'est notre conseil pratique, pas une règle du secteur.",
+      "sections": [
+        [
+          "Fixer les critères avant le salon",
+          "L'AUMA, l'association allemande du secteur des salons, conseille de définir avant le salon les critères d'évaluation des contacts. Par exemple : chaud (demande concrète), tiède (intérêt), à développer (premier contact)."
+        ],
+        [
+          "Noter chaque conversation",
+          "Une carte de visite sans notes vaut peu. Pour chaque contact, notez sa question, le produit concerné, l'étape suivante convenue et qui s'en occupe dans l'équipe."
+        ],
+        [
+          "Personnaliser le premier message",
+          "Rappelez l'échange sur le stand et envoyez ce que vous aviez promis : tarifs, fiche technique, proposition de rendez-vous. Un message générique envoyé à tous se perd parmi les autres."
+        ],
+        [
+          "Mesurer et boucler la boucle",
+          "Comparez contacts qualifiés, rendez-vous et offres aux objectifs et au coût du salon. Notez ce qu'il faut améliorer : c'est le point de départ du prochain salon."
+        ]
+      ]
+    }
+  },
+  "article_standtype": {
+    "it": {
+      "slug": "stand-aperto-o-chiuso",
+      "title": "Stand aperto o chiuso? Come scegliere la configurazione",
+      "description": "Stand a uno, due, tre o quattro lati aperti: vantaggi, limiti e domande da porsi per scegliere la configurazione giusta per i tuoi obiettivi in fiera.",
+      "intro": "La posizione e il numero di lati aperti dello stand dipendono dallo spazio che ti assegna l'organizzatore. Ma all'interno di quello spazio puoi decidere quanto aprirti verso il corridoio e quanto riservare a incontri, magazzino e dimostrazioni.",
+      "sections": [
+        [
+          "Più lati aperti, più passaggio",
+          "Uno stand aperto su più lati è più visibile e invita a entrare. È adatto se vuoi incontrare molte persone nuove o mostrare prodotti da più direzioni. Serve però più personale e richiede attenzione a dove mettere magazzino e spazi riservati."
+        ],
+        [
+          "Spazi chiusi per incontri e trattative",
+          "Una saletta o una zona più riservata è utile se in fiera concludi accordi, ricevi distributori o parli di prezzi. Riduce le distrazioni, ma toglie superficie espositiva."
+        ],
+        [
+          "Le domande da farsi",
+          "Chi vuoi incontrare? Quante persone ci saranno nello stand? Ti serve un magazzino? Fai dimostrazioni o degustazioni? Le risposte guidano il layout più della moda del momento."
+        ],
+        [
+          "Controlla il regolamento",
+          "Altezze massime, pareti verso gli stand confinanti e percentuali di chiusura sui lati aperti sono spesso regolate dalla manifestazione. Verificale prima di approvare il progetto."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "open-or-closed-exhibition-stand",
+      "title": "Open or closed stand? How to choose the layout",
+      "description": "Stands with one, two, three or four open sides: benefits, limits and the questions to ask to choose the right layout for your trade fair goals.",
+      "intro": "Your stand's position and number of open sides depend on the space the organiser assigns you. Within that space, though, you decide how open you are towards the aisle and how much room you keep for meetings, storage and demos.",
+      "sections": [
+        [
+          "More open sides, more footfall",
+          "A stand open on several sides is more visible and invites people in. It suits you if you want to meet many new people or show products from several angles. It needs more staff, and you must plan where storage and private areas go."
+        ],
+        [
+          "Closed areas for meetings and negotiations",
+          "A small meeting room or quieter corner helps if you close deals at the fair, host distributors or discuss prices. It reduces distractions but takes exhibition space."
+        ],
+        [
+          "Questions to ask yourself",
+          "Who do you want to meet? How many people will staff the stand? Do you need storage? Will you run demos or tastings? The answers shape the layout more than the latest trend."
+        ],
+        [
+          "Check the regulations",
+          "Maximum heights, walls facing neighbouring stands and how much of an open side may be closed are often set by the show. Check them before approving the design."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "offener-oder-geschlossener-messestand",
+      "title": "Offener oder geschlossener Messestand? So wählen Sie richtig",
+      "description": "Reihen-, Eck-, Kopf- oder Inselstand: Vorteile, Grenzen und die Fragen, mit denen Sie die passende Standform für Ihre Messeziele finden.",
+      "intro": "Lage und Anzahl der offenen Seiten hängen von der Fläche ab, die der Veranstalter zuteilt. Innerhalb dieser Fläche entscheiden Sie aber, wie offen Sie zum Gang hin sind und wie viel Platz Sie für Gespräche, Lager und Vorführungen reservieren.",
+      "sections": [
+        [
+          "Mehr offene Seiten, mehr Laufkundschaft",
+          "Ein Kopf- oder Inselstand ist gut sichtbar und lädt zum Betreten ein. Er passt, wenn Sie viele neue Kontakte suchen oder Produkte von mehreren Seiten zeigen wollen. Er braucht aber mehr Standpersonal und eine gute Planung für Lager und Rückzugsbereiche."
+        ],
+        [
+          "Geschlossene Bereiche für Gespräche",
+          "Eine Besprechungskabine oder ruhigere Zone hilft, wenn Sie auf der Messe verhandeln, Händler empfangen oder über Preise sprechen. Sie reduziert Ablenkung, kostet aber Ausstellungsfläche."
+        ],
+        [
+          "Die richtigen Fragen",
+          "Wen wollen Sie treffen? Wie viele Personen betreuen den Stand? Brauchen Sie ein Lager? Gibt es Vorführungen oder Verkostungen? Die Antworten bestimmen das Layout mehr als jeder Trend."
+        ],
+        [
+          "Richtlinien prüfen",
+          "Maximale Bauhöhen, Wände zu Nachbarständen und wie weit offene Seiten geschlossen werden dürfen, regelt oft die Messe. Prüfen Sie das vor der Freigabe des Entwurfs."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "stand-ouvert-ou-ferme",
+      "title": "Stand ouvert ou fermé ? Comment choisir la configuration",
+      "description": "Stands à un, deux, trois ou quatre côtés ouverts : avantages, limites et questions à se poser pour choisir la configuration adaptée à vos objectifs.",
+      "intro": "L'emplacement et le nombre de côtés ouverts dépendent de l'espace attribué par l'organisateur. Mais dans cet espace, vous décidez à quel point vous ouvrir sur l'allée et combien de place garder pour les rendez-vous, le stockage et les démonstrations.",
+      "sections": [
+        [
+          "Plus de côtés ouverts, plus de passage",
+          "Un stand ouvert sur plusieurs côtés est plus visible et invite à entrer. Il convient si vous voulez rencontrer beaucoup de nouveaux contacts ou montrer des produits sous plusieurs angles. Il demande plus de personnel et une bonne place pour le stockage et les espaces privés."
+        ],
+        [
+          "Des espaces fermés pour les rendez-vous",
+          "Une petite salle ou un coin plus calme est utile si vous négociez sur le salon, recevez des distributeurs ou parlez de prix. Cela réduit les distractions mais prend de la surface d'exposition."
+        ],
+        [
+          "Les questions à se poser",
+          "Qui voulez-vous rencontrer ? Combien de personnes sur le stand ? Faut-il une réserve ? Des démonstrations ou dégustations ? Les réponses guident le plan plus que la tendance du moment."
+        ],
+        [
+          "Vérifier le règlement",
+          "Hauteurs maximales, cloisons vers les stands voisins et part fermée autorisée sur les côtés ouverts sont souvent fixées par le salon. Vérifiez-les avant de valider le projet."
+        ]
+      ]
+    }
+  },
+  "article_redflags": {
+    "it": {
+      "slug": "come-scegliere-allestitore-fiera",
+      "title": "Come scegliere l'allestitore per la fiera: 6 segnali d'allarme",
+      "description": "Preventivi vaghi, nessun sopralluogo sulle regole, tempi non scritti: sei segnali da notare quando scegli un'agenzia o un allestitore per lo stand.",
+      "intro": "Scegliere chi realizza lo stand significa affidare a qualcuno settimane di lavoro e una parte importante del budget. Ecco alcuni segnali che, secondo noi, meritano una domanda in più prima di firmare. Valgono anche per noi: chiedici pure tutto.",
+      "sections": [
+        [
+          "Preventivo senza dettaglio",
+          "Un totale unico senza voci separate per progetto, produzione, grafica, trasporto, montaggio e servizi tecnici non si può confrontare con altre offerte."
+        ],
+        [
+          "Nessuna domanda sul regolamento",
+          "Chi non chiede planimetria, altezze consentite e scadenze dell'organizzatore rischia di proporre un progetto che poi va modificato."
+        ],
+        [
+          "Tempi e responsabilità non scritti",
+          "Date di consegna dei file, approvazioni, montaggio e chi risponde di ritardi o danni dovrebbero essere nero su bianco."
+        ],
+        [
+          "Promesse di risultati garantiti",
+          "Nessuno può garantire un numero di contatti o di vendite. Diffida di chi lo fa e chiedi invece come verranno misurati gli obiettivi."
+        ],
+        [
+          "Esempi non chiari",
+          "Rendering e foto sono utili, ma chiedi se si tratta di lavori realizzati o di esempi illustrativi. Noi indichiamo sempre quando un'immagine è un esempio."
+        ],
+        [
+          "Nessun referente unico",
+          "Se per ogni domanda devi parlare con una persona diversa, durante il montaggio sarà ancora più difficile. Chiedi chi sarà il tuo contatto dall'inizio alla fine."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "choosing-exhibition-stand-builder",
+      "title": "Choosing a stand builder: 6 red flags to watch for",
+      "description": "Vague quotes, no questions about the rules, unwritten timelines: six warning signs to notice when choosing an agency or stand builder for your fair.",
+      "intro": "Choosing who builds your stand means trusting someone with weeks of work and a large part of your budget. Here are some signs that, in our view, deserve an extra question before signing. They apply to us too: ask us anything.",
+      "sections": [
+        [
+          "A quote without detail",
+          "A single total with no separate lines for design, production, graphics, transport, build-up and technical services cannot be compared with other offers."
+        ],
+        [
+          "No questions about the regulations",
+          "A supplier who does not ask for the floor plan, permitted heights and organiser deadlines may propose a design that later has to change."
+        ],
+        [
+          "Timelines and responsibilities not in writing",
+          "File deadlines, approvals, build-up and who is responsible for delays or damage should be in writing."
+        ],
+        [
+          "Promises of guaranteed results",
+          "Nobody can guarantee a number of leads or sales. Be wary of anyone who does, and ask instead how the goals will be measured."
+        ],
+        [
+          "Unclear examples",
+          "Renderings and photos are useful, but ask whether they show completed work or illustrative examples. We always say when an image is an example."
+        ],
+        [
+          "No single point of contact",
+          "If every question goes to a different person, build-up will be even harder. Ask who your contact will be from start to finish."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messebauer-auswaehlen",
+      "title": "Messebauer auswählen: 6 Warnsignale, auf die Sie achten sollten",
+      "description": "Unklare Angebote, keine Fragen zu den Richtlinien, keine schriftlichen Fristen: sechs Warnsignale bei der Wahl von Agentur oder Messebauer.",
+      "intro": "Wer Ihren Stand baut, verantwortet Wochen an Arbeit und einen großen Teil Ihres Budgets. Diese Signale verdienen aus unserer Sicht eine Nachfrage, bevor Sie unterschreiben. Das gilt auch für uns – fragen Sie uns gern alles.",
+      "sections": [
+        [
+          "Angebot ohne Einzelpositionen",
+          "Eine Gesamtsumme ohne getrennte Positionen für Planung, Produktion, Grafik, Transport, Aufbau und technische Leistungen lässt sich nicht mit anderen Angeboten vergleichen."
+        ],
+        [
+          "Keine Fragen zu den Richtlinien",
+          "Wer weder Hallenplan noch zulässige Bauhöhen oder Fristen des Veranstalters erfragt, schlägt womöglich einen Entwurf vor, der später geändert werden muss."
+        ],
+        [
+          "Fristen und Zuständigkeiten nicht schriftlich",
+          "Abgabetermine, Freigaben, Aufbau und die Haftung bei Verzögerungen oder Schäden gehören in den Vertrag."
+        ],
+        [
+          "Garantierte Ergebnisse",
+          "Niemand kann eine bestimmte Zahl an Kontakten oder Verkäufen garantieren. Seien Sie vorsichtig und fragen Sie lieber, wie die Ziele gemessen werden."
+        ],
+        [
+          "Unklare Referenzen",
+          "Renderings und Fotos helfen, aber fragen Sie, ob es umgesetzte Projekte oder Beispielbilder sind. Wir kennzeichnen Beispiele immer als solche."
+        ],
+        [
+          "Kein fester Ansprechpartner",
+          "Wenn jede Frage bei einer anderen Person landet, wird der Aufbau noch schwieriger. Klären Sie, wer Sie von Anfang bis Ende betreut."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "choisir-standiste-salon",
+      "title": "Choisir son standiste : 6 signaux d'alerte à repérer",
+      "description": "Devis vagues, aucune question sur le règlement, délais non écrits : six signaux d'alerte à repérer quand vous choisissez une agence ou un standiste.",
+      "intro": "Choisir qui réalise votre stand, c'est confier des semaines de travail et une grande partie du budget. Voici des signaux qui, selon nous, méritent une question de plus avant de signer. Ils valent aussi pour nous : posez-nous toutes vos questions.",
+      "sections": [
+        [
+          "Un devis sans détail",
+          "Un total unique sans lignes séparées pour conception, production, graphisme, transport, montage et services techniques ne se compare pas aux autres offres."
+        ],
+        [
+          "Aucune question sur le règlement",
+          "Un prestataire qui ne demande ni le plan, ni les hauteurs autorisées, ni les échéances de l'organisateur risque de proposer un projet à modifier ensuite."
+        ],
+        [
+          "Délais et responsabilités non écrits",
+          "Remise des fichiers, validations, montage et responsabilité en cas de retard ou de dommage doivent être écrits."
+        ],
+        [
+          "Des résultats garantis",
+          "Personne ne peut garantir un nombre de contacts ou de ventes. Méfiez-vous et demandez plutôt comment les objectifs seront mesurés."
+        ],
+        [
+          "Des exemples peu clairs",
+          "Rendus et photos sont utiles, mais demandez s'il s'agit de réalisations ou d'exemples illustratifs. Nous indiquons toujours quand une image est un exemple."
+        ],
+        [
+          "Pas d'interlocuteur unique",
+          "Si chaque question va à une personne différente, le montage sera encore plus difficile. Demandez qui vous suivra du début à la fin."
+        ]
+      ]
+    }
+  },
+  "article_italy": {
+    "it": {
+      "slug": "esporre-in-fiera-in-italia-aziende-estere",
+      "title": "Esporre in fiera in Italia: cosa sapere per le aziende estere",
+      "description": "Sedi, regolamenti, lingua, fornitori e tempi: cosa considerare quando un'azienda straniera partecipa a una fiera in Italia, a Milano, Verona o Roma.",
+      "intro": "Per un'azienda tedesca, austriaca o svizzera, una fiera in Italia è un'occasione per incontrare distributori e clienti del mercato italiano e internazionale. Rispetto a una fiera in casa, però, cambiano lingua, fornitori e abitudini. Ecco cosa considerare.",
+      "sections": [
+        [
+          "Ogni fiera ha le sue regole",
+          "Regolamento tecnico, scadenze e servizi obbligatori sono definiti da ogni manifestazione e quartiere, come Fiera Milano o Veronafiere. Recuperali dall'area espositori dell'organizzatore già all'inizio."
+        ],
+        [
+          "La lingua conta",
+          "Molti documenti tecnici e fornitori locali lavorano in italiano. Un referente che parla la tua lingua e l'italiano riduce malintesi su misure, materiali e tempi."
+        ],
+        [
+          "Tempi e logistica",
+          "Considera i tempi di trasporto dall'estero e prenota presto gli hotel: durante le fiere più grandi si riempiono in anticipo."
+        ],
+        [
+          "Materiali per visitatori italiani",
+          "Schede prodotto e listini in italiano aiutano a parlare con i distributori locali. Prepara anche una versione inglese per i visitatori internazionali."
+        ],
+        [
+          "Un consiglio dall'AUMA",
+          "L'associazione tedesca delle fiere ricorda che le fiere all'estero offrono opportunità ma richiedono attenzione alle differenze di mercato e organizzazione. Partire presto è la regola più utile."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "exhibiting-at-trade-fairs-in-italy",
+      "title": "Exhibiting at a trade fair in Italy: what foreign companies should know",
+      "description": "Venues, regulations, language, suppliers and timing: what to consider when a foreign company exhibits at a trade fair in Italy, in Milan, Verona or Rome.",
+      "intro": "For a German, Austrian or Swiss company, a trade fair in Italy is a chance to meet distributors and customers from the Italian and international market. Compared with a home show, though, language, suppliers and habits change. Here is what to consider.",
+      "sections": [
+        [
+          "Every show has its own rules",
+          "Technical regulations, deadlines and mandatory services are set by each show and venue, such as Fiera Milano or Veronafiere. Get them from the organiser's exhibitor area right at the start."
+        ],
+        [
+          "Language matters",
+          "Many technical documents and local suppliers work in Italian. A contact who speaks your language and Italian reduces misunderstandings about measurements, materials and timing."
+        ],
+        [
+          "Timing and logistics",
+          "Allow for transport times from abroad and book hotels early: during the largest fairs they fill up well in advance."
+        ],
+        [
+          "Materials for Italian visitors",
+          "Product sheets and price lists in Italian help you talk to local distributors. Prepare an English version for international visitors too."
+        ],
+        [
+          "A tip from AUMA",
+          "The German trade fair association points out that fairs abroad offer opportunities but need attention to market and organisational differences. Starting early is the most useful rule."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messeauftritt-in-italien",
+      "title": "Messeauftritt in Italien: was deutsche Aussteller wissen sollten",
+      "description": "Messegelände, Richtlinien, Sprache, Dienstleister und Zeitplan: was deutsche Aussteller auf einer Messe in Italien beachten sollten.",
+      "intro": "Für Unternehmen aus Deutschland, Österreich und der Schweiz ist eine Messe in Italien eine Chance, Händler und Kunden aus dem italienischen und internationalen Markt zu treffen. Im Vergleich zur Heimatmesse ändern sich aber Sprache, Dienstleister und Abläufe. Darauf sollten Sie achten.",
+      "sections": [
+        [
+          "Jede Messe hat eigene Regeln",
+          "Technische Richtlinien, Fristen und Pflichtleistungen legt jede Messe und jedes Gelände fest, etwa Fiera Milano oder Veronafiere. Holen Sie sie gleich zu Beginn aus dem Ausstellerbereich des Veranstalters."
+        ],
+        [
+          "Die Sprache macht den Unterschied",
+          "Viele technische Unterlagen und lokale Dienstleister arbeiten auf Italienisch. Ein Ansprechpartner, der Deutsch und Italienisch spricht, vermeidet Missverständnisse bei Maßen, Materialien und Terminen."
+        ],
+        [
+          "Zeitplan und Logistik",
+          "Planen Sie Transportzeiten aus dem Ausland ein und buchen Sie Hotels früh: Während großer Messen sind sie lange im Voraus ausgebucht."
+        ],
+        [
+          "Unterlagen für italienische Besucher",
+          "Produktblätter und Preislisten auf Italienisch erleichtern Gespräche mit Händlern vor Ort. Eine englische Fassung hilft bei internationalen Besuchern."
+        ],
+        [
+          "Ein Hinweis des AUMA",
+          "Der Verband der deutschen Messewirtschaft betont, dass Auslandsmessen Chancen bieten, aber Unterschiede in Markt und Organisation mit sich bringen. Früh anfangen ist die wichtigste Regel."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "exposer-salon-italie",
+      "title": "Exposer sur un salon en Italie : ce que les entreprises étrangères doivent savoir",
+      "description": "Sites, règlements, langue, prestataires et délais : ce qu'il faut savoir quand une entreprise étrangère expose sur un salon en Italie, à Milan ou Vérone.",
+      "intro": "Pour une entreprise étrangère, un salon en Italie est l'occasion de rencontrer distributeurs et clients du marché italien et international. Par rapport à un salon chez soi, langue, prestataires et habitudes changent. Voici ce qu'il faut prévoir.",
+      "sections": [
+        [
+          "Chaque salon a ses règles",
+          "Règlement technique, échéances et services obligatoires sont fixés par chaque salon et site, comme Fiera Milano ou Veronafiere. Récupérez-les dès le début dans l'espace exposants de l'organisateur."
+        ],
+        [
+          "La langue compte",
+          "Beaucoup de documents techniques et de prestataires locaux travaillent en italien. Un interlocuteur qui parle votre langue et l'italien limite les malentendus sur les mesures, les matériaux et les délais."
+        ],
+        [
+          "Délais et logistique",
+          "Prévoyez les délais de transport depuis l'étranger et réservez tôt les hôtels : pendant les grands salons, ils sont complets longtemps à l'avance."
+        ],
+        [
+          "Des supports pour les visiteurs italiens",
+          "Fiches produits et tarifs en italien facilitent l'échange avec les distributeurs locaux. Préparez aussi une version anglaise pour les visiteurs internationaux."
+        ],
+        [
+          "Un conseil de l'AUMA",
+          "L'association allemande des salons rappelle que les salons à l'étranger offrent des opportunités mais demandent d'être attentif aux différences de marché et d'organisation. Commencer tôt reste la règle la plus utile."
+        ]
+      ]
+    }
   }
 };
 export const ARTICLE_KEYS = Object.keys(ARTICLES);
 export const ARTICLE_DATE = '2026-12-02';
-export const articleDate = key => key === 'article_cost' ? '2026-12-03' : ARTICLE_DATE;
-export const ARTICLE_SOURCES = {article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
+const NEW_ARTICLES = ['article_timeline','article_followup','article_standtype','article_redflags','article_italy'];
+export const articleDate = key => key === 'article_cost' ? '2026-12-03' : NEW_ARTICLES.includes(key) ? '2026-12-12' : ARTICLE_DATE;
+export const ARTICLE_SOURCES = {article_timeline:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"], ["AUMA – Trade fair briefings", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/4-trade-fair-briefings/"]],article_followup:[["AUMA – Trade fair lead management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/3-trade-fair-lead-management/"], ["AUMA – Monitoring success", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/9-monitoring-success-making-measurement-measurable/"], ["AUMA Toolbox – Follow-up analysis", "https://toolbox.auma.de/index.php?L=1&id=143"]],article_standtype:[["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_redflags:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"]],article_italy:[["AUMA – Foreign trade fairs", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/8-foreign-trade-fairs-opportunities-challenges-and-special-features/"], ["Fiera Milano", "https://www.fieramilano.it/"], ["Veronafiere", "https://www.veronafiere.it/"]],article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};

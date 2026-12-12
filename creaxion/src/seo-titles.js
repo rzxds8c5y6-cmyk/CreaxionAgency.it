@@ -122,6 +122,36 @@ export const SHORT_TITLES = {
     "de": "Magazin: Messen und Marketing",
     "fr": "Magazine : salons et marketing"
   },
+  "article_timeline": {
+    "it": "Preparare una fiera in 16 settimane",
+    "en": "Planning a trade fair in 16 weeks",
+    "de": "Messevorbereitung in 16 Wochen",
+    "fr": "Préparer un salon en 16 semaines"
+  },
+  "article_followup": {
+    "it": "Follow-up dopo la fiera: entro 48 ore",
+    "en": "Trade fair follow-up within 48 hours",
+    "de": "Messe-Follow-up in 48 Stunden",
+    "fr": "Suivi après un salon : sous 48 heures"
+  },
+  "article_standtype": {
+    "it": "Stand aperto o chiuso? Come scegliere",
+    "en": "Open or closed stand? How to choose",
+    "de": "Offener oder geschlossener Messestand?",
+    "fr": "Stand ouvert ou fermé ? Comment choisir"
+  },
+  "article_redflags": {
+    "it": "Scegliere l'allestitore: 6 segnali d'allarme",
+    "en": "Choosing a stand builder: 6 red flags",
+    "de": "Messebauer auswählen: 6 Warnsignale",
+    "fr": "Choisir son standiste : 6 signaux d'alerte"
+  },
+  "article_italy": {
+    "it": "Esporre in fiera in Italia: guida per aziende estere",
+    "en": "Exhibiting at a trade fair in Italy",
+    "de": "Messeauftritt in Italien: Tipps für Aussteller",
+    "fr": "Exposer sur un salon en Italie"
+  },
   "article_brief": {
     "it": "Come preparare un brief per uno stand",
     "en": "How to prepare an exhibition stand brief",

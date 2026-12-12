@@ -45,3 +45,11 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 - [ ] Le richieste arrivano su Formspree con `tipo_richiesta: preventivo_configuratore` e i campi servizi, fiera_evento,
       citta, periodo, superficie_mq, budget_eur, lingua_contatto. Provare un invio vero dopo la pubblicazione.
 - [ ] Fasce di budget: < 3.000 · 3–5.000 · 5–10.000 · 10–20.000 · 20–50.000 · > 50.000 € + "Preferisco parlarne". Vanno bene?
+
+## Fase 5 – SEO (da controllare prima di pubblicare)
+
+- **Date fiere 2027** prese dai siti ufficiali il 12/12/2026: Salone del Mobile 13–18/4, HostMilano 22–26/10, Vinitaly 11–14/4, Marmomac 28/9–1/10, Motor Bike Expo 22–24/1. Ricontrollarle prima di pubblicare.
+- **Landing Milano e Verona**: confermare che vogliamo davvero proporci per fiere a Rho e Verona, e che il «referente che parla tedesco» è vero (le pagine DE lo promettono).
+- **Pagina Eventi**: confermare i servizi elencati (sede, inviti e iscrizioni, regia, foto/video, gadget, follow-up) e che seguiamo eventi anche all'estero.
+- **5 nuovi articoli** (16 settimane, follow-up 48 ore, stand aperto/chiuso, 6 segnali d'allarme, fiere in Italia per aziende estere), tutti datati 12/12/2026. Il «48 ore» è presentato come nostro consiglio, non come dato. Decidere se pubblicarli tutti insieme o uno ogni due settimane (in quel caso li tolgo e li rimettiamo uno alla volta).
+- L'articolo «6 segnali d'allarme» dice «Noi indichiamo sempre quando un'immagine è un esempio»: va mantenuto vero su tutto il sito.
