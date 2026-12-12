@@ -1838,6 +1838,554 @@ export const COMMERCIAL = {
         ]
       ]
     }
+  },
+  "rimini_stands": {
+    "it": {
+      "slug": "allestimenti-fieristici-rimini",
+      "label": "Stand a Rimini",
+      "title": "Stand per la Fiera di Rimini: SIGEP, TTG ed Ecomondo",
+      "description": "Stand per le fiere di Rimini Expo Centre, da SIGEP a Ecomondo: progetto, grafica, produzione e montaggio con un unico referente. Richiedi un preventivo.",
+      "intro": "Rimini Expo Centre ospita fiere con molti visitatori e buyer esteri: SIGEP per gelateria, pasticceria e caffè, TTG per il turismo, Ecomondo per l'economia circolare. Coordiniamo progetto, grafica, produzione e montaggio rispettando le regole di ogni manifestazione.",
+      "services": [
+        [
+          "Progetto per il tuo settore",
+          "Per il food separiamo degustazione, dimostrazioni e incontri; per il turismo e l'ambiente progettiamo spazi per presentazioni e appuntamenti. Sempre partendo dallo spazio assegnato."
+        ],
+        [
+          "Grafica e materiali",
+          "Grafiche dello stand, schede prodotto, listini e materiali per buyer e distributori, anche in inglese e tedesco."
+        ],
+        [
+          "Montaggio e logistica",
+          "Coordiniamo trasporto, montaggio e smontaggio nelle finestre previste dall'organizzatore."
+        ]
+      ],
+      "venueTitle": "La sede",
+      "venue": [
+        [
+          "Indirizzo",
+          "Rimini Expo Centre, Via Emilia 155, 47921 Rimini"
+        ],
+        [
+          "Prima di progettare",
+          "Regolamento tecnico, scadenze e moduli sono pubblicati nell'area espositori di ogni manifestazione."
+        ]
+      ],
+      "eventsTitle": "Alcune fiere a Rimini nel 2027",
+      "events": [
+        [
+          "SIGEP World",
+          "23–27 gennaio 2027",
+          "https://www.sigep.it/"
+        ],
+        [
+          "TTG Travel Experience",
+          "13–15 ottobre 2027",
+          "https://www.ttgexpo.it/"
+        ],
+        [
+          "Ecomondo",
+          "9–12 novembre 2027",
+          "https://www.ecomondo.com/"
+        ]
+      ],
+      "eventsNote": "Date dalle fonti ufficiali delle manifestazioni: verificale sempre prima di prenotare.",
+      "fairLinks": [
+        "fair_sigep"
+      ],
+      "faq": [
+        [
+          "Siete partner ufficiali di Rimini Expo Centre?",
+          "No. Siamo un fornitore indipendente: lavoriamo per l'espositore e rispettiamo le regole di ogni manifestazione e del quartiere."
+        ],
+        [
+          "Seguite anche aziende estere?",
+          "Sì. Per aziende di Germania, Svizzera e Austria coordiniamo il progetto in Italia e comunichiamo in tedesco o in inglese."
+        ],
+        [
+          "Posso chiedere solo grafiche e materiali?",
+          "Sì, anche se lo stand è fornito dall'organizzatore o da un altro allestitore."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "exhibition-stand-builder-rimini",
+      "label": "Stands in Rimini",
+      "title": "Exhibition stands at Rimini: SIGEP, TTG, Ecomondo",
+      "description": "Exhibition stands for Rimini Expo Centre shows, from SIGEP to Ecomondo: design, graphics, production and build-up with one point of contact.",
+      "intro": "Rimini Expo Centre hosts shows with many international visitors and buyers: SIGEP for gelato, pastry and coffee, TTG for tourism, Ecomondo for the circular economy. We coordinate design, graphics, production and build-up following the rules of each show.",
+      "services": [
+        [
+          "Design for your sector",
+          "For food we separate tasting, demonstrations and meetings; for tourism and environment we design space for presentations and appointments. Always starting from your assigned space."
+        ],
+        [
+          "Graphics and materials",
+          "Stand graphics, product sheets, price lists and materials for buyers and distributors, also in German and Italian."
+        ],
+        [
+          "Build-up and logistics",
+          "We coordinate transport, build-up and dismantling within the organiser's time slots."
+        ]
+      ],
+      "venueTitle": "The venue",
+      "venue": [
+        [
+          "Address",
+          "Rimini Expo Centre, Via Emilia 155, 47921 Rimini, Italy"
+        ],
+        [
+          "Before designing",
+          "Technical rules, deadlines and forms are published in the exhibitor area of each show."
+        ]
+      ],
+      "eventsTitle": "Some trade fairs in Rimini in 2027",
+      "events": [
+        [
+          "SIGEP World",
+          "23–27 January 2027",
+          "https://www.sigep.it/"
+        ],
+        [
+          "TTG Travel Experience",
+          "13–15 October 2027",
+          "https://www.ttgexpo.it/"
+        ],
+        [
+          "Ecomondo",
+          "9–12 November 2027",
+          "https://www.ecomondo.com/"
+        ]
+      ],
+      "eventsNote": "Dates from the shows' official sources: always check them before booking.",
+      "fairLinks": [
+        "fair_sigep"
+      ],
+      "faq": [
+        [
+          "Are you an official partner of Rimini Expo Centre?",
+          "No. We are an independent supplier: we work for the exhibitor and follow the rules of each show and of the venue."
+        ],
+        [
+          "Do you work with exhibitors from abroad?",
+          "Yes. For companies from Germany, Switzerland and Austria we coordinate the project in Italy and communicate in English or German."
+        ],
+        [
+          "Can I order only graphics and materials?",
+          "Yes, even if the stand is provided by the organiser or by another stand builder."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messestand-rimini",
+      "label": "Messestand in Rimini",
+      "title": "Messestand in Rimini: SIGEP, TTG und Ecomondo",
+      "description": "Messestände für Messen im Rimini Expo Centre, von SIGEP bis Ecomondo: Planung, Grafik, Produktion und Aufbau mit einem Ansprechpartner auf Deutsch.",
+      "intro": "Im Rimini Expo Centre finden Messen mit vielen internationalen Besuchern und Einkäufern statt: SIGEP für Eis, Konditorei und Kaffee, TTG für Tourismus, Ecomondo für Kreislaufwirtschaft. Wir koordinieren Planung, Grafik, Produktion und Aufbau nach den Regeln der jeweiligen Messe.",
+      "services": [
+        [
+          "Planung für Ihre Branche",
+          "Für Lebensmittel trennen wir Verkostung, Vorführung und Gespräche; für Tourismus und Umwelt planen wir Flächen für Präsentationen und Termine. Immer ausgehend von Ihrer zugeteilten Fläche."
+        ],
+        [
+          "Grafik und Materialien",
+          "Standgrafik, Produktblätter, Preislisten und Materialien für Einkäufer und Händler, auch auf Italienisch und Englisch."
+        ],
+        [
+          "Aufbau und Logistik",
+          "Wir koordinieren Transport, Aufbau und Abbau in den vom Veranstalter vorgesehenen Zeitfenstern."
+        ]
+      ],
+      "venueTitle": "Das Messegelände",
+      "venue": [
+        [
+          "Adresse",
+          "Rimini Expo Centre, Via Emilia 155, 47921 Rimini, Italien"
+        ],
+        [
+          "Vor der Planung",
+          "Technische Richtlinien, Fristen und Formulare stehen im Ausstellerbereich der jeweiligen Messe."
+        ]
+      ],
+      "eventsTitle": "Einige Messen in Rimini 2027",
+      "events": [
+        [
+          "SIGEP World",
+          "23.–27. Januar 2027",
+          "https://www.sigep.it/"
+        ],
+        [
+          "TTG Travel Experience",
+          "13.–15. Oktober 2027",
+          "https://www.ttgexpo.it/"
+        ],
+        [
+          "Ecomondo",
+          "9.–12. November 2027",
+          "https://www.ecomondo.com/"
+        ]
+      ],
+      "eventsNote": "Termine laut offiziellen Quellen der Messen – bitte vor der Buchung prüfen.",
+      "fairLinks": [
+        "fair_sigep"
+      ],
+      "faq": [
+        [
+          "Sind Sie offizieller Partner von Rimini Expo Centre?",
+          "Nein. Wir sind ein unabhängiger Dienstleister, arbeiten für den Aussteller und halten die Regeln der jeweiligen Messe und des Geländes ein."
+        ],
+        [
+          "Betreuen Sie Aussteller aus Deutschland, Österreich und der Schweiz?",
+          "Ja. Wir koordinieren das Projekt in Italien und sind für Sie auf Deutsch erreichbar."
+        ],
+        [
+          "Kann ich nur Grafik und Druck beauftragen?",
+          "Ja, auch wenn der Stand vom Veranstalter oder einem anderen Messebauer gestellt wird."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "stands-exposition-rimini",
+      "label": "Stands à Rimini",
+      "title": "Stands à Rimini : SIGEP, TTG, Ecomondo",
+      "description": "Stands pour les salons du Rimini Expo Centre, de SIGEP à Ecomondo : conception, graphisme, production et montage avec un seul interlocuteur.",
+      "intro": "Le Rimini Expo Centre accueille des salons avec de nombreux visiteurs et acheteurs étrangers : SIGEP pour la glace, la pâtisserie et le café, TTG pour le tourisme, Ecomondo pour l'économie circulaire. Nous coordonnons conception, graphisme, production et montage selon les règles de chaque salon.",
+      "services": [
+        [
+          "Conception pour votre secteur",
+          "Pour l'alimentaire, nous séparons dégustation, démonstrations et rendez-vous ; pour le tourisme et l'environnement, nous prévoyons des espaces de présentation. Toujours à partir de l'espace attribué."
+        ],
+        [
+          "Graphisme et supports",
+          "Graphismes du stand, fiches produit, tarifs et supports pour acheteurs et distributeurs, aussi en anglais et en allemand."
+        ],
+        [
+          "Montage et logistique",
+          "Nous coordonnons transport, montage et démontage dans les créneaux prévus par l'organisateur."
+        ]
+      ],
+      "venueTitle": "Le lieu",
+      "venue": [
+        [
+          "Adresse",
+          "Rimini Expo Centre, Via Emilia 155, 47921 Rimini, Italie"
+        ],
+        [
+          "Avant de concevoir",
+          "Règlement technique, échéances et formulaires sont publiés dans l'espace exposants de chaque salon."
+        ]
+      ],
+      "eventsTitle": "Quelques salons à Rimini en 2027",
+      "events": [
+        [
+          "SIGEP World",
+          "23–27 janvier 2027",
+          "https://www.sigep.it/"
+        ],
+        [
+          "TTG Travel Experience",
+          "13–15 octobre 2027",
+          "https://www.ttgexpo.it/"
+        ],
+        [
+          "Ecomondo",
+          "9–12 novembre 2027",
+          "https://www.ecomondo.com/"
+        ]
+      ],
+      "eventsNote": "Dates issues des sources officielles des salons : vérifiez-les avant de réserver.",
+      "fairLinks": [
+        "fair_sigep"
+      ],
+      "faq": [
+        [
+          "Êtes-vous partenaire officiel de Rimini Expo Centre ?",
+          "Non. Nous sommes un prestataire indépendant : nous travaillons pour l'exposant et respectons les règles de chaque salon et du site."
+        ],
+        [
+          "Travaillez-vous avec des exposants étrangers ?",
+          "Oui. Pour les entreprises d'Allemagne, de Suisse et d'Autriche, nous coordonnons le projet en Italie et communiquons en anglais ou en allemand."
+        ],
+        [
+          "Puis-je commander uniquement graphismes et supports ?",
+          "Oui, même si le stand est fourni par l'organisateur ou par un autre standiste."
+        ]
+      ]
+    }
+  },
+  "bologna_stands": {
+    "it": {
+      "slug": "allestimenti-fieristici-bologna",
+      "label": "Stand a BolognaFiere",
+      "title": "Stand per BolognaFiere: Cosmoprof e Cersaie",
+      "description": "Stand per le fiere di BolognaFiere, da Cosmoprof a Cersaie: progetto, grafica, produzione e montaggio con un unico referente. Richiedi un preventivo.",
+      "intro": "BolognaFiere ospita fiere internazionali di riferimento: Cosmoprof per la bellezza, Autopromotec per l'aftermarket automotive, Cersaie per ceramica e arredo bagno. Ogni settore ha esigenze diverse: prove prodotto, macchinari, superfici da toccare. Coordiniamo progetto, grafica, produzione e montaggio rispettando le regole di ogni manifestazione.",
+      "services": [
+        [
+          "Progetto per il tuo settore",
+          "Per la cosmetica prevediamo aree di prova e incontri; per macchinari e materiali progettiamo con attenzione a pesi, allacci e supporti. Sempre partendo dallo spazio assegnato."
+        ],
+        [
+          "Grafica e materiali",
+          "Grafiche dello stand, schede prodotto, cataloghi e materiali per distributori, anche in inglese e tedesco."
+        ],
+        [
+          "Montaggio e logistica",
+          "Coordiniamo trasporto, movimentazione merci, montaggio e smontaggio nelle finestre previste dall'organizzatore."
+        ]
+      ],
+      "venueTitle": "La sede",
+      "venue": [
+        [
+          "Indirizzo",
+          "BolognaFiere, Piazza della Costituzione 6, 40128 Bologna"
+        ],
+        [
+          "Prima di progettare",
+          "Regolamento tecnico, scadenze e moduli sono pubblicati nell'area espositori di ogni manifestazione."
+        ]
+      ],
+      "eventsTitle": "Alcune fiere a Bologna nel 2027",
+      "events": [
+        [
+          "Cosmoprof Worldwide Bologna",
+          "18–21 marzo 2027",
+          "https://www.cosmoprof.com/"
+        ],
+        [
+          "Autopromotec",
+          "26–29 maggio 2027",
+          "https://www.autopromotec.com/"
+        ],
+        [
+          "Cersaie",
+          "27 settembre – 1 ottobre 2027",
+          "https://www.cersaie.it/"
+        ]
+      ],
+      "eventsNote": "Date dalle fonti ufficiali delle manifestazioni: verificale sempre prima di prenotare.",
+      "fairLinks": [
+        "fair_cosmoprof"
+      ],
+      "faq": [
+        [
+          "Siete partner ufficiali di BolognaFiere?",
+          "No. Siamo un fornitore indipendente: lavoriamo per l'espositore e rispettiamo le regole di ogni manifestazione e del quartiere."
+        ],
+        [
+          "Seguite anche aziende estere?",
+          "Sì. Per aziende di Germania, Svizzera e Austria coordiniamo il progetto in Italia e comunichiamo in tedesco o in inglese."
+        ],
+        [
+          "Posso chiedere solo grafiche e materiali?",
+          "Sì, anche se lo stand è fornito dall'organizzatore o da un altro allestitore."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "exhibition-stand-builder-bologna",
+      "label": "Stands at BolognaFiere",
+      "title": "Exhibition stands at BolognaFiere: Cosmoprof, Cersaie",
+      "description": "Exhibition stands for BolognaFiere shows, from Cosmoprof to Cersaie: design, graphics, production and build-up with one point of contact.",
+      "intro": "BolognaFiere hosts leading international shows: Cosmoprof for beauty, Autopromotec for the automotive aftermarket, Cersaie for ceramics and bathroom furnishings. Each sector has different needs: product testing, machinery, surfaces to touch. We coordinate design, graphics, production and build-up following the rules of each show.",
+      "services": [
+        [
+          "Design for your sector",
+          "For cosmetics we plan testing and meeting areas; for machinery and materials we design around weights, connections and supports. Always starting from your assigned space."
+        ],
+        [
+          "Graphics and materials",
+          "Stand graphics, product sheets, catalogues and materials for distributors, also in German and Italian."
+        ],
+        [
+          "Build-up and logistics",
+          "We coordinate transport, goods handling, build-up and dismantling within the organiser's time slots."
+        ]
+      ],
+      "venueTitle": "The venue",
+      "venue": [
+        [
+          "Address",
+          "BolognaFiere, Piazza della Costituzione 6, 40128 Bologna, Italy"
+        ],
+        [
+          "Before designing",
+          "Technical rules, deadlines and forms are published in the exhibitor area of each show."
+        ]
+      ],
+      "eventsTitle": "Some trade fairs in Bologna in 2027",
+      "events": [
+        [
+          "Cosmoprof Worldwide Bologna",
+          "18–21 March 2027",
+          "https://www.cosmoprof.com/"
+        ],
+        [
+          "Autopromotec",
+          "26–29 May 2027",
+          "https://www.autopromotec.com/"
+        ],
+        [
+          "Cersaie",
+          "27 September – 1 October 2027",
+          "https://www.cersaie.it/"
+        ]
+      ],
+      "eventsNote": "Dates from the shows' official sources: always check them before booking.",
+      "fairLinks": [
+        "fair_cosmoprof"
+      ],
+      "faq": [
+        [
+          "Are you an official partner of BolognaFiere?",
+          "No. We are an independent supplier: we work for the exhibitor and follow the rules of each show and of the venue."
+        ],
+        [
+          "Do you work with exhibitors from abroad?",
+          "Yes. For companies from Germany, Switzerland and Austria we coordinate the project in Italy and communicate in English or German."
+        ],
+        [
+          "Can I order only graphics and materials?",
+          "Yes, even if the stand is provided by the organiser or by another stand builder."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "messestand-bologna",
+      "label": "Messestand in Bologna",
+      "title": "Messestand in Bologna: Cosmoprof, Cersaie und mehr",
+      "description": "Messestände für Messen bei BolognaFiere, von Cosmoprof bis Cersaie: Planung, Grafik, Produktion und Aufbau mit einem Ansprechpartner auf Deutsch.",
+      "intro": "BolognaFiere ist Gastgeber führender internationaler Messen: Cosmoprof für Kosmetik, Autopromotec für den Kfz-Aftermarket, Cersaie für Keramik und Badausstattung. Jede Branche hat eigene Anforderungen: Produkttests, Maschinen, Oberflächen zum Anfassen. Wir koordinieren Planung, Grafik, Produktion und Aufbau nach den Regeln der jeweiligen Messe.",
+      "services": [
+        [
+          "Planung für Ihre Branche",
+          "Für Kosmetik planen wir Test- und Gesprächsbereiche; für Maschinen und Materialien achten wir auf Gewichte, Anschlüsse und Unterbauten. Immer ausgehend von Ihrer zugeteilten Fläche."
+        ],
+        [
+          "Grafik und Materialien",
+          "Standgrafik, Produktblätter, Kataloge und Materialien für Händler, auch auf Italienisch und Englisch."
+        ],
+        [
+          "Aufbau und Logistik",
+          "Wir koordinieren Transport, Warenbewegung, Aufbau und Abbau in den vom Veranstalter vorgesehenen Zeitfenstern."
+        ]
+      ],
+      "venueTitle": "Das Messegelände",
+      "venue": [
+        [
+          "Adresse",
+          "BolognaFiere, Piazza della Costituzione 6, 40128 Bologna, Italien"
+        ],
+        [
+          "Vor der Planung",
+          "Technische Richtlinien, Fristen und Formulare stehen im Ausstellerbereich der jeweiligen Messe."
+        ]
+      ],
+      "eventsTitle": "Einige Messen in Bologna 2027",
+      "events": [
+        [
+          "Cosmoprof Worldwide Bologna",
+          "18.–21. März 2027",
+          "https://www.cosmoprof.com/"
+        ],
+        [
+          "Autopromotec",
+          "26.–29. Mai 2027",
+          "https://www.autopromotec.com/"
+        ],
+        [
+          "Cersaie",
+          "27. September – 1. Oktober 2027",
+          "https://www.cersaie.it/"
+        ]
+      ],
+      "eventsNote": "Termine laut offiziellen Quellen der Messen – bitte vor der Buchung prüfen.",
+      "fairLinks": [
+        "fair_cosmoprof"
+      ],
+      "faq": [
+        [
+          "Sind Sie offizieller Partner von BolognaFiere?",
+          "Nein. Wir sind ein unabhängiger Dienstleister, arbeiten für den Aussteller und halten die Regeln der jeweiligen Messe und des Geländes ein."
+        ],
+        [
+          "Betreuen Sie Aussteller aus Deutschland, Österreich und der Schweiz?",
+          "Ja. Wir koordinieren das Projekt in Italien und sind für Sie auf Deutsch erreichbar."
+        ],
+        [
+          "Kann ich nur Grafik und Druck beauftragen?",
+          "Ja, auch wenn der Stand vom Veranstalter oder einem anderen Messebauer gestellt wird."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "stands-exposition-bologne",
+      "label": "Stands à BolognaFiere",
+      "title": "Stands pour BolognaFiere : Cosmoprof, Cersaie et plus",
+      "description": "Stands pour les salons de BolognaFiere, de Cosmoprof à Cersaie : conception, graphisme, production et montage avec un seul interlocuteur.",
+      "intro": "BolognaFiere accueille des salons internationaux de référence : Cosmoprof pour la beauté, Autopromotec pour l'après-vente automobile, Cersaie pour la céramique et la salle de bain. Chaque secteur a ses besoins : essais produit, machines, surfaces à toucher. Nous coordonnons conception, graphisme, production et montage selon les règles de chaque salon.",
+      "services": [
+        [
+          "Conception pour votre secteur",
+          "Pour la cosmétique, nous prévoyons des espaces d'essai et de rendez-vous ; pour les machines et matériaux, nous tenons compte des poids, raccordements et supports. Toujours à partir de l'espace attribué."
+        ],
+        [
+          "Graphisme et supports",
+          "Graphismes du stand, fiches produit, catalogues et supports pour distributeurs, aussi en anglais et en allemand."
+        ],
+        [
+          "Montage et logistique",
+          "Nous coordonnons transport, manutention, montage et démontage dans les créneaux prévus par l'organisateur."
+        ]
+      ],
+      "venueTitle": "Le lieu",
+      "venue": [
+        [
+          "Adresse",
+          "BolognaFiere, Piazza della Costituzione 6, 40128 Bologne, Italie"
+        ],
+        [
+          "Avant de concevoir",
+          "Règlement technique, échéances et formulaires sont publiés dans l'espace exposants de chaque salon."
+        ]
+      ],
+      "eventsTitle": "Quelques salons à Bologne en 2027",
+      "events": [
+        [
+          "Cosmoprof Worldwide Bologna",
+          "18–21 mars 2027",
+          "https://www.cosmoprof.com/"
+        ],
+        [
+          "Autopromotec",
+          "26–29 mai 2027",
+          "https://www.autopromotec.com/"
+        ],
+        [
+          "Cersaie",
+          "27 septembre – 1er octobre 2027",
+          "https://www.cersaie.it/"
+        ]
+      ],
+      "eventsNote": "Dates issues des sources officielles des salons : vérifiez-les avant de réserver.",
+      "fairLinks": [
+        "fair_cosmoprof"
+      ],
+      "faq": [
+        [
+          "Êtes-vous partenaire officiel de BolognaFiere ?",
+          "Non. Nous sommes un prestataire indépendant : nous travaillons pour l'exposant et respectons les règles de chaque salon et du site."
+        ],
+        [
+          "Travaillez-vous avec des exposants étrangers ?",
+          "Oui. Pour les entreprises d'Allemagne, de Suisse et d'Autriche, nous coordonnons le projet en Italie et communiquons en anglais ou en allemand."
+        ],
+        [
+          "Puis-je commander uniquement graphismes et supports ?",
+          "Oui, même si le stand est fourni par l'organisateur ou par un autre standiste."
+        ]
+      ]
+    }
   }
 };
 export const COMMERCIAL_KEYS = Object.keys(COMMERCIAL);
@@ -1883,5 +2431,5 @@ export const SERVICE_COMMON = {
     "brief": "Parlons de votre projet"
   }
 };
-export const RELATED = {"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","rome_stands","verona_stands"],"verona_stands":["stand","milan_stands","rome_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
+export const RELATED = {"rome_stands":["stand","partnerships","print"],"milan_stands":["stand","verona_stands","bologna_stands"],"verona_stands":["stand","milan_stands","bologna_stands"],"rimini_stands":["stand","bologna_stands","verona_stands"],"bologna_stands":["stand","rimini_stands","milan_stands"],"partnerships":["stand","corporate","print"],"corporate":["congress","stand","sampling"],"congress":["corporate","stand","print"],"branding":["digital","print","gadgets"],"print":["branding","stand","gadgets"],"popup":["branding","sampling","print"],"sampling":["popup","corporate","gadgets"],"digital":["branding","corporate","stand"],"gadgets":["print","stand","sampling"]};
 export const SERVICE_MEDIA = {"rome_stands":"/offline/expo.jpg","print":"/offline/print.jpg","sampling":"/offline/sampling.jpg"};

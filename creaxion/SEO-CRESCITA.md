@@ -7,7 +7,7 @@ Bozza del 12/12/2026. Il sito non è ancora pubblicato, quindi non ci sono dati 
 - 184 pagine prerenderizzate in 4 lingue con titolo, descrizione, canonical e hreflang controllati a ogni build.
 - Sitemap e robots.txt generati in automatico.
 - Dati strutturati: azienda (ProfessionalService, ora con aree servite, lingue, fondatori e payoff), servizi, articoli, FAQ di home ed eventi.
-- Landing locali: Roma, Milano (Rho), Verona; DE con «Italien», mai «Rom» nel titolo della home.
+- Landing locali: Roma, Milano (Rho), Verona, Rimini e Bologna (12/12, date 2027 verificate sui siti ufficiali); DE con «Italien», mai «Rom» nel titolo della home.
 - 13 pagine fiera 2027, 8 pagine servizio, articoli del magazine.
 - Home (12/12): titolo e descrizione allineati alla nuova apertura del brand, senza «a Roma».
 
@@ -22,8 +22,7 @@ Bozza del 12/12/2026. Il sito non è ancora pubblicato, quindi non ci sono dati 
 
 | # | Pagina | Perché |
 |---|---|---|
-| 1 | Allestimenti fieristici Rimini (IT/EN/DE/FR) | Prevista dal brief; Rimini ospita fiere con molti espositori esteri |
-| 2 | Allestimenti fieristici Bologna (IT/EN/DE/FR) | Prevista dal brief; BolognaFiere ha fiere internazionali |
+| ✅ | Allestimenti fieristici Rimini e Bologna (IT/EN/DE/FR) | Fatte il 12/12 |
 | 3 | Eventi aziendali Roma / Milano | La home ora parla anche di eventi: servono pagine locali dedicate |
 | 4 | DE: «Firmenevent in Italien» | Stesso pubblico DACH delle landing Messe, lato eventi |
 | 5 | Un articolo al mese nel magazine | Domande reali dei clienti (prezzi, tempi, regole delle fiere) |

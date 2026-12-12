@@ -58,3 +58,8 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 
 - In GA4 registrare le dimensioni personalizzate lead_source, form, step_name, step_number (istruzioni in ANALYTICS-DEPLOYMENT.md).
 - Le email di Formspree ora contengono «pagina_provenienza» (la pagina del sito da cui parte la richiesta). Non è un dato personale, ma valutare se citarlo nell'informativa privacy.
+
+## Landing Rimini e Bologna (12/12/2026)
+
+- Date 2027 prese dai siti ufficiali il 12/12/2026: SIGEP 23–27 gen, TTG 13–15 ott, Ecomondo 9–12 nov (Rimini); Cosmoprof 18–21 mar, Autopromotec 26–29 mag, Cersaie 27 set – 1 ott (Bologna). Ricontrollarle prima di pubblicare.
+- Confermare che seguiamo davvero fiere a Rimini e Bologna e i settori citati (food, turismo, ambiente, cosmetica, automotive, ceramica).
