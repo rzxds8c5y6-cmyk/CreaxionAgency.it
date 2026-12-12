@@ -964,10 +964,156 @@ export const ARTICLES = {
         ]
       ]
     }
+  },
+  "article_events": {
+    "it": {
+      "slug": "organizzare-evento-aziendale-italia",
+      "title": "Organizzare un evento aziendale in Italia: la checklist",
+      "description": "Come organizzare un evento aziendale in Italia: obiettivo, data, sede, programma, inviti, giorno dell'evento e follow-up, passo per passo.",
+      "intro": "Una convention, un kick-off o un lancio di prodotto riescono bene quando ogni decisione segue un ordine chiaro. Questa è la checklist che usiamo per impostare un evento aziendale, dal primo brief ai messaggi dopo l'evento. Sono indicazioni pratiche nostre, non regole di settore.",
+      "sections": [
+        [
+          "Parti dall'obiettivo",
+          "Prima della sede e del programma, scrivi in una frase cosa devono sapere, sentire o fare i partecipanti alla fine dell'evento. Da quella frase dipendono il formato, la durata e il budget."
+        ],
+        [
+          "Fissa data, ospiti e budget",
+          "Decidi un periodo, il numero indicativo di ospiti e un budget massimo. Controlla se nella stessa città ci sono fiere o grandi eventi: in quei giorni hotel e trasporti si riempiono presto. Per eventi con molti ospiti ti consigliamo di iniziare almeno tre mesi prima."
+        ],
+        [
+          "Scegli la sede con un sopralluogo",
+          "Verifica capienza, accessibilità, dotazione audio-video, orari di montaggio e smontaggio e se la sede impone fornitori interni per catering o tecnica. Un sopralluogo, anche fatto da chi organizza per te con foto e video, evita sorprese."
+        ],
+        [
+          "Dai all'evento un'identità e un programma",
+          "Un nome, una linea grafica coerente con il brand e un'agenda con tempi realistici, pause comprese. Da qui nascono inviti, segnaletica, badge, presentazioni e contenuti per i social."
+        ],
+        [
+          "Inviti, iscrizioni e lingue",
+          "Manda prima una data da salvare, poi l'invito con il modulo di iscrizione e infine un promemoria con le informazioni pratiche. Se gli ospiti arrivano dall'estero, prepara i materiali anche in inglese o in tedesco."
+        ],
+        [
+          "Il giorno dell'evento",
+          "Serve un referente unico che conosca la scaletta minuto per minuto, i contatti di tutti i fornitori e un piano B per tecnica, meteo e ritardi."
+        ],
+        [
+          "Dopo l'evento",
+          "Entro pochi giorni invia ringraziamenti, presentazioni e foto, raccogli i feedback e confronta i risultati con l'obiettivo iniziale. È il punto di partenza per il prossimo evento."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "organising-corporate-event-italy",
+      "title": "Organising a corporate event in Italy: checklist",
+      "description": "How to organise a corporate event in Italy: goal, date, venue, programme, invitations, event day and follow-up, step by step.",
+      "intro": "A convention, kick-off or product launch works when every decision follows a clear order. This is the checklist we use to set up a corporate event, from the first brief to the messages after the event. It is our practical advice, not an industry rule.",
+      "sections": [
+        [
+          "Start from the goal",
+          "Before venue and programme, write in one sentence what attendees should know, feel or do at the end of the event. Format, length and budget all follow from that sentence."
+        ],
+        [
+          "Set date, guests and budget",
+          "Choose a period, an approximate number of guests and a maximum budget. Check whether trade fairs or major events take place in the same city: hotels and transport fill up early on those days. For events with many guests we suggest starting at least three months ahead."
+        ],
+        [
+          "Choose the venue with a site visit",
+          "Check capacity, accessibility, audio-video equipment, set-up and dismantling times and whether the venue requires its own catering or technical suppliers. A site visit, even one done for you by your organiser with photos and video, avoids surprises."
+        ],
+        [
+          "Give the event an identity and a programme",
+          "A name, a visual line consistent with your brand and an agenda with realistic timings, breaks included. Invitations, signage, badges, presentations and social content all start from here."
+        ],
+        [
+          "Invitations, registration and languages",
+          "First send a save-the-date, then the invitation with the registration form and finally a reminder with practical information. If guests come from abroad, prepare materials in English or German too."
+        ],
+        [
+          "The event day",
+          "You need one contact who knows the minute-by-minute schedule, every supplier's details and a plan B for technology, weather and delays."
+        ],
+        [
+          "After the event",
+          "Within a few days send thanks, presentations and photos, collect feedback and compare results with the original goal. It is the starting point for the next event."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenevent-italien-planen",
+      "title": "Firmenevent in Italien planen: die Checkliste",
+      "description": "So planen Sie ein Firmenevent in Italien: Ziel, Termin, Location, Programm, Einladungen, Veranstaltungstag und Follow-up, Schritt für Schritt.",
+      "intro": "Eine Tagung, ein Kick-off oder ein Produktlaunch gelingt, wenn jede Entscheidung einer klaren Reihenfolge folgt. Das ist die Checkliste, mit der wir ein Firmenevent aufsetzen, vom ersten Briefing bis zur Nachbereitung. Es sind unsere praktischen Empfehlungen, keine Branchenregeln.",
+      "sections": [
+        [
+          "Beginnen Sie mit dem Ziel",
+          "Schreiben Sie vor Location und Programm in einem Satz auf, was die Teilnehmenden am Ende wissen, fühlen oder tun sollen. Format, Dauer und Budget ergeben sich aus diesem Satz."
+        ],
+        [
+          "Termin, Gäste und Budget festlegen",
+          "Legen Sie einen Zeitraum, eine ungefähre Gästezahl und ein Maximalbudget fest. Prüfen Sie, ob in derselben Stadt Messen oder Großveranstaltungen stattfinden: An diesen Tagen sind Hotels und Verkehrsmittel früh ausgebucht. Bei vielen Gästen empfehlen wir, mindestens drei Monate vorher zu beginnen."
+        ],
+        [
+          "Location mit Besichtigung auswählen",
+          "Prüfen Sie Kapazität, Barrierefreiheit, Medientechnik, Auf- und Abbauzeiten und ob die Location eigene Dienstleister für Catering oder Technik vorschreibt. Eine Besichtigung, auch durch Ihren Partner vor Ort mit Fotos und Videos, vermeidet Überraschungen."
+        ],
+        [
+          "Dem Event einen Auftritt und ein Programm geben",
+          "Ein Name, ein Erscheinungsbild passend zu Ihrer Marke und eine Agenda mit realistischen Zeiten, Pausen inklusive. Daraus entstehen Einladungen, Beschilderung, Badges, Präsentationen und Social-Media-Inhalte."
+        ],
+        [
+          "Einladungen, Anmeldung und Sprachen",
+          "Senden Sie zuerst ein Save-the-Date, dann die Einladung mit Anmeldeformular und zuletzt eine Erinnerung mit den praktischen Informationen. Kommen Gäste aus mehreren Ländern, bereiten Sie die Materialien auch auf Englisch oder Italienisch vor."
+        ],
+        [
+          "Der Veranstaltungstag",
+          "Sie brauchen einen Ansprechpartner, der den Ablauf minutengenau kennt, die Kontakte aller Dienstleister hat und einen Plan B für Technik, Wetter und Verspätungen."
+        ],
+        [
+          "Nach dem Event",
+          "Senden Sie innerhalb weniger Tage Dank, Präsentationen und Fotos, sammeln Sie Feedback und vergleichen Sie die Ergebnisse mit dem ursprünglichen Ziel. Das ist der Ausgangspunkt für das nächste Event."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "organiser-evenement-entreprise-italie",
+      "title": "Organiser un événement d’entreprise en Italie",
+      "description": "Comment organiser un événement d'entreprise en Italie : objectif, date, lieu, programme, invitations, jour J et suivi, étape par étape.",
+      "intro": "Une convention, un kick-off ou un lancement de produit réussit quand chaque décision suit un ordre clair. Voici la checklist que nous utilisons pour préparer un événement d'entreprise, du premier brief aux messages après l'événement. Ce sont nos conseils pratiques, pas des règles du secteur.",
+      "sections": [
+        [
+          "Partez de l'objectif",
+          "Avant le lieu et le programme, écrivez en une phrase ce que les participants doivent savoir, ressentir ou faire à la fin de l'événement. Format, durée et budget en découlent."
+        ],
+        [
+          "Fixez date, invités et budget",
+          "Choisissez une période, un nombre approximatif d'invités et un budget maximum. Vérifiez si des salons ou de grands événements ont lieu dans la même ville : hôtels et transports sont vite complets ces jours-là. Pour un événement avec beaucoup d'invités, nous conseillons de commencer au moins trois mois avant."
+        ],
+        [
+          "Choisissez le lieu après une visite",
+          "Vérifiez capacité, accessibilité, équipement audiovisuel, horaires de montage et de démontage, et si le lieu impose ses propres prestataires de traiteur ou de technique. Une visite, même faite pour vous par votre organisateur avec photos et vidéos, évite les surprises."
+        ],
+        [
+          "Donnez à l'événement une identité et un programme",
+          "Un nom, une ligne graphique cohérente avec votre marque et un programme aux horaires réalistes, pauses comprises. Invitations, signalétique, badges, présentations et contenus sociaux en découlent."
+        ],
+        [
+          "Invitations, inscriptions et langues",
+          "Envoyez d'abord un save-the-date, puis l'invitation avec le formulaire d'inscription et enfin un rappel avec les informations pratiques. Si des invités viennent de l'étranger, préparez aussi les supports en anglais ou en allemand."
+        ],
+        [
+          "Le jour J",
+          "Il faut un interlocuteur unique qui connaît le déroulé minute par minute, les coordonnées de tous les prestataires et un plan B pour la technique, la météo et les retards."
+        ],
+        [
+          "Après l'événement",
+          "Dans les jours qui suivent, envoyez remerciements, présentations et photos, recueillez les avis et comparez les résultats à l'objectif de départ. C'est le point de départ du prochain événement."
+        ]
+      ]
+    }
   }
 };
 export const ARTICLE_KEYS = Object.keys(ARTICLES);
 export const ARTICLE_DATE = '2026-12-02';
-const NEW_ARTICLES = ['article_timeline','article_followup','article_standtype','article_redflags','article_italy'];
+const NEW_ARTICLES = ['article_timeline','article_followup','article_standtype','article_redflags','article_italy','article_events'];
 export const articleDate = key => key === 'article_cost' ? '2026-12-03' : NEW_ARTICLES.includes(key) ? '2026-12-12' : ARTICLE_DATE;
-export const ARTICLE_SOURCES = {article_timeline:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"], ["AUMA – Trade fair briefings", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/4-trade-fair-briefings/"]],article_followup:[["AUMA – Trade fair lead management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/3-trade-fair-lead-management/"], ["AUMA – Monitoring success", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/9-monitoring-success-making-measurement-measurable/"], ["AUMA Toolbox – Follow-up analysis", "https://toolbox.auma.de/index.php?L=1&id=143"]],article_standtype:[["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_redflags:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"]],article_italy:[["AUMA – Foreign trade fairs", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/8-foreign-trade-fairs-opportunities-challenges-and-special-features/"], ["Fiera Milano", "https://www.fieramilano.it/"], ["Veronafiere", "https://www.veronafiere.it/"]],article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};
+export const ARTICLE_SOURCES = {article_events:[["Convention Bureau Italia", "https://www.conventionbureauitalia.com/en/"], ["Federcongressi&eventi", "https://www.federcongressi.it/"]],article_timeline:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"], ["AUMA – Trade fair briefings", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/4-trade-fair-briefings/"]],article_followup:[["AUMA – Trade fair lead management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/3-trade-fair-lead-management/"], ["AUMA – Monitoring success", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/9-monitoring-success-making-measurement-measurable/"], ["AUMA Toolbox – Follow-up analysis", "https://toolbox.auma.de/index.php?L=1&id=143"]],article_standtype:[["AUMA – Tips for trade fair participation", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/"]],article_redflags:[["AUMA – Trade fair project management", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/"]],article_italy:[["AUMA – Foreign trade fairs", "https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/8-foreign-trade-fairs-opportunities-challenges-and-special-features/"], ["Fiera Milano", "https://www.fieramilano.it/"], ["Veronafiere", "https://www.veronafiere.it/"]],article_cost:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade Fair Benefit Check','https://toolbox.auma.de/en/'],['Fiera Roma – Esponi','https://www.fieraroma.it/esponi/']],article_brief:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['Messe Frankfurt – Stand engineering','https://www.messefrankfurt.com/frankfurt/en/services/technology.html']],article_budget:[['AUMA – Trade fair project management','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/2-trade-fair-project-management/'],['AUMA – Trade fair participation and follow-up','https://www.auma.de/en/exhibit/tips-for-trade-fair-participation/']]};

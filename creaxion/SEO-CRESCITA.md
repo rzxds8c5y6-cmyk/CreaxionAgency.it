@@ -41,3 +41,5 @@ Ogni pagina nuova: date delle fiere verificate sui siti ufficiali, nessun numero
 - Search Console, ogni mese: impressioni e clic per pagina e per lingua, query che portano traffico.
 - GA4: richieste di preventivo per pagina di provenienza (già tracciato).
 - Dopo 3 mesi: decidere quali landing ampliare in base alle query che compaiono davvero.
+
+- ✅ 12/12/2026: articolo «Organizzare un evento aziendale in Italia: la checklist» (DE «Firmenevent in Italien planen»), primo articolo del magazine sugli eventi.

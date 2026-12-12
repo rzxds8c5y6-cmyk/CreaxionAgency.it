@@ -146,6 +146,12 @@ export const SHORT_TITLES = {
     "de": "Messebauer auswählen: 6 Warnsignale",
     "fr": "Choisir son standiste : 6 signaux d'alerte"
   },
+  "article_events": {
+    "it": "Organizzare un evento aziendale in Italia",
+    "en": "Organising a corporate event in Italy",
+    "de": "Firmenevent in Italien planen: Checkliste",
+    "fr": "Organiser un événement d’entreprise en Italie"
+  },
   "article_italy": {
     "it": "Esporre in fiera in Italia: guida per aziende estere",
     "en": "Exhibiting at a trade fair in Italy",
