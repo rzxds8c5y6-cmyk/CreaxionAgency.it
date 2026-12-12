@@ -42,3 +42,19 @@
 /* Unica entrata animata: l'hero sale di pochi pixel */
 .hero-in { animation: fadeUp 0.5s cubic-bezier(0.2, 0, 0, 1) both; }
 @media (prefers-reduced-motion: reduce) { .hero-in { animation: none; } }
+
+/* ── Emblema del metodo (X interattiva con il payoff) ── */
+@keyframes embspin    { to { transform: rotate(360deg); } }
+@keyframes embspinrev { to { transform: rotate(-360deg); } }
+@keyframes embdash    { to { stroke-dashoffset: -40; } }
+@keyframes embping    { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+.emb-spin, .emb-spin-rev, .emb-ping { transform-box: fill-box; transform-origin: center; }
+.emb-spin { animation: embspin 70s linear infinite; }
+.emb-spin-rev { animation: embspinrev 90s linear infinite; }
+.emb-link-active { animation: embdash 1.2s linear infinite; }
+.emb-ping { animation: embping 1.8s ease-out infinite; }
+@keyframes embcap  { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes embfill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.emb-caption { animation: embcap .5s ease-out both; }
+.emblem-offscreen .emb-spin, .emblem-offscreen .emb-spin-rev, .emblem-offscreen .emb-link-active, .emblem-offscreen .emb-ping { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .emb-spin, .emb-spin-rev, .emb-link-active, .emb-ping, .emb-caption { animation: none; } }
