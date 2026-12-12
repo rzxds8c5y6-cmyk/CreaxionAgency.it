@@ -59,7 +59,7 @@ export function Logo({ size = "md", onClick, href = "/" }) {
   if (onClick) {
     return (
       <a href={href} onClick={(e) => { if (isModifiedClick(e)) return; e.preventDefault(); onClick(); }}
-        className={`${cls} rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400`} aria-label={tr("CreaXion — Home")}>
+        className={`${cls} rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua`} aria-label={tr("CreaXion — Home")}>
         {inner}
       </a>
     );
@@ -74,10 +74,10 @@ export function Container({ children, className = "" }) {
 }
 
 export function Button({ children, onClick, variant = "primary", type = "button", disabled = false, className = "" }) {
-  const base = "inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
+  const base = "inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua focus-visible:ring-offset-2 focus-visible:ring-offset-black";
   const variants = {
-    primary:   "bg-cyan-400 text-black hover:bg-cyan-300 hover:scale-[1.02] active:scale-[0.98]",
-    secondary: "border border-white/20 text-white hover:border-cyan-300 hover:bg-white/5 active:scale-[0.98]",
+    primary:   "bg-aqua text-black hover:bg-aqua/85 active:scale-[0.98]",
+    secondary: "border border-white/20 text-white hover:border-white/40 hover:bg-white/5 active:scale-[0.98]",
   };
   return (
     <button type={type} onClick={onClick} disabled={disabled} className={`${base} ${variants[variant]} ${className}`}>
@@ -89,8 +89,8 @@ export function Button({ children, onClick, variant = "primary", type = "button"
 export function SectionTitle({ eyebrow, title, text, centered = false, as: Heading = "h2" }) {
   return (
     <div className={`max-w-3xl ${centered ? "mx-auto text-center" : ""}`}>
-      {eyebrow && <p className="mb-4 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">{eyebrow}</p>}
-      <Heading className="text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{title}</Heading>
+      {eyebrow && <p className="mb-4 text-sm text-white/50">{eyebrow}</p>}
+      <Heading className="text-4xl font-bold leading-tight tracking-tight md:text-5xl">{title}</Heading>
       {text && <p className="mt-5 text-lg leading-8 text-white/60">{text}</p>}
     </div>
   );
@@ -98,7 +98,7 @@ export function SectionTitle({ eyebrow, title, text, centered = false, as: Headi
 
 export function Badge({ children }) {
   return (
-    <span className="inline-flex items-center gap-1.5 rounded-full border border-cyan-400/20 bg-cyan-400/5 px-3 py-1 text-xs font-semibold text-cyan-400">
+    <span className="inline-flex items-center gap-1.5 rounded-full border border-aqua/20 bg-aqua/5 px-3 py-1 text-xs font-semibold text-aqua">
       {children}
     </span>
   );
@@ -124,7 +124,7 @@ export function LangSwitch({ page, onSwitch, className = "" }) {
         <a key={l} href={pathFor(page === "notfound" ? "home" : page, l)} hrefLang={l} lang={l} title={LANG_NAMES[l]}
           aria-current={l === cur ? "true" : undefined}
           onClick={(e) => { if (isModifiedClick(e)) return; e.preventDefault(); onSwitch(l); }}
-          className={`rounded px-2 py-1 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${l === cur ? "bg-cyan-400/15 text-cyan-300" : "text-white/55 hover:text-white"}`}>
+          className={`rounded px-2 py-1 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua ${l === cur ? "bg-aqua/15 text-aqua" : "text-white/55 hover:text-white"}`}>
           {l.toUpperCase()}
         </a>
       ))}
@@ -136,7 +136,7 @@ export function LangNotice({ children }) {
   if (getLang() === "it") return null;
   return (
     <Container className="pt-8">
-      <p className="rounded-2xl border border-cyan-400/20 bg-cyan-400/5 px-5 py-4 text-sm text-white/70">{children}</p>
+      <p className="rounded-2xl border border-aqua/20 bg-aqua/5 px-5 py-4 text-sm text-white/70">{children}</p>
     </Container>
   );
 }

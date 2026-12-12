@@ -24,7 +24,7 @@ export function AgenziaPage({ setPage }) {
               "Lavoriamo come un'estensione del tuo team, con piena trasparenza sui risultati e sulle decisioni."
             )],
           ].map(([t, d]) => (
-            <article key={t} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+            <article key={t} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-8">
               <h3 className="text-2xl font-bold">{t}</h3>
               <p className="mt-3 leading-7 text-white/55">{d}</p>
             </article>

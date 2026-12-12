@@ -10,8 +10,8 @@ import { FormSelect } from "../components/FormSelect.jsx";
 
 const STEPS = ["needs", "event", "size", "budget", "lang", "contact"];
 const copy = () => CONFIG[getLang()] || CONFIG.it;
-const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-cyan-400/60 ${error ? "border-red-400/60" : "border-white/10"}`;
-const choiceClass = (on) => `flex min-h-[3.5rem] w-full cursor-pointer items-center gap-3 rounded-2xl border px-5 py-3 text-left text-base transition-colors ${on ? "border-cyan-400 bg-cyan-400/10 text-white" : "border-white/15 text-white/80 hover:border-white/40"}`;
+const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
+const choiceClass = (on) => `flex min-h-[3.5rem] w-full cursor-pointer items-center gap-3 rounded-2xl border px-5 py-3 text-left text-base transition-colors ${on ? "border-aqua bg-aqua/10 text-white" : "border-white/15 text-white/80 hover:border-white/40"}`;
 
 const initialData = (lang) => ({
   needs: [], fair: "", eventName: "", city: "", date: "",
@@ -23,7 +23,7 @@ const initialData = (lang) => ({
 function Choice({ type = "checkbox", name, checked, onChange, children }) {
   return (
     <label className={choiceClass(checked)}>
-      <input type={type} name={name} checked={checked} onChange={onChange} className="h-5 w-5 shrink-0 accent-cyan-400" />
+      <input type={type} name={name} checked={checked} onChange={onChange} className="h-5 w-5 shrink-0 accent-aqua" />
       <span>{children}</span>
     </label>
   );
@@ -113,14 +113,14 @@ export function PreventivoPage({ setPage }) {
     return (
       <Container>
         <section className="mx-auto max-w-2xl scroll-mt-24 py-20">
-          <h1 ref={heading} tabIndex={-1} className="text-4xl font-extrabold leading-tight tracking-tight outline-none md:text-5xl">{t.title}</h1>
+          <h1 ref={heading} tabIndex={-1} className="text-4xl font-bold leading-tight tracking-tight outline-none md:text-5xl">{t.title}</h1>
           <p className="mt-5 text-lg leading-8 text-white/70">{t.text}</p>
-          <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-4 text-base font-semibold text-black hover:bg-cyan-300">
+          <a href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-4 text-base font-semibold text-black hover:bg-aqua/85">
             <Icon name="whatsapp" size={18} />{t.whatsapp}
           </a>
           <div className="mt-12 border-t border-white/10 pt-8">
             <p className="text-sm font-semibold text-white/50">{t.checklistTitle}</p>
-            <NavLink page="checklist" onNavigate={setPage} className="mt-2 inline-flex items-center gap-2 text-lg font-semibold text-cyan-400 hover:underline">
+            <NavLink page="checklist" onNavigate={setPage} className="mt-2 inline-flex items-center gap-2 text-lg font-semibold text-aqua hover:underline">
               {t.checklist}<Icon name="arrow" size={16} />
             </NavLink>
           </div>
@@ -144,12 +144,12 @@ export function PreventivoPage({ setPage }) {
   return (
     <Container>
       <section className="mx-auto max-w-2xl scroll-mt-24 py-16 md:py-20">
-        <p className="text-sm font-semibold text-cyan-400">{c.eyebrow}</p>
-        <h1 className="mt-3 text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{c.title}</h1>
+        <p className="text-sm font-semibold text-aqua">{c.eyebrow}</p>
+        <h1 className="mt-3 text-4xl font-bold leading-tight tracking-tight md:text-5xl">{c.title}</h1>
         <p className="mt-4 text-lg leading-8 text-white/65">{c.intro}</p>
 
         <div className="mt-10" aria-hidden="true">
-          <div className="flex gap-1.5">{STEPS.map((k, i) => <span key={k} className={`h-1.5 flex-1 rounded-full ${i <= step ? "bg-cyan-400" : "bg-white/15"}`} />)}</div>
+          <div className="flex gap-1.5">{STEPS.map((k, i) => <span key={k} className={`h-1.5 flex-1 rounded-full ${i <= step ? "bg-aqua" : "bg-white/15"}`} />)}</div>
         </div>
 
         <form onSubmit={submit} noValidate className="mt-6">
@@ -200,9 +200,9 @@ export function PreventivoPage({ setPage }) {
                 <textarea id="pv-messaggio" rows={4} value={data.messaggio} onChange={(ev) => set("messaggio", ev.target.value)} className={`${inputClass(false)} resize-none`} />
               </div>
               <label className="flex cursor-pointer items-start gap-3 pt-2">
-                <input type="checkbox" checked={data.privacy} onChange={(ev) => set("privacy", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-cyan-400" />
+                <input type="checkbox" checked={data.privacy} onChange={(ev) => set("privacy", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-aqua" />
                 <span className="text-sm leading-relaxed text-white/65">{s.contact.privacyBefore}{" "}
-                  <a href={pathFor("privacy", lang)} target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">{s.contact.privacyLink}</a>{" "}{s.contact.privacyAfter}</span>
+                  <a href={pathFor("privacy", lang)} target="_blank" rel="noopener noreferrer" className="text-aqua hover:underline">{s.contact.privacyLink}</a>{" "}{s.contact.privacyAfter}</span>
               </label>
               {err("privacy")}
             </div>}

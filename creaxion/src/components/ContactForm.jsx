@@ -64,19 +64,19 @@ export function ContactForm() {
     <div className={span ? "md:col-span-2" : ""}>
       <input type={type} name={key} aria-label={placeholder} autoComplete={key==="nome"?"name":key==="azienda"?"organization":key==="email"?"email":key==="telefono"?"tel":"off"} value={form[key]} placeholder={placeholder}
         onChange={(ev) => { setForm((f) => ({ ...f, [key]: ev.target.value })); setErrors((er) => ({ ...er, [key]: "" })); }}
-        className={`w-full rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-cyan-400/60 ${errors[key] ? "border-red-400/60" : "border-white/10"}`}
+        className={`w-full rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors[key] ? "border-red-400/60" : "border-white/10"}`}
       />
       {errors[key] && <p className="mt-1.5 text-xs text-red-400">{errors[key]}</p>}
     </div>
   );
 
-  const inputStyle = "w-full rounded-2xl border border-white/10 bg-black/40 px-5 py-4 text-sm text-white outline-none focus:border-cyan-400/60";
+  const inputStyle = "w-full rounded-2xl border border-white/10 bg-black/40 px-5 py-4 text-sm text-white outline-none focus:border-aqua/60";
   const update = (key,value) => setDetails(d => ({...d,[key]:value}));
   const quoteField = (key,label,type="text") => <label className="block text-sm text-white/70">{label}<input className={inputStyle+" mt-2"} name={key} type={type} min={type==="number"?"0":undefined} step={type==="number"?"any":undefined} maxLength={type==="text"?150:undefined} value={details[key]} onChange={e=>update(key,e.target.value)}/></label>;
   if (status === "success") {
     return (
-      <div className="flex flex-col items-center justify-center gap-5 rounded-3xl border border-cyan-400/20 bg-cyan-400/5 p-12 text-center">
-        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-cyan-400/30 bg-cyan-400/10 text-cyan-400"><Icon name="check" size={28} /></div>
+      <div className="flex flex-col items-center justify-center gap-5 rounded-2xl border border-aqua/20 bg-aqua/5 p-12 text-center">
+        <div className="flex h-16 w-16 items-center justify-center rounded-full border border-aqua/30 bg-aqua/10 text-aqua"><Icon name="check" size={28} /></div>
         <h3 className="text-2xl font-bold">{tr("Messaggio inviato!")}</h3>
         <p className="text-white/60">{tr("Ti risponderemo entro 24 ore per fissare una call conoscitiva.")}</p>
         <Button onClick={() => setStatus("idle")} variant="secondary">{tr("Invia un altro messaggio")}</Button>
@@ -85,7 +85,7 @@ export function ContactForm() {
   }
 
   return (
-    <form id="quote-form" onSubmit={handleSubmit} noValidate className="scroll-mt-24 rounded-3xl border border-white/10 bg-white/[0.03] p-8">
+    <form id="quote-form" onSubmit={handleSubmit} noValidate className="scroll-mt-24 rounded-2xl border border-white/10 bg-white/[0.03] p-8">
       <h3 className="text-xl font-bold mb-6">{tr("Raccontaci il tuo progetto")}</h3>
       <FormSelect className="mb-5" label={c.kind} value={kind} onChange={setKind} options={[{value:"general",label:c.general},{value:"stand",label:c.stand}]} />
       <div className="grid gap-4 md:grid-cols-2">
@@ -94,7 +94,7 @@ export function ContactForm() {
         {field("email",    tr("Email *"),    "email", true)}
         {field("telefono", tr("Telefono"),   "tel",   true)}
         {kind === "stand" && <fieldset className="md:col-span-2 rounded-2xl border border-white/10 p-4">
-          <legend className="px-2 text-sm font-semibold text-cyan-400">{c.details}</legend>
+          <legend className="px-2 text-sm font-semibold text-aqua">{c.details}</legend>
           <p className="mb-4 text-xs leading-5 text-white/55">{c.note}</p>
           <div className="grid gap-4 md:grid-cols-2">
             <FormSelect className="md:col-span-2" label={c.fair} value={details.fair} onChange={value=>update("fair",value)} options={[{value:"",label:c.other},...FAIR_KEYS.map(key=>({value:key,label:FAIRS[key].name+" 2027"}))]} />
@@ -103,7 +103,7 @@ export function ContactForm() {
             <FormSelect label={c.budget} value={details.budget} onChange={value=>update("budget",value)} options={[{value:"",label:c.choose},...["< 3000","3000–5000","5000–10000","10000–20000","20000–50000","> 50000"].map(v=>({value:v,label:v+" €"}))]} />
             <fieldset className="md:col-span-2"><legend className="mb-3 text-sm text-white/70">{c.services}</legend>
               <div className="grid gap-3">{SERVICE_IDS.map((id,i)=><label key={id} className="flex items-start gap-3 text-sm text-white/70">
-                <input type="checkbox" className="mt-1 accent-cyan-400" checked={details.services.includes(id)} onChange={e=>setDetails(d=>({...d,services:e.target.checked?[...d.services,id]:d.services.filter(v=>v!==id)}))}/>{c.options[i]}
+                <input type="checkbox" className="mt-1 accent-aqua" checked={details.services.includes(id)} onChange={e=>setDetails(d=>({...d,services:e.target.checked?[...d.services,id]:d.services.filter(v=>v!==id)}))}/>{c.options[i]}
               </label>)}</div>
             </fieldset>
           </div>
@@ -111,7 +111,7 @@ export function ContactForm() {
         <div className="md:col-span-2">
           <textarea name="messaggio" aria-label={c.message} value={form.messaggio} placeholder={tr("Di cosa hai bisogno? Raccontaci il tuo progetto... *")}
             onChange={(ev) => { setForm((f) => ({ ...f, messaggio: ev.target.value })); setErrors((er) => ({ ...er, messaggio: "" })); }}
-            rows={5} className={`w-full resize-none rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-cyan-400/60 ${errors.messaggio ? "border-red-400/60" : "border-white/10"}`}
+            rows={5} className={`w-full resize-none rounded-2xl border bg-black/40 px-5 py-4 text-sm placeholder:text-white/30 outline-none transition-colors duration-200 focus:border-aqua/60 ${errors.messaggio ? "border-red-400/60" : "border-white/10"}`}
           />
           {errors.messaggio && <p className="mt-1.5 text-xs text-red-400">{errors.messaggio}</p>}
         </div>
@@ -122,10 +122,10 @@ export function ContactForm() {
             type="checkbox"
             checked={form.privacy}
             onChange={(ev) => { setForm((f) => ({ ...f, privacy: ev.target.checked })); setErrors((er) => ({ ...er, privacy: "" })); }}
-            className="mt-0.5 h-4 w-4 rounded border-white/20 bg-black/40 accent-cyan-400 cursor-pointer"
+            className="mt-0.5 h-4 w-4 rounded border-white/20 bg-black/40 accent-aqua cursor-pointer"
           />
           <span className="text-sm text-white/60 leading-relaxed">{tr("Ho letto e accetto la")}{" "}
-            <a href={pathFor("privacy",getLang())} target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">{tr("Privacy Policy")}</a>
+            <a href={pathFor("privacy",getLang())} target="_blank" rel="noopener noreferrer" className="text-aqua hover:underline">{tr("Privacy Policy")}</a>
             {" "}{tr(
             "e acconsento al trattamento dei miei dati personali ai sensi del Reg. UE 2016/679 (GDPR). *"
           )}</span>

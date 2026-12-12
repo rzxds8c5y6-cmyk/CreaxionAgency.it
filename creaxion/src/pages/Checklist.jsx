@@ -7,7 +7,7 @@ import { CHECKLIST, CHECKLIST_PDF } from "../checklist.js";
 import { Button, Container, Icon, NavLink, SectionTitle } from "../components/ui.jsx";
 
 const copy = () => CHECKLIST[getLang()] || CHECKLIST.it;
-const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-cyan-400/60 ${error ? "border-red-400/60" : "border-white/10"}`;
+const inputClass = (error) => `w-full rounded-2xl border bg-black/40 px-5 py-4 text-base placeholder:text-white/35 outline-none transition-colors focus:border-aqua/60 ${error ? "border-red-400/60" : "border-white/10"}`;
 
 // ─── FORM ─────────────────────────────────────────────────────────────────────────
 
@@ -56,14 +56,14 @@ function ChecklistForm() {
 
   if (status === "success") {
     return (
-      <div role="status" className="rounded-3xl border border-cyan-400/30 bg-white/[0.03] p-8">
+      <div role="status" className="rounded-2xl border border-aqua/30 bg-white/[0.03] p-8">
         <h2 className="text-2xl font-bold">{c.successTitle}</h2>
         <p className="mt-3 leading-7 text-white/65">{c.successText}</p>
-        <a href={CHECKLIST_PDF} download className="mt-6 inline-flex items-center gap-2 rounded-full bg-cyan-400 px-6 py-3 text-sm font-semibold text-black hover:bg-cyan-300">
+        <a href={CHECKLIST_PDF} download className="mt-6 inline-flex items-center gap-2 rounded-full bg-aqua px-6 py-3 text-sm font-semibold text-black hover:bg-aqua/85">
           {c.download}<Icon name="arrow" size={16} />
         </a>
         <p className="mt-8 border-t border-white/10 pt-6 text-white/70">{c.next}</p>
-        <a href={quoteHref(lang)} className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-cyan-400 hover:underline">{c.quote}<Icon name="arrow" size={14} /></a>
+        <a href={quoteHref(lang)} className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-aqua hover:underline">{c.quote}<Icon name="arrow" size={14} /></a>
       </div>
     );
   }
@@ -78,7 +78,7 @@ function ChecklistForm() {
   );
 
   return (
-    <form onSubmit={submit} noValidate className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
+    <form onSubmit={submit} noValidate className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 sm:p-8">
       <h2 className="text-2xl font-bold">{c.title}</h2>
       <div className="mt-6 space-y-4">
         {field("nome", c.name, "text", "name")}
@@ -86,13 +86,13 @@ function ChecklistForm() {
         {field("email", c.email, "email", "email")}
       </div>
       <label className="mt-6 flex cursor-pointer items-start gap-3">
-        <input type="checkbox" checked={form.privacy} onChange={(ev) => set("privacy", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-cyan-400" />
+        <input type="checkbox" checked={form.privacy} onChange={(ev) => set("privacy", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-aqua" />
         <span className="text-sm leading-relaxed text-white/65">{c.privacyBefore}{" "}
-          <a href={pathFor("privacy", getLang())} target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline">{c.privacyLink}</a>{" "}{c.privacyAfter}</span>
+          <a href={pathFor("privacy", getLang())} target="_blank" rel="noopener noreferrer" className="text-aqua hover:underline">{c.privacyLink}</a>{" "}{c.privacyAfter}</span>
       </label>
       {errors.privacy && <p className="mt-1.5 text-xs text-red-400">{errors.privacy}</p>}
       <label className="mt-4 flex cursor-pointer items-start gap-3">
-        <input type="checkbox" checked={form.marketing} onChange={(ev) => set("marketing", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-cyan-400" />
+        <input type="checkbox" checked={form.marketing} onChange={(ev) => set("marketing", ev.target.checked)} className="mt-1 h-5 w-5 shrink-0 accent-aqua" />
         <span className="text-sm leading-relaxed text-white/65">{c.marketing}</span>
       </label>
       <Button type="submit" disabled={status === "sending"} className="mt-7 w-full justify-center py-4 text-base sm:w-auto">
@@ -120,7 +120,7 @@ export function ChecklistPage() {
           <div className="mt-6 grid gap-8 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
             {c.sections.map(([title, items], i) => (
               <div key={title}>
-                <h3 className={`font-bold ${i === 1 ? "text-fuchsia-300" : "text-cyan-400"}`}>{title}</h3>
+                <h3 className={`font-bold ${i === 1 ? "text-violet" : "text-aqua"}`}>{title}</h3>
                 <ul className="mt-3 space-y-2 text-sm text-white/70">
                   {items.map((item) => <li key={item} className="flex gap-2"><span aria-hidden="true" className="mt-1 h-3 w-3 shrink-0 border border-white/40" />{item}</li>)}
                 </ul>
@@ -138,13 +138,13 @@ export function ChecklistPage() {
 export function ChecklistBox({ setPage, className = "" }) {
   const c = copy().box;
   return (
-    <aside className={`flex flex-col gap-6 rounded-3xl border border-cyan-400/25 bg-white/[0.03] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9 ${className}`}>
+    <aside className={`flex flex-col gap-6 rounded-2xl border border-aqua/25 bg-white/[0.03] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-9 ${className}`}>
       <div className="max-w-xl">
         <h2 className="text-2xl font-bold">{c.title}</h2>
         <p className="mt-2 leading-7 text-white/65">{c.text}</p>
       </div>
       <NavLink page="checklist" onNavigate={setPage}
-        className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-cyan-400 px-6 py-4 text-sm font-semibold text-black hover:bg-cyan-300">
+        className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-aqua px-6 py-4 text-sm font-semibold text-black hover:bg-aqua/85">
         {c.cta}<Icon name="arrow" size={16} />
       </NavLink>
     </aside>

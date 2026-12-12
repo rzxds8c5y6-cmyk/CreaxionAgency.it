@@ -17,7 +17,7 @@ export function ServiziPage({ setPage }) {
         />
         <ServiceCards />
         <div className="mt-20">
-          <SectionTitle eyebrow={tr("Offline & Attivazioni")} title={<>{tr("Il tuo brand,")}{" "}<span className="text-cyan-400">{tr("ovunque.")}</span></>} />
+          <SectionTitle eyebrow={tr("Offline & Attivazioni")} title={<>{tr("Il tuo brand,")}{" "}<span className="text-aqua">{tr("ovunque.")}</span></>} />
           <OfflineCards />
         </div>
       </section>

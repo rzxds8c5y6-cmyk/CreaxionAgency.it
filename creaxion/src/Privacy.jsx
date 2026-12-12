@@ -43,12 +43,12 @@ export function PrivacyPolicy() {
   return (
     <div className="mx-auto max-w-7xl px-5 lg:px-8">
       <section className="py-20 max-w-3xl">
-        <p className="mb-4 text-xs font-semibold uppercase tracking-[0.35em] text-cyan-400">Informativa</p>
-        <h1 className="text-4xl font-extrabold tracking-tight mb-10">Privacy Policy</h1>
+        <p className="mb-4 text-sm text-white/50">Informativa</p>
+        <h1 className="text-4xl font-bold tracking-tight mb-10">Privacy Policy</h1>
 
         {SECTIONS.map(([title, text]) => (
           <div key={title} className="mb-8 rounded-2xl border border-white/10 bg-white/[0.02] p-7">
-            <h2 className="text-lg font-bold text-cyan-400 mb-3">{title}</h2>
+            <h2 className="text-lg font-bold text-aqua mb-3">{title}</h2>
             <p className="text-white/65 leading-7 whitespace-pre-line">{text}</p>
           </div>
         ))}

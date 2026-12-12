@@ -8,9 +8,9 @@ import { Icon, NavLink, SectionTitle } from "./ui.jsx";
 
 export const homeCopy = () => HOME[getLang()] || HOME.it;
 
-const btn = "inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
-export const btnPrimary = `${btn} bg-cyan-400 text-black hover:bg-cyan-300`;
-export const btnSecondary = `${btn} border border-white/20 text-white hover:border-cyan-300 hover:bg-white/5`;
+const btn = "inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua focus-visible:ring-offset-2 focus-visible:ring-offset-black";
+export const btnPrimary = `${btn} bg-aqua text-black hover:bg-aqua/85`;
+export const btnSecondary = `${btn} border border-white/20 text-white hover:border-aqua hover:bg-white/5`;
 
 export function QuoteButton({ children, className = btnPrimary }) {
   return <a href={quoteHref(getLang())} className={className}>{children}<Icon name="arrow" size={16} /></a>;
@@ -29,10 +29,10 @@ export function AudienceCards({ setPage }) {
       <div className="mt-12 grid gap-6 lg:grid-cols-3">
         {c.items.map(([title, text, page]) => (
           <NavLink key={page} page={page} onNavigate={setPage}
-            className="group flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition-colors hover:border-cyan-400/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400">
+            className="group flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition-colors hover:border-aqua/50 focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua">
             <h3 className="text-2xl font-bold leading-snug">{title}</h3>
             <p className="mt-4 flex-1 leading-7 text-white/60">{text}</p>
-            <span className="mt-8 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-cyan-400 transition-colors group-hover:border-cyan-400">
+            <span className="mt-8 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-aqua transition-colors group-hover:border-aqua">
               <Icon name="arrow" size={16} />
             </span>
           </NavLink>
@@ -52,7 +52,7 @@ export function Benefits() {
       <ul className="mt-12 grid gap-x-10 gap-y-6 md:grid-cols-2">
         {c.items.map((item) => (
           <li key={item} className="flex gap-4 border-t border-white/10 pt-6 text-lg leading-7">
-            <span className="mt-0.5 shrink-0 text-cyan-400"><Icon name="check" size={22} /></span>
+            <span className="mt-0.5 shrink-0 text-aqua"><Icon name="check" size={22} /></span>
             <span>{item}</span>
           </li>
         ))}
@@ -64,9 +64,9 @@ export function Benefits() {
 // ─── COME LAVORIAMO (timeline) ────────────────────────────────────────────────────
 
 const PHASES = [
-  ["think.", "text-cyan-400"],
-  ["create.", "text-fuchsia-400"],
-  ["convert.", "text-cyan-400"],
+  ["think.", "text-aqua"],
+  ["create.", "text-violet"],
+  ["convert.", "text-aqua"],
 ];
 
 export function Timeline() {
@@ -74,7 +74,7 @@ export function Timeline() {
   return (
     <section className="py-20">
       <SectionTitle eyebrow={c.eyebrow} title={c.title} text={c.text} />
-      <ol className="mt-12 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
+      <ol className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
         {c.steps.map(([when, what, phase], i) => (
           <li key={when} className="flex flex-col bg-black p-7">
             <div className="flex items-baseline justify-between gap-4">
@@ -102,7 +102,7 @@ export function TrustSection() {
       <h3 className="mt-14 text-xl font-bold">{c.refsTitle}</h3>
       <div className="mt-6 grid grid-cols-2 gap-6 md:max-w-xl">
         {refs.map(([name, logo]) => (
-          <article key={name} className="rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-5 text-center">
+          <article key={name} className="rounded-2xl border border-white/10 bg-white/[0.03] p-4 pb-5 text-center">
             <div className="flex h-24 items-center justify-center rounded-2xl bg-white p-4">
               <img src={logo} alt={name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
             </div>
@@ -114,11 +114,11 @@ export function TrustSection() {
       <h3 className="mt-14 text-xl font-bold">{c.conceptsTitle}</h3>
       <div className="mt-6 grid gap-6 lg:grid-cols-3">
         {c.concepts.map(([name, logo, goal, solution, shows]) => (
-          <article key={name} className="flex flex-col rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+          <article key={name} className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6">
             <div className="flex h-28 items-center justify-center rounded-2xl bg-white p-4">
               <img src={logo} alt={`${name} – ${c.conceptLabel}`} loading="lazy" decoding="async" className="h-full w-full object-contain" />
             </div>
-            <p className="mt-5 text-xs font-semibold text-fuchsia-300">{c.conceptLabel}</p>
+            <p className="mt-5 text-xs font-semibold text-violet">{c.conceptLabel}</p>
             <dl className="mt-4 space-y-3 text-sm leading-6">
               {[[c.goal, goal], [c.solution, solution], [c.shows, shows]].map(([k, v]) => (
                 <div key={k}><dt className="font-semibold text-white">{k}</dt><dd className="text-white/60">{v}</dd></div>
@@ -143,13 +143,13 @@ export function HomeFaq({ setPage }) {
           <details key={q} className="group py-5">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
               {q}
-              <span className="shrink-0 text-cyan-400 transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+              <span className="shrink-0 text-aqua transition-transform group-open:rotate-45" aria-hidden="true">+</span>
             </summary>
             <p className="mt-4 leading-7 text-white/65">{a}</p>
           </details>
         ))}
       </div>
-      <NavLink page="article_cost" onNavigate={setPage} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-cyan-400 hover:underline">
+      <NavLink page="article_cost" onNavigate={setPage} className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-aqua hover:underline">
         {c.more}<Icon name="arrow" size={14} />
       </NavLink>
     </section>
@@ -162,8 +162,8 @@ export function FinalCta() {
   const c = homeCopy().cta;
   return (
     <section className="pb-20">
-      <div className="rounded-[2rem] border border-white/10 bg-white/[0.03] p-8 lg:p-14">
-        <h2 className="max-w-3xl text-4xl font-extrabold leading-tight tracking-tight md:text-5xl">{c.title}</h2>
+      <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 lg:p-14">
+        <h2 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight md:text-5xl">{c.title}</h2>
         <p className="mt-5 max-w-2xl text-lg leading-8 text-white/65">{c.text}</p>
         <div className="mt-8 flex flex-wrap gap-4">
           <QuoteButton>{c.quote}</QuoteButton>

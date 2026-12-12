@@ -1,9 +1,7 @@
 import { trackEvent } from "../lib/analytics.js";
 import { imageAlt } from "../image-alt.js";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { gsap, reduceMotion } from "../lib/smooth.js";
+
 import { tr } from "../i18n.js";
-import SpotlightCard from "./reactbits/SpotlightCard.jsx";
 import { Button, Icon, SectionTitle } from "./ui.jsx";
 import { clients, founders, offline, services, stats } from "../data.js";
 
@@ -12,9 +10,9 @@ import { clients, founders, offline, services, stats } from "../data.js";
 function AnimatedStat({ value, label, sub }) {
   // numero già scritto nell'HTML (niente conteggio da 0 via JavaScript)
   return (
-    <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-8 text-center">
-      <span className="block text-5xl font-black text-cyan-400">{value}</span>
-      <div className="mt-4 font-semibold uppercase tracking-wide text-sm">{label}</div>
+    <article className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center">
+      <span className="block text-5xl font-bold text-aqua">{value}</span>
+      <div className="mt-4 font-semibold">{label}</div>
       <div className="mt-1.5 text-sm text-white/50">{sub}</div>
     </article>
   );
@@ -26,34 +24,24 @@ function AnimatedStat({ value, label, sub }) {
 // ─── THINK CREATE CONVERT (big, homepage) ────────────────────────────────────────
 
 export function ThinkCreateConvert({ active = -1, onSelect } = {}) {
-  const ref = useRef(null);
-  useLayoutEffect(() => {
-    if (reduceMotion()) return;
-    const ctx = gsap.context(() => {
-      gsap.from(ref.current.children, { y: 50, opacity: 0, duration: 0.8, stagger: 0.18, ease: "power3.out",
-        scrollTrigger: { trigger: ref.current, start: "top 90%", once: true } });
-    }, ref);
-    return () => ctx.revert();
-  }, []);
   const steps = [
-    { num: "01", word: "Think",   color: "text-cyan-400",    border: "border-cyan-400/20",    bg: "bg-cyan-400/5",    desc: tr(
+    { num: "01", word: "Think",   color: "text-aqua",    border: "border-aqua/20",    bg: "bg-aqua/5",    desc: tr(
       "Analizziamo il tuo mercato, i competitor e gli obiettivi. Costruiamo una strategia solida prima di qualsiasi azione."
     ) },
-    { num: "02", word: "Create",  color: "text-fuchsia-400", border: "border-fuchsia-400/20", bg: "bg-fuchsia-400/5", desc: tr(
+    { num: "02", word: "Create",  color: "text-violet", border: "border-violet/20", bg: "bg-violet/5", desc: tr(
       "Traduciamo la strategia in identità visiva, contenuti e campagne. Creatività orientata ai risultati, non all'estetica fine a se stessa."
     ) },
-    { num: "03", word: "Convert", color: "text-cyan-400",    border: "border-cyan-400/20",    bg: "bg-cyan-400/5",    desc: tr(
+    { num: "03", word: "Convert", color: "text-aqua",    border: "border-aqua/20",    bg: "bg-aqua/5",    desc: tr(
       "Attiviamo funnel, advertising e automazioni per trasformare attenzione in clienti reali. Misuriamo tutto, ottimizziamo sempre."
     ) },
   ];
   return (
-    <div ref={ref} className="mt-16 grid gap-6 lg:grid-cols-3">
+    <div className="mt-16 grid gap-6 lg:grid-cols-3">
       {steps.map(({ num, word, color, border, bg, desc }, i) => (
         <article key={word} onMouseEnter={() => onSelect?.(i)}
-          className={`card-glow relative overflow-hidden rounded-3xl border ${border} ${bg} p-10 transition-shadow duration-500 ${active === i ? (word === "Create" ? "shadow-[0_0_60px_-12px_rgba(217,70,239,0.5)] ring-1 ring-fuchsia-400/40" : "shadow-[0_0_60px_-12px_rgba(34,211,238,0.45)] ring-1 ring-cyan-400/40") : ""}`}>
-          <div className="absolute -right-4 -top-4 text-[8rem] font-black leading-none opacity-5 select-none">{num}</div>
-          <div className={`mb-4 text-xs font-semibold uppercase tracking-[0.3em] ${color}`}>{num}</div>
-          <h3 className={`text-5xl font-black tracking-tight ${color}`}>{word}</h3>
+          className={`card-glow relative overflow-hidden rounded-2xl border ${border} ${bg} p-10 transition-colors ${active === i ? (word === "Create" ? "border-violet/50" : "border-aqua/50") : ""}`}>
+                    <div className={`mb-4 text-sm font-medium ${color}`}>{num}</div>
+          <h3 className={`text-5xl font-bold tracking-tight ${color}`}>{word}</h3>
           <div className={`mt-4 h-0.5 w-12 rounded-full ${color.replace("text-","bg-")}`} />
           <p className="mt-5 text-base leading-7 text-white/60">{desc}</p>
         </article>
@@ -69,8 +57,8 @@ export function ServiceCards() {
   return (
     <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
       {services().map((s) => (
-        <SpotlightCard key={s.title} spotlightColor="#22d3ee" className="rounded-3xl p-8">
-          <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-cyan-400/20 bg-cyan-400/5 text-cyan-300">
+        <article key={s.title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-8">
+          <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl border border-aqua/20 bg-aqua/5 text-aqua">
             <Icon name={s.icon} />
           </div>
           <h3 className="text-2xl font-bold">{s.title}</h3>
@@ -78,12 +66,12 @@ export function ServiceCards() {
           <ul className="mt-6 space-y-2.5">
             {s.items.map((item) => (
               <li key={item} className="flex items-center gap-3 text-white/65">
-                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-cyan-400/10 text-cyan-400"><Icon name="check" size={11} /></span>
+                <span className="flex h-5 w-5 items-center justify-center rounded-full bg-aqua/10 text-aqua"><Icon name="check" size={11} /></span>
                 {item}
               </li>
             ))}
           </ul>
-        </SpotlightCard>
+        </article>
       ))}
     </div>
   );
@@ -95,7 +83,7 @@ function MockupImage({ type }) {
     <div className="relative h-64 overflow-hidden bg-[#0a0a0a]">
       <img src={`/offline/${type}.jpg`} alt={imageAlt(type)} loading="lazy" decoding="async" className="h-full w-full object-cover" />
       <div className="absolute bottom-4 left-4" aria-hidden="true">
-        <span className="text-xs font-semibold uppercase tracking-[0.25em] rounded-full border border-white/10 bg-black/60 px-3 py-1 text-white/70 backdrop-blur">{label}</span>
+        <span className="text-sm font-medium rounded-full border border-white/10 bg-black/60 px-3 py-1 text-white/70 backdrop-blur">{label}</span>
       </div>
     </div>
   );
@@ -105,7 +93,7 @@ export function OfflineCards() {
   return (
     <div className="mt-12 grid gap-6 lg:grid-cols-3">
       {offline().map((item) => (
-        <article key={item.title} className="card-glow overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03]">
+        <article key={item.title} className="card-glow overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03]">
           <MockupImage type={item.type} />
           <div className="p-7">
             <h3 className="text-2xl font-bold">{item.title}</h3>
@@ -132,11 +120,11 @@ export function ClientsGrid() {
   return (
     <div className="mt-10 grid grid-cols-2 gap-6 md:grid-cols-3 xl:grid-cols-5">
       {clients.map(([name, logo, real]) => (
-        <article key={name} className="card-glow flex flex-col items-center rounded-3xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
+        <article key={name} className="card-glow flex flex-col items-center rounded-2xl border border-white/10 bg-white/[0.03] p-4 pb-6 text-center">
           <div className="flex h-28 w-full items-center justify-center rounded-2xl bg-white p-4">
             <img src={logo} alt={name} loading="lazy" decoding="async" className="h-full w-full object-contain" />
           </div>
-          <div aria-hidden="true" className="mt-5 text-base font-extrabold tracking-[0.15em] md:text-lg">{name}</div>
+          <div aria-hidden="true" className="mt-5 text-base font-bold tracking-[0.15em] md:text-lg">{name}</div>
           <span className="mt-2 text-xs text-white/70">{tr(real ? "Referenza cliente" : "Concept dimostrativo")}</span>
         </article>
       ))}
@@ -151,26 +139,26 @@ export function FoundersSection() {
     <section className="py-20">
       <SectionTitle
         eyebrow={tr("Chi siamo")}
-        title={<>{tr("Le persone dietro")}{" "}<span className="bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text text-transparent">CreaXion.</span></>}
+        title={<>{tr("Le persone dietro")}{" "}<span className="text-aqua">CreaXion.</span></>}
         text={tr(
           "Due professionisti con una visione comune: costruire brand che lasciano il segno e generano risultati concreti."
         )}
       />
       <div className="mt-12 grid gap-8 md:grid-cols-2 max-w-4xl">
         {founders().map((f) => (
-          <article key={f.name} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] overflow-hidden">
+          <article key={f.name} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] overflow-hidden">
             <div className="relative aspect-[4/5] overflow-hidden">
               <img
                 src={f.photo}
                 alt={f.name}
                 loading="lazy" decoding="async"
-                className="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105"
+                className="w-full h-full object-cover object-top transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
             </div>
             <div className="p-7">
               <h3 className="text-2xl font-bold">{f.name}</h3>
-              <p className="mt-1 text-sm font-semibold text-cyan-400">{f.role}</p>
+              <p className="mt-1 text-sm font-semibold text-aqua">{f.role}</p>
               <p className="mt-4 leading-7 text-white/60">{f.bio}</p>
             </div>
           </article>
@@ -185,12 +173,10 @@ export function FoundersSection() {
 export function CtaBanner({ setPage }) {
   return (
     <section className="pb-20">
-      <div className="relative overflow-hidden rounded-[2rem] border border-fuchsia-500/20 bg-white/[0.02] p-8 lg:p-14">
-        <div className="pointer-events-none absolute -right-20 -top-20 h-80 w-80 rounded-full bg-fuchsia-500/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-10 left-10 h-60 w-60 rounded-full bg-cyan-500/10 blur-3xl" />
+      <div className="relative overflow-hidden rounded-2xl border border-violet/20 bg-white/[0.02] p-8 lg:p-14">
         <div className="relative grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
-          <h2 className="text-4xl font-extrabold leading-tight md:text-5xl">{tr("Pronto a far")}{" "}
-            <span className="bg-gradient-to-r from-cyan-400 to-fuchsia-500 bg-clip-text text-transparent">{tr("crescere")}</span>{" "}{tr("il tuo brand?")}</h2>
+          <h2 className="text-4xl font-bold leading-tight md:text-5xl">{tr("Pronto a far")}{" "}
+            <span className="text-aqua">{tr("crescere")}</span>{" "}{tr("il tuo brand?")}</h2>
           <div className="lg:text-right">
             <p className="mb-6 text-lg leading-7 text-white/60">{tr("Parliamo del tuo progetto e costruiamo insieme la strategia giusta.")}</p>
             <Button onClick={() => { trackEvent("click_book_call"); setPage("contatti"); }}>{tr("Prenota una call gratuita")}{" "}<Icon name="arrow" size={16} /></Button>

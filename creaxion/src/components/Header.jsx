@@ -26,15 +26,15 @@ export function Header({ page, setPage, onSwitchLang }) {
         <nav className="hidden items-center gap-4 text-[13px] font-medium lg:flex xl:gap-7 xl:text-sm" aria-label={tr("Navigazione principale")}>
           {pages().map(([key, label]) => (
             <NavLink key={key} page={key} onNavigate={setPage} aria-current={page === key ? "page" : undefined}
-              className={`relative rounded py-1 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 ${page === key ? "text-cyan-400" : "text-white/65 hover:text-white"}`}>
+              className={`relative rounded py-1 transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-aqua ${page === key ? "text-aqua" : "text-white/65 hover:text-white"}`}>
               {label}
-              {page === key && <span className="absolute -bottom-1 left-0 right-0 h-px rounded-full bg-cyan-400" />}
+              {page === key && <span className="absolute -bottom-1 left-0 right-0 h-px rounded-full bg-aqua" />}
             </NavLink>
           ))}
         </nav>
         <div className="flex items-center gap-3">
           <LangSwitch page={page} onSwitch={onSwitchLang} className="hidden sm:flex" />
-          <Button onClick={() => setPage("contatti")} className="hidden sm:inline-flex lg:hidden xl:inline-flex">{tr("Prenota una call")}</Button>
+          <Button variant="secondary" onClick={() => setPage("contatti")} className="hidden sm:inline-flex lg:hidden xl:inline-flex">{tr("Prenota una call")}</Button>
           <button onClick={() => setOpen(!open)} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 transition hover:border-white/25 lg:hidden" aria-label={open ? tr("Chiudi menu") : tr("Apri menu")} aria-expanded={open}>
             <Icon name={open ? "close" : "menu"} size={18} />
           </button>
@@ -45,7 +45,7 @@ export function Header({ page, setPage, onSwitchLang }) {
           <Container className="flex flex-col gap-1 py-4">
             {pages().map(([key, label]) => (
               <NavLink key={key} page={key} onNavigate={setPage} aria-current={page === key ? "page" : undefined}
-                className={`rounded-xl px-4 py-3 text-left text-sm font-medium transition-colors ${page === key ? "bg-cyan-400/10 text-cyan-400" : "text-white/70 hover:bg-white/5 hover:text-white"}`}>
+                className={`rounded-xl px-4 py-3 text-left text-sm font-medium transition-colors ${page === key ? "bg-aqua/10 text-aqua" : "text-white/70 hover:bg-white/5 hover:text-white"}`}>
                 {label}
               </NavLink>
             ))}

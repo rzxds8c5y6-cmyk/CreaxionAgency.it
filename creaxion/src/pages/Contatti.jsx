@@ -19,31 +19,31 @@ export function ContattiPage() {
           <ContactForm />
           <div className="space-y-5">
             {contacts.map(([icon, title, text, href]) => (
-              <article key={title} className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-7">
-                <div className="mb-4 text-cyan-300"><Icon name={icon} /></div>
+              <article key={title} className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-7">
+                <div className="mb-4 text-aqua"><Icon name={icon} /></div>
                 <h3 className="text-lg font-bold">{title}</h3>
                 {Array.isArray(text)
                   ? <div className="mt-2 space-y-1">
-                      {text.map(([n, h]) => <a key={h} href={h} className="block text-white/60 hover:text-cyan-400 transition-colors">{n}</a>)}
-                      <a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className="block text-cyan-400 hover:underline">{tr("Scrivici su WhatsApp")}</a>
+                      {text.map(([n, h]) => <a key={h} href={h} className="block text-white/60 hover:text-aqua transition-colors">{n}</a>)}
+                      <a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className="block text-aqua hover:underline">{tr("Scrivici su WhatsApp")}</a>
                     </div>
                   : href
-                    ? <a href={href} className="mt-2 block text-white/60 hover:text-cyan-400 transition-colors">{text}</a>
+                    ? <a href={href} className="mt-2 block text-white/60 hover:text-aqua transition-colors">{text}</a>
                     : <p className="mt-2 text-white/60">{text}</p>
                 }
               </article>
             ))}
-            <article className="card-glow rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+            <article className="card-glow rounded-2xl border border-white/10 bg-white/[0.03] p-7">
               <h3 className="text-lg font-bold mb-4">{tr("Seguici")}</h3>
               <div className="flex gap-3">
                 <a href={INSTAGRAM_URL}
                   target="_blank" rel="noopener noreferrer" aria-label="Instagram"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-aqua/40 hover:text-aqua transition-colors">
                   <Icon name="instagram" size={18} />
                 </a>
                 <a href={LINKEDIN_URL}
                   target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-cyan-400/40 hover:text-cyan-400 transition-colors">
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-white/50 hover:border-aqua/40 hover:text-aqua transition-colors">
                   <Icon name="linkedin" size={18} />
                 </a>
               </div>
