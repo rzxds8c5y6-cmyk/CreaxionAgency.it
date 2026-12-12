@@ -11,7 +11,7 @@ import { compactDescription } from "./seo-descriptions.js";
 // [titolo, descrizione] per pagina e lingua
 export const META = {
   it: {
-    home: ["CreaXion Agency — Comunicazione, eventi e stand fieristici a Roma", "Agenzia di comunicazione, branding, eventi, congressi e stand fieristici a Roma. Strategia, creatività e performance, online e offline, in più lingue e in più paesi."],
+    home: ["CreaXion Agency — Agenzia di comunicazione, eventi e stand fieristici", "Branding, social, eventi aziendali e stand fieristici con un solo referente. Costruiamo brand che si fanno notare, in italiano, inglese e tedesco."],
     agenzia: ["Agenzia e metodo", "Chi siamo e come lavoriamo: un team per branding, comunicazione, eventi e stand fieristici. Think, create, convert: tre fasi, un'unica direzione."],
     servizi: ["Servizi: branding, social, ADV, eventi e stand", "Branding, social media, advertising, siti web, eventi, congressi, stand fieristici, stampe e allestimenti in un'unica direzione creativa."],
     eventi: ["Eventi, congressi e stand fieristici", "Organizziamo eventi aziendali, congressi e stand fieristici in più lingue e in più paesi, con un service a 360 gradi."],
@@ -21,7 +21,7 @@ export const META = {
     notfound: ["Pagina non trovata", "La pagina che cerchi non esiste o è stata spostata."],
   },
   en: {
-    home: ["CreaXion Agency — Communication, events and trade show stands in Rome", "Communication, branding, events, conferences and trade show stands from Rome. Strategy, creativity and performance, online and offline, delivered in multiple languages and countries."],
+    home: ["CreaXion Agency — Branding, events and exhibition stands in Italy", "Branding, social media, corporate events and exhibition stands with one point of contact. We build brands that stand out, in Italian, English and German."],
     agenzia: ["Agency and method", "Meet the team behind CreaXion and see how we work: branding, communication, events and trade show stands, guided by one method – think, create, convert."],
     servizi: ["Services: branding, social, advertising, events and stands", "Branding, social media, advertising, websites, events, conferences, trade show stands, print and exhibition builds, all under one creative direction."],
     eventi: ["Events, conferences and trade show stands", "We plan and deliver corporate events, conferences and trade show stands in multiple languages and countries, with a full 360° service."],
@@ -31,7 +31,7 @@ export const META = {
     notfound: ["Page not found", "The page you're looking for doesn't exist or has moved."],
   },
   de: {
-    home: ["CreaXion Agency — Messestand und Firmenevents in Italien", "Messestand in Italien mit einem deutschsprachigen Ansprechpartner: Planung, Grafik, Firmenevents und Follow-up aus einer Hand."],
+    home: ["CreaXion Agency — Werbeagentur für Events und Messestände in Italien", "Branding, Social Media, Firmenevents und Messestände in Italien mit einem deutschsprachigen Ansprechpartner. Wir bauen Marken, die auffallen."],
     agenzia: ["Agentur und Methode", "Das Team hinter CreaXion und unsere Arbeitsweise: Branding, Kommunikation, Events und Messestände – geführt von einer Methode: Think, Create, Convert."],
     servizi: ["Leistungen: Branding, Social Media, Werbung, Events und Messestände", "Branding, Social Media, Werbung, Websites, Events, Kongresse, Messestände, Druck und Messebau – alles unter einer kreativen Leitung."],
     eventi: ["Events, Kongresse und Messestände", "Wir planen und realisieren Firmenevents, Kongresse und Messestände in mehreren Sprachen und Ländern – mit Rundum-Service aus einer Hand."],
@@ -41,7 +41,7 @@ export const META = {
     notfound: ["Seite nicht gefunden", "Die gesuchte Seite existiert nicht oder wurde verschoben."],
   },
   fr: {
-    home: ["CreaXion Agency — Communication, événements et stands à Rome", "Agence de communication, branding, événementiel, congrès et stands de salon à Rome. Stratégie, créativité et performance, en ligne et hors ligne, en plusieurs langues et dans plusieurs pays."],
+    home: ["CreaXion Agency — Communication, événements et stands en Italie", "Branding, réseaux sociaux, événements et stands de salon avec un seul interlocuteur. Des marques qui se démarquent, en italien, anglais et allemand."],
     agenzia: ["Agence et méthode", "L'équipe CreaXion et notre façon de travailler\u00a0: branding, communication, événements et stands, guidés par une seule méthode – think, create, convert."],
     servizi: ["Services\u00a0: branding, réseaux sociaux, publicité, événements et stands", "Branding, réseaux sociaux, publicité, sites web, événements, congrès, stands de salon, impression et aménagements\u00a0: une seule direction créative."],
     eventi: ["Événements, congrès et stands de salon", "Nous concevons et organisons événements d'entreprise, congrès et stands de salon en plusieurs langues et dans plusieurs pays, avec un service à 360°."],

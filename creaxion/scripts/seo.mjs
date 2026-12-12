@@ -30,6 +30,10 @@ const ld = (lang) => JSON.stringify({
   email: "info@creaxionagency.it", telephone: "+39 331 783 9690", vatID: "IT18247171004",
   address: { "@type": "PostalAddress", addressLocality: "San Cesareo", addressRegion: "RM", addressCountry: "IT" },
   sameAs: [INSTAGRAM_URL, LINKEDIN_URL],
+  areaServed: [{ "@type": "Country", name: "Italy" }, { "@type": "Country", name: "Germany" }, { "@type": "Country", name: "Austria" }, { "@type": "Country", name: "Switzerland" }],
+  knowsLanguage: ["it", "en", "de"],
+  slogan: "Think. Create. Convert.",
+  founder: [{ "@type": "Person", name: "Ennio Schweizer" }, { "@type": "Person", name: "Paola Grimaldi" }],
 });
 
 function block(page, lang) {

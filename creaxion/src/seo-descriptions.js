@@ -39,10 +39,10 @@ const DESCRIPTIONS = {
     "fr": "Stands pour AGRITECHNICA 2027 : conception, graphisme, production et logistique. Demandez un devis à CreaXion."
   },
   "home": {
-    "it": "Stand fieristici, grafiche ed eventi aziendali con un solo referente, dall'idea al follow-up. In italiano, inglese e tedesco.",
-    "en": "Exhibition stands, graphics and corporate events with one point of contact, from first idea to follow-up. In Italian, English and German.",
-    "de": "Messestand in Italien mit einem deutschsprachigen Ansprechpartner: Planung, Grafik, Firmenevents und Follow-up aus einer Hand.",
-    "fr": "Stands de salon, graphismes et événements d'entreprise avec un seul interlocuteur, de l'idée au suivi. En italien, anglais et allemand."
+    "it": "Branding, social, eventi aziendali e stand fieristici con un solo referente. Costruiamo brand che si fanno notare, in italiano, inglese e tedesco.",
+    "en": "Branding, social media, corporate events and exhibition stands with one point of contact. We build brands that stand out, in Italian, English and German.",
+    "de": "Branding, Social Media, Firmenevents und Messestände in Italien mit einem deutschsprachigen Ansprechpartner. Wir bauen Marken, die auffallen.",
+    "fr": "Branding, réseaux sociaux, événements et stands de salon avec un seul interlocuteur. Des marques qui se démarquent, en italien, anglais et allemand."
   },
   "privacy": {
     "it": "Informativa sulla privacy di CreaXion Agency: trattamento dei dati personali, moduli di contatto, cookie e strumenti di misurazione.",
