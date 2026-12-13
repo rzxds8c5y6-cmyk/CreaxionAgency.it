@@ -1,4 +1,4 @@
-import { HomeHero } from "../components/HomeHero.jsx";
+import { HomeHeroX, WhoWeAre, ScrollStatement, FactsStrip } from "../components/HomeX.jsx";
 import { Container, SectionTitle } from "../components/ui.jsx";
 import { MethodShowcase } from "../components/MethodShowcase.jsx";
 import { tr } from "../i18n.js";
@@ -10,7 +10,10 @@ import { AudienceCards, Benefits, FinalCta, HomeFaq, Timeline, TrustSection } fr
 export function HomePage({ setPage }) {
   return (
     <>
-      <HomeHero setPage={setPage} />
+      <HomeHeroX setPage={setPage} />
+      <WhoWeAre setPage={setPage} />
+      <ScrollStatement />
+      <FactsStrip />
       <Container className="relative z-10">
         <AudienceCards setPage={setPage} />
         <Benefits />
