@@ -45,12 +45,12 @@ export function HomeHeroX({ setPage }) {
         <div className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-b from-transparent to-black" />
       </div>
       <div className="hx-glow pointer-events-none absolute inset-0" aria-hidden="true" />
-      <Container className="relative grid min-h-[calc(100svh-76px)] items-center gap-6 pb-40 pt-8 lg:grid-cols-12 lg:pb-48">
+      <Container className="relative grid min-h-[calc(100svh-76px)] items-center gap-6 pb-40 pt-8 lg:min-h-[min(calc(100svh-76px),680px)] lg:grid-cols-12 lg:pb-36 lg:pt-6">
         <div className="relative z-10 lg:col-span-6">
           <p className="hx-in glass inline-flex rounded-full px-4 py-1.5 text-[13px] font-medium text-white/85">Think. Create. Convert.</p>
-          <h1 lang="en" className="mt-6 font-display text-[clamp(3.1rem,6.6vw,6.6rem)] font-bold leading-[0.92] tracking-[-0.04em]">
-            <span className="block overflow-hidden pb-[0.06em]"><span className="hx-line block">Be impossible</span></span>
-            <span className="block overflow-hidden pb-[0.06em]"><span className="hx-line block">to ignore.</span></span>
+          <h1 lang="en" className="mt-6 font-display text-[clamp(3.1rem,5.4vw,5.6rem)] font-bold leading-[0.92] tracking-[-0.04em]">
+            <span className="-mb-[0.12em] block overflow-hidden pb-[0.18em]"><span className="hx-line block">Be impossible</span></span>
+            <span className="-mx-[0.3em] -my-[0.25em] block overflow-hidden px-[0.3em] pb-[0.3em] pt-[0.2em]"><span className="hx-line block">to <span className="hx-ignore">ignore.</span></span></span>
           </h1>
           <p className="hx-in mt-6 max-w-md text-xl font-medium leading-8 text-white">
             <span className="text-aqua">{tr("Brand, eventi e stand fieristici.")}</span>{" "}
@@ -63,7 +63,7 @@ export function HomeHeroX({ setPage }) {
         </div>
 
         {/* la X: su desktop occupa la metà destra, su telefono sta sotto il titolo */}
-        <div className="hx-scene relative h-[78vw] max-h-[520px] lg:absolute lg:top-0 lg:bottom-40 lg:right-[-8%] lg:h-auto lg:max-h-none lg:w-[62%] xl:bottom-44">
+        <div className="hx-scene relative h-[78vw] max-h-[520px] lg:absolute lg:top-0 lg:bottom-32 lg:right-[-4%] lg:h-auto lg:max-h-none lg:w-[54%]">
           <XScene className="absolute inset-0" />
           <p className="hx-in pointer-events-none absolute bottom-[14%] left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-black/60 px-3 py-1 text-xs font-medium text-white/80 backdrop-blur lg:bottom-[8%]">
             ↔ {tr("Trascina la X")}
@@ -85,7 +85,7 @@ export function WhoWeAre({ setPage }) {
     return () => ctx.revert();
   }, []);
   return (
-    <section ref={root} className="relative z-10 -mt-36 lg:-mt-44">
+    <section ref={root} className="relative z-10 -mt-36 lg:-mt-28">
       <Container>
         <div className="ww-panel glass-solid rounded-[2rem] p-6 sm:p-10 lg:p-14">
           <div className="grid gap-8 lg:grid-cols-12 lg:items-end">

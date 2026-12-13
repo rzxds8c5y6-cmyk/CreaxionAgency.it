@@ -180,3 +180,13 @@ html.lenis, html.lenis body { height: auto; }
   border: 1px solid rgba(255,255,255,.09);
 }
 @media (prefers-reduced-motion: reduce) { .x-scene canvas { display: none; } }
+/* «ignore.» illuminata di viola, con un riflesso di luce che la attraversa */
+.hx-ignore {
+  background: linear-gradient(100deg, #A77BFA 0%, #A77BFA 38%, #fff 50%, #A77BFA 62%, #A77BFA 100%);
+  background-size: 260% 100%; background-position: 100% 0;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 8px rgba(167,123,250,.95)) drop-shadow(0 0 26px rgba(167,123,250,.7)) drop-shadow(0 0 60px rgba(167,123,250,.45));
+  animation: hxignore 5.5s cubic-bezier(.45,0,.2,1) 1.4s infinite;
+}
+@keyframes hxignore { 0% { background-position: 100% 0; } 45%, 100% { background-position: 0% 0; } }
+@media (prefers-reduced-motion: reduce) { .hx-ignore { animation: none; background-position: 50% 0; } }
