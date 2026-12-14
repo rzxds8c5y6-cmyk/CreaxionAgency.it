@@ -54,6 +54,8 @@ function block(page, lang) {
     `<meta name="twitter:description" content="${esc(description)}" />`, `<meta name="twitter:image" content="${SITE + OG[lang]}" />`,
   );
   if (Object.hasOwn(ARTICLES,page)) head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"Article",headline:ARTICLES[page][lang].title,description,url,mainEntityOfPage:url,datePublished:articleDate(page),inLanguage:lang,author:{"@type":"Organization",name:"CreaXion Agency",url:SITE},publisher:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
+  if (page === "home") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"WebSite",name:"CreaXion Agency",url,inLanguage:lang,publisher:{"@type":"Organization",name:"CreaXion Agency",url:SITE}})}</script>`);
+  else if (page !== "notfound") head.push(`<script type="application/ld+json">${JSON.stringify({"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"CreaXion Agency",item:SITE + pathFor("home", lang)},{"@type":"ListItem",position:2,name:title.replace(/ \| CreaXion$/, ""),item:url}]})}</script>`);
   if (page === "home") head.push(`<script type="application/ld+json">${ld(lang)}</script>`);
   if (page === "home") head.push(`<script type="application/ld+json">${JSON.stringify(homeFaqLd(lang))}</script>`);
   if (page === "eventi") head.push(`<script type="application/ld+json">${JSON.stringify(eventsFaqLd(lang))}</script>`);

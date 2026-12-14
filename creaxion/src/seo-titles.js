@@ -220,7 +220,21 @@ export const SHORT_TITLES = {
     "fr": "Stand pour SPS 2027"
   }
 };
-export const SEO_TITLE_LIMIT = 65;
+// Titoli accorciati (14/12/2026) perché con « | CreaXion» restino entro 60 caratteri.
+const TITLE_FIXES = {
+  home: {it:'Agenzia comunicazione, eventi e stand fieristici',de:'Agentur für Events und Messestände in Italien'},
+  article_cost: {it:'Quanto costa uno stand fieristico: il budget',fr:'Combien coûte un stand de salon : le budget'},
+  article_italy: {it:'Esporre in fiera in Italia: guida aziende estere'},
+  bologna_stands: {de:'Messestand Bologna: Cosmoprof, Cersaie und mehr',en:'Exhibition stands Bologna: Cosmoprof, Cersaie',fr:'Stands à Bologne : Cosmoprof, Cersaie et plus'},
+  italy_events: {de:'Firmenevent in Italien, deutscher Ansprechpartner',fr:'Événement d’entreprise en Italie, un seul contact'},
+  milan_events: {en:'Corporate events in Milan: conventions, launches'},
+  rome_events: {en:'Corporate events in Rome: conventions, launches'},
+  partnerships: {en:'Operational partner for agencies, stand builders',fr:'Partenaire opérationnel pour agences, standistes'},
+  rimini_stands: {it:'Stand Fiera di Rimini: SIGEP, TTG ed Ecomondo'},
+  verona_stands: {de:'Messestand Verona: Vinitaly, Marmomac und mehr',en:'Exhibition stands Verona: Vinitaly, Marmomac',fr:'Stands à Vérone : Vinitaly, Marmomac et plus'},
+};
+for (const [k,v] of Object.entries(TITLE_FIXES)) SHORT_TITLES[k] = {...SHORT_TITLES[k], ...v};
+export const SEO_TITLE_LIMIT = 60;
 export function compactTitle(page,lang,title) {
   const base=SHORT_TITLES[page]?.[lang] || title;
   const branded=base+' | CreaXion';

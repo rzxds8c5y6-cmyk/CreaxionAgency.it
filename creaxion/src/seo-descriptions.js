@@ -128,4 +128,61 @@ const DESCRIPTIONS = {
     "fr": "Stands pour SPS Nürnberg 2027 : conception, graphisme, production et logistique pour exposants. Demandez un devis à CreaXion."
   }
 };
+// Descrizioni allungate (14/12/2026): almeno 120 caratteri per usare lo spazio del risultato.
+const DESCRIPTION_FIXES = {
+ "article_brief": {
+  "de": "Welche Angaben vor der Angebotsanfrage für einen Messestand wichtig sind: Ziele, Fläche, Exponate, technische Vorgaben und Zuständigkeiten."
+ },
+ "article_budget": {
+  "it": "Come valutare il costo complessivo di uno stand fieristico: voci incluse, esclusioni e responsabilità da chiarire prima di scegliere un fornitore."
+ },
+ "branding": {
+  "en": "Brand strategy, naming, logo and visual identity for businesses that want distinctive, consistent communication, from digital channels to trade fairs."
+ },
+ "contatti": {
+  "it": "Parlaci del tuo progetto di stand, evento o brand: compila il form o contattaci direttamente. Rispondiamo entro 24 ore. San Cesareo, Roma.",
+  "en": "Tell us about your stand, event or brand project: use the form or get in touch directly. We reply within 24 hours. San Cesareo, Rome.",
+  "fr": "Parlez-nous de votre projet de stand, d’événement ou de marque : formulaire ou contact direct. Réponse sous 24 heures. San Cesareo, Rome."
+ },
+ "eventi": {
+  "it": "Organizziamo eventi aziendali, congressi e stand fieristici in più lingue e in più paesi, con un service a 360 gradi e un solo referente."
+ },
+ "fair_agritechnica": {
+  "en": "Exhibition stands for AGRITECHNICA 2027: design, graphics, production and logistics for exhibitors, with one point of contact. Request a quote.",
+  "de": "Messestände für AGRITECHNICA 2027: Planung, Grafik, Produktion und Logistik für Aussteller, mit einem Ansprechpartner. Fragen Sie ein Angebot an.",
+  "fr": "Stands pour AGRITECHNICA 2027 : conception, graphisme, production et logistique pour exposants, avec un seul interlocuteur. Demandez un devis."
+ },
+ "fair_hannovermesse": {
+  "en": "Exhibition stands for HANNOVER MESSE 2027: design, graphics, production and logistics for exhibitors, with one point of contact. Request a quote.",
+  "de": "Messestände für HANNOVER MESSE 2027: Planung, Grafik, Produktion und Logistik für Aussteller, mit einem Ansprechpartner. Fragen Sie ein Angebot an.",
+  "fr": "Stands pour HANNOVER MESSE 2027 : conception, graphisme, production et logistique pour exposants, avec un seul interlocuteur. Demandez un devis."
+ },
+ "fair_itma": {
+  "en": "Exhibition stands for ITMA Hannover 2027: design, graphics, production and logistics for exhibitors, with one point of contact. Request a quote.",
+  "de": "Messestände für ITMA Hannover 2027: Planung, Grafik, Produktion und Logistik für Aussteller, mit einem Ansprechpartner. Fragen Sie ein Angebot an.",
+  "fr": "Stands pour ITMA Hannover 2027 : conception, graphisme, production et logistique pour exposants, avec un seul interlocuteur. Demandez un devis."
+ },
+ "fair_ligna": {
+  "en": "Exhibition stands for LIGNA Hannover 2027: design, graphics, production and logistics for exhibitors, with one point of contact. Request a quote.",
+  "de": "Messestände für LIGNA Hannover 2027: Planung, Grafik, Produktion und Logistik für Aussteller, mit einem Ansprechpartner. Fragen Sie ein Angebot an.",
+  "fr": "Stands pour LIGNA Hannover 2027 : conception, graphisme, production et logistique pour exposants, avec un seul interlocuteur. Demandez un devis."
+ },
+ "fair_marmomac": {
+  "fr": "Stands pour Marmomac 2027 à Vérone : conception, graphisme, production et logistique pour exposants, avec un seul interlocuteur. Demandez un devis."
+ },
+ "magazine": {
+  "de": "Praxisleitfäden für Aussteller und Unternehmen: Standplanung, Kosten, Angebote vergleichen, Messevorbereitung und Vertrieb nach der Messe."
+ },
+ "privacy": {
+  "de": "Datenschutzerklärung von CreaXion Agency: welche personenbezogenen Daten wir verarbeiten, wofür und welche Rechte Sie haben (nur auf Italienisch).",
+  "fr": "Politique de confidentialité de CreaXion Agency : quelles données personnelles nous traitons, pourquoi et quels sont vos droits (en italien uniquement)."
+ },
+ "progetti": {
+  "de": "Kundenreferenzen von CreaXion und klar gekennzeichnete Beispielszenarien für Branding, Sampling, Messebau und Kommunikation."
+ },
+ "sampling": {
+  "en": "We plan sampling campaigns and field promotions for brands, combining materials, operational coordination and communication under one direction."
+ }
+};
+for (const [k,v] of Object.entries(DESCRIPTION_FIXES)) DESCRIPTIONS[k] = {...DESCRIPTIONS[k], ...v};
 export function compactDescription(page,lang,description) { return DESCRIPTIONS[page]?.[lang] || description; }
