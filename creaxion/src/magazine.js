@@ -57,7 +57,7 @@ export const ARTICLES = {
   "it": {
     "slug": "quanto-costa-stand-fieristico",
     "title": "Quanto costa uno stand fieristico? Guida al budget",
-    "description": "Scopri come costruire il budget di uno stand fieristico: metratura, produzione, grafica, logistica, servizi obbligatori e costi da verificare.",
+    "description": "Quanto costa uno stand fieristico? Esempio di budget, costi inclusi ed extra da verificare. Prepara il brief e richiedi un preventivo personalizzato.",
     "intro": "Il prezzo di uno stand non dipende soltanto dai metri quadrati. Prima di chiedere un preventivo, separa il costo dell’allestimento dal costo complessivo della partecipazione: questa guida ti aiuta a definire un budget utilizzabile.",
     "sections": [
       [
@@ -75,6 +75,10 @@ export const ARTICLES = {
       [
         "4. Esempio di calcolo, non un listino",
         "Ipotizza 8.000 € per un allestimento, 2.000 € per spazio e servizi dell’organizzatore, 1.500 € per personale e viaggi e 500 € per promozione. Totale ipotetico: 12.000 €, prima di eventuali imposte. Una riserva del 10% sull’esempio aggiunge 1.200 €, per un budget di 13.200 €. Le cifre sono puramente illustrative, non prezzi di mercato né un’offerta CreaXion."
+      ],
+      [
+        "Come confrontare il costo di uno stand da 9, 18 o 36 m²",
+        "Per un 3 × 3 m privilegia un layout compatto, grafica e spazio per i prodotti; per un 6 × 3 m valuta aree di incontro, deposito e impianti; per un 6 × 6 m considera percorsi, più zone funzionali e vincoli strutturali. Sono esempi di configurazione, non fasce di prezzo. Per confrontare le offerte, chiedi lo stesso perimetro di servizi e separa le spese dell’organizzatore. Indica a CreaXion la fiera, le dimensioni, i lati aperti e il budget disponibile per ricevere una proposta personalizzata."
       ],
       [
         "5. Riduci il costo senza rinunciare agli obiettivi",
