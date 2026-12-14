@@ -12,11 +12,11 @@ const btn = "inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-
 export const btnPrimary = `${btn} bg-aqua text-black transition-shadow hover:shadow-[0_0_32px_rgba(0,255,246,0.45)]`;
 export const btnSecondary = `${btn} border border-white/20 text-white hover:border-aqua hover:bg-white/5`;
 
-export function QuoteButton({ children, className = btnPrimary }) {
-  return <a href={quoteHref(getLang())} className={className}>{children}<Icon name="arrow" size={16} /></a>;
+export function QuoteButton({ children, className = btnPrimary, ...rest }) {
+  return <a href={quoteHref(getLang())} className={className} {...rest}>{children}<Icon name="arrow" size={16} /></a>;
 }
-export function WhatsAppButton({ children, className = btnSecondary }) {
-  return <a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className={className}><Icon name="whatsapp" size={18} />{children}</a>;
+export function WhatsAppButton({ children, className = btnSecondary, ...rest }) {
+  return <a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className={className} {...rest}><Icon name="whatsapp" size={18} />{children}</a>;
 }
 
 // ─── PER CHI LAVORIAMO ────────────────────────────────────────────────────────────

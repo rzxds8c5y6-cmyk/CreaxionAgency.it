@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
+import { initLiquidGlass } from "../lib/liquidGlass.js";
 import { pathFor } from "../routes.js";
 import { getLang, tr } from "../i18n.js";
-import { Button, Container, Icon, LangSwitch, Logo, NavLink } from "./ui.jsx";
+import { Button, Icon, LangSwitch, Logo, NavLink } from "./ui.jsx";
 import { pages } from "../data.js";
 
 export function Header({ page, setPage, onSwitchLang }) {
@@ -18,10 +19,11 @@ export function Header({ page, setPage, onSwitchLang }) {
     return () => window.removeEventListener("scroll", h);
   }, []);
   useEffect(() => { setOpen(false); }, [page]);
+  useEffect(() => { initLiquidGlass(); }, []);
 
   return (
-    <header className={`sticky top-0 z-50 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ${scrolled ? "border-b border-white/10 bg-black/85 shadow-2xl shadow-black/50 backdrop-blur-xl" : "border-b border-transparent bg-transparent backdrop-blur-sm"}`}>
-      <Container className="flex items-center justify-between py-4">
+    <header className="sticky top-0 z-50 px-3 pt-3 sm:px-5">
+      <div data-lg className={`lg mx-auto flex max-w-7xl items-center justify-between rounded-full py-2 pl-5 pr-2 transition-[background-color] duration-300 lg:pl-7 ${scrolled ? "bg-black/65" : ""}`}>
         <Logo size="md" href={pathFor("home", getLang())} onClick={() => setPage("home")} />
         <nav className="hidden items-center gap-4 text-[13px] font-medium lg:flex xl:gap-7 xl:text-sm" aria-label={tr("Navigazione principale")}>
           {pages().map(([key, label]) => (
@@ -39,10 +41,10 @@ export function Header({ page, setPage, onSwitchLang }) {
             <Icon name={open ? "close" : "menu"} size={18} />
           </button>
         </div>
-      </Container>
+      </div>
       {open && (
-        <div className="border-t border-white/10 bg-black/95 backdrop-blur-xl lg:hidden">
-          <Container className="flex flex-col gap-1 py-4">
+        <div data-lg className="lg mx-auto mt-2 max-w-7xl rounded-3xl bg-black/70 lg:hidden">
+          <div className="flex flex-col gap-1 p-4">
             {pages().map(([key, label]) => (
               <NavLink key={key} page={key} onNavigate={setPage} aria-current={page === key ? "page" : undefined}
                 className={`rounded-xl px-4 py-3 text-left text-sm font-medium transition-colors ${page === key ? "bg-aqua/10 text-aqua" : "text-white/70 hover:bg-white/5 hover:text-white"}`}>
@@ -53,7 +55,7 @@ export function Header({ page, setPage, onSwitchLang }) {
               <LangSwitch page={page} onSwitch={onSwitchLang} className="flex px-2" />
               <Button onClick={() => setPage("contatti")} className="w-full justify-center">{tr("Prenota una call gratuita")}</Button>
             </div>
-          </Container>
+          </div>
         </div>
       )}
     </header>
