@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { parsePath, pathFor } from "./routes.js";
 import { getLang, setLang, tr } from "./i18n.js";
 import { refreshScroll, scrollToTop } from "./lib/smooth.js";
@@ -27,7 +27,7 @@ import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 import { whatsappUrl } from "./social.js";
 
-import { PrivacyPolicy } from "./Privacy.jsx";
+const LazyPrivacyPolicy = lazy(() => import("./Privacy.jsx").then(({ PrivacyPolicy }) => ({ default: PrivacyPolicy })));
 
 // ─── ROOT ─────────────────────────────────────────────────────────────────────────
 
@@ -35,7 +35,7 @@ function initialLocation() {
   return parsePath(window.location.pathname);
 }
 
-export default function App({ initialLoc } = {}) {
+export default function App({ initialLoc, privacyComponent: PrivacyPolicy = LazyPrivacyPolicy } = {}) {
   const [loc, setLoc] = useState(() => initialLoc ?? initialLocation());
   const [showCookieBanner, setShowCookieBanner] = useState(false);
   // il pulsante WhatsApp fisso compare dopo l'hero, per non duplicare quello in pagina
@@ -146,7 +146,7 @@ export default function App({ initialLoc } = {}) {
         return (
           <><LangNotice>{tr(
               "Questa pagina è disponibile solo in italiano, lingua del documento legalmente vincolante."
-            )}</LangNotice><PrivacyPolicy /></>
+            )}</LangNotice><Suspense fallback={null}><PrivacyPolicy /></Suspense></>
         );
       case "notfound": return <NotFoundPage {...props} />;
       default:         return <HomePage    {...props} />;
