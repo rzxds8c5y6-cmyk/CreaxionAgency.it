@@ -57,7 +57,7 @@ export function Footer({ page, setPage, onSwitchLang, onOpenCookies }) {
             <li><a href="tel:+393317839690" className="text-white/55 hover:text-aqua transition-colors">331 783 9690</a></li>
             <li><a href="tel:+393896205964" className="text-white/55 hover:text-aqua transition-colors">389 620 5964</a></li>
             <li><a href={whatsappUrl(getLang())} target="_blank" rel="noopener noreferrer" className="text-white/55 hover:text-aqua transition-colors">{tr("Scrivici su WhatsApp")}</a></li>
-            <li className="text-white/55">{tr("Via Monte di Casa, San Cesareo, Roma")}</li>
+            <li className="text-white/55">{"San Cesareo (Roma)"}</li>
           </ul>
         </div>
       </Container>
