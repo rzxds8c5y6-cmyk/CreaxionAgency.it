@@ -1,5 +1,7 @@
 // Search result titles only; visible headings stay unchanged.
 export const SHORT_TITLES = {
+  contatti: {it:'Contatti per stand fieristici ed eventi',en:'Contact us about exhibition stands and events',de:'Kontakt für Messebau und Events',fr:'Contact pour vos stands et événements'},
+  privacy: {it:'Informativa sulla privacy',en:'Privacy Policy',de:'Datenschutzerklärung',fr:'Politique de confidentialité'},
   rome_stands: {it:'Allestimenti fieristici Roma',en:'Exhibition stand builder Rome',de:'Messebau Rom',fr:'Stands d’exposition à Rome'},
   article_cost: {it:'Quanto costa uno stand fieristico? Le voci del budget',en:'Exhibition stand cost: what goes into the budget',de:'Was kostet ein Messestand? Alle Kostenpunkte',fr:'Combien coûte un stand de salon ? Les postes du budget'},
   fair_artigiano: {it:'Stand per Artigiano in Fiera 2027 a Milano',en:'Exhibition stands for Artigiano in Fiera 2027',de:'Messestand für Artigiano in Fiera 2027',fr:'Stand pour Artigiano in Fiera 2027'},

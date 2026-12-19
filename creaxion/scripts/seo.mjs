@@ -3,6 +3,7 @@
 // più sitemap.xml, robots.txt e 404.html.
 import fs from "fs";
 import path from "path";
+import { createHash } from "crypto";
 import { SITE as DEFAULT_SITE, LANGS, PAGES, pathFor } from "../src/routes.js";
 import { seoFor, OG_LOCALE } from "../src/seo.js";
 import { SEO_TITLE_LIMIT } from "../src/seo-titles.js";
@@ -83,12 +84,29 @@ for (const lang of LANGS) for (const page of PAGES) {
 }
 write(path.join(dist, "404.html"), render("notfound", "it"));
 
+// Data di ultima modifica per la sitemap: cambia solo se cambiano i meta o il contenuto principale.
+// scripts/lastmod.json va salvato in git insieme alle modifiche ai contenuti.
+const lastmodFile = path.resolve("scripts/lastmod.json");
+const previous = fs.existsSync(lastmodFile) ? JSON.parse(fs.readFileSync(lastmodFile, "utf8")) : {};
+const today = new Date().toISOString().slice(0, 10);
+const lastmod = {};
+function lastmodFor(route) {
+  const html = fs.readFileSync(path.join(dist, route, "index.html"), "utf8");
+  const main = html.match(/<main\b[\s\S]*?<\/main>/i)?.[0];
+  const head = html.match(/<!--seo:start-->[\s\S]*?<!--seo:end-->/)?.[0];
+  if (!main || !head) throw new Error("Missing SEO or main content: " + route);
+  const hash = createHash("sha256").update(head + "\n" + main).digest("hex");
+  lastmod[route] = previous[route]?.hash === hash ? previous[route] : { hash, date: today };
+  return lastmod[route].date;
+}
+
 const urls = [];
 for (const page of PAGES) for (const lang of LANGS) {
   const alts = [...LANGS, "x-default"].map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE + pathFor(page, l === "x-default" ? "it" : l)}" />`).join("\n");
-  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n${alts}\n  </url>`);
+  urls.push(`  <url>\n    <loc>${SITE + pathFor(page, lang)}</loc>\n    <lastmod>${lastmodFor(pathFor(page, lang))}</lastmod>\n${alts}\n  </url>`);
 }
 write(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
+if (!process.env.VERCEL && !process.env.CI) fs.writeFileSync(lastmodFile, JSON.stringify(lastmod, null, 1) + "\n");
 write(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`SEO: ${n} pagine prerenderizzate + 404.html, sitemap.xml, robots.txt (${SITE})`);
 

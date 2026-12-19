@@ -1,7 +1,6 @@
 // Link social e WhatsApp: cambiarli qui li aggiorna in tutto il sito (anche nei dati strutturati SEO).
 export const INSTAGRAM_URL = "https://www.instagram.com/creaxion.agency/";
-// TODO: sostituire con la pagina aziendale (linkedin.com/company/...) appena è stata creata.
-export const LINKEDIN_URL = "https://www.linkedin.com/in/creaxion-agency-421803371/";
+export const LINKEDIN_URL = "https://www.linkedin.com/company/creaxion-agency/";
 
 const WHATSAPP_NUMBER = "393317839690";
 const WHATSAPP_TEXT = {

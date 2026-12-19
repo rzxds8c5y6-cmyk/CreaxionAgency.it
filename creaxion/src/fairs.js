@@ -69,8 +69,8 @@ export const FAIRS = {
     "country": "Germany",
     "start": "2027-05-10",
     "end": "2027-05-14",
-    "url": "https://www.ligna.de/en",
-    "source": "https://www.ligna.de/en/lp/2027/",
+    "url": "https://www.ligna.de/en/",
+    "source": "https://www.ligna.de/en/services/dates-opening-hours/",
     "slug": "ligna-hannover-2027",
     "sector": {
       "it": [
