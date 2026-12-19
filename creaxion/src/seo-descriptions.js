@@ -3,10 +3,10 @@ export const SEO_DESCRIPTION_MIN = 75;
 export const SEO_DESCRIPTION_MAX = 155;
 const DESCRIPTIONS = {
   "article_cost": {
-    "it": "Superficie, progetto, strutture, grafica, trasporto, montaggio e servizi della fiera: le voci che fanno il prezzo di uno stand, spiegate una per una.",
-    "en": "Floor space, design, build, graphics, transport, installation and organiser services: what drives exhibition stand cost, explained item by item.",
-    "de": "Fläche, Planung, Standbau, Grafik, Transport, Auf- und Abbau, Messeservices: alle Posten, die den Preis eines Messestands bestimmen, einzeln erklärt.",
-    "fr": "Surface, conception, structure, graphisme, transport, montage et services du salon : les postes qui font le prix d’un stand, expliqués un par un."
+    "it": "Uno stand fieristico costa indicativamente tra 500 e 1.000 € al m², spazio in fiera escluso. Da cosa dipende il prezzo, spiegato voce per voce.",
+    "en": "An exhibition stand costs around €500 to €1,000 per m², excluding floor space rental. See what drives the price, explained item by item.",
+    "de": "Ein Messestand kostet als Richtwert 500 bis 1.000 € pro m², ohne Standmiete. Wovon der Preis abhängt, Posten für Posten erklärt.",
+    "fr": "Un stand de salon coûte entre 500 et 1 000 € par m² à titre indicatif, hors location de surface. Ce qui fait le prix, poste par poste."
   },
   "fair_artigiano": {
     "it": "Stand per Artigiano in Fiera 2027 a Rho, 4–12 dicembre: progetto, grafica, insegne e allestimento per espositori. Preventivo scritto voce per voce.",

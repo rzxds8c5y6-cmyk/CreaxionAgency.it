@@ -33,7 +33,7 @@ export const EXHIBITION = {
     "faq": [
       [
         "Quanto costa uno stand fieristico?",
-        "Il costo dipende da superficie, altezza, materiali, grafica, arredi, impianti, logistica e regolamento della fiera. Prepariamo un preventivo personalizzato dopo aver esaminato il brief."
+        "Indicativamente, tra 500 e 1.000 € al m², spazio in fiera escluso. La cifra dipende da superficie, altezza, materiali, grafica, arredi, impianti, logistica e regolamento della fiera. Prepariamo un preventivo personalizzato dopo aver esaminato il brief."
       ],
       [
         "Potete coordinare anche la partecipazione all’estero?",
@@ -81,7 +81,7 @@ export const EXHIBITION = {
     "faq": [
       [
         "How much does an exhibition stand cost?",
-        "Costs depend on floor area, height, materials, graphics, furniture, utilities, logistics and venue rules. We prepare an individual quote based on your brief."
+        "As a guide, €500 to €1,000 per m², excluding floor space rental. The figure depends on floor area, height, materials, graphics, furniture, utilities, logistics and venue rules. We prepare an individual quote based on your brief."
       ],
       [
         "Can you coordinate exhibitions abroad?",
@@ -129,7 +129,7 @@ export const EXHIBITION = {
     "faq": [
       [
         "Was kostet ein Messestand?",
-        "Der Preis hängt von Fläche, Höhe, Materialien, Grafik, Einrichtung, Technik, Logistik und Messevorgaben ab. Auf Basis Ihres Briefings erstellen wir ein individuelles Angebot."
+        "Als Richtwert 500 bis 1.000 € pro m², ohne Standmiete. Der Preis hängt von Fläche, Höhe, Materialien, Grafik, Einrichtung, Technik, Logistik und Messevorgaben ab. Auf Basis Ihres Briefings erstellen wir ein individuelles Angebot."
       ],
       [
         "Betreuen Sie auch Messen im Ausland?",
@@ -177,7 +177,7 @@ export const EXHIBITION = {
     "faq": [
       [
         "Combien coûte un stand de salon ?",
-        "Le coût dépend de la surface, de la hauteur, des matériaux, des visuels, du mobilier, de la technique, de la logistique et du règlement. Nous établissons un devis personnalisé à partir de votre brief."
+        "À titre indicatif, entre 500 et 1 000 € par m², hors location de surface. Le coût dépend de la surface, de la hauteur, des matériaux, des visuels, du mobilier, de la technique, de la logistique et du règlement. Nous établissons un devis personnalisé à partir de votre brief."
       ],
       [
         "Pouvez-vous coordonner un salon à l’étranger ?",

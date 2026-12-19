@@ -58,7 +58,7 @@ export const ARTICLES = {
     "slug": "quanto-costa-stand-fieristico",
     "title": "Quanto costa uno stand fieristico? Guida al budget",
     "description": "Scopri come costruire il budget di uno stand fieristico: metratura, produzione, grafica, logistica, servizi obbligatori e costi da verificare.",
-    "intro": "Il prezzo di uno stand non dipende soltanto dai metri quadrati. Prima di chiedere un preventivo, separa il costo dell’allestimento dal costo complessivo della partecipazione: questa guida ti aiuta a definire un budget utilizzabile.",
+    "intro": "Indicativamente, uno stand si aggira tra 500 e 1.000 € al m², spazio in fiera escluso. Il prezzo però non dipende soltanto dai metri quadrati. Prima di chiedere un preventivo, separa il costo dell’allestimento dal costo complessivo della partecipazione: questa guida ti aiuta a definire un budget utilizzabile.",
     "sections": [
       [
         "1. Spazio espositivo e allestimento non sono la stessa cosa",
@@ -73,8 +73,8 @@ export const ARTICLES = {
         "Separa progettazione, strutture e arredi, produzione grafica, impianti, trasporto, montaggio e smontaggio. Aggiungi le spese dell’organizzatore, personale, viaggi e materiali promozionali. Verifica quali costi sono inclusi, chi li sostiene e quando maturano."
       ],
       [
-        "4. Esempio di calcolo, non un listino",
-        "Ipotizza 8.000 € per un allestimento, 2.000 € per spazio e servizi dell’organizzatore, 1.500 € per personale e viaggi e 500 € per promozione. Totale ipotetico: 12.000 €, prima di eventuali imposte. Una riserva del 10% sull’esempio aggiunge 1.200 €, per un budget di 13.200 €. Le cifre sono puramente illustrative, non prezzi di mercato né un’offerta CreaXion."
+        "4. Quanto costa uno stand al metro quadrato?",
+        "Indicativamente, gli stand che progettiamo si aggirano tra 500 e 1.000 € al m², spazio in fiera escluso. È un ordine di grandezza, non un listino: ogni stand è su preventivo. Incidono soprattutto altezza, materiali, illuminazione, arredi e grafica. Su superfici molto piccole il costo al metro tende a salire, perché progettazione, trasporto e montaggio si dividono su meno metri."
       ],
       [
         "5. Riduci il costo senza rinunciare agli obiettivi",
@@ -90,7 +90,7 @@ export const ARTICLES = {
     "slug": "exhibition-stand-cost-budget",
     "title": "How much does an exhibition stand cost? Budget guide",
     "description": "Build an exhibition stand budget: floor area, construction, graphics, logistics, organiser fees and other costs to check before requesting a quote.",
-    "intro": "Stand prices depend on more than floor area. Separate the stand build from total exhibition participation costs before requesting a quotation. This guide helps you prepare a usable budget.",
+    "intro": "As a guide, an exhibition stand costs around €500 to €1,000 per m², excluding floor space rental. The price depends on more than floor area, though. Separate the stand build from total exhibition participation costs before requesting a quotation. This guide helps you prepare a usable budget.",
     "sections": [
       [
         "1. Space rental and stand build are different",
@@ -105,8 +105,8 @@ export const ARTICLES = {
         "Separate design, structures and furniture, graphics, utilities, transport, installation and dismantling. Add organiser fees, staffing, travel and promotional materials. Check inclusions, who pays each item and when it becomes due."
       ],
       [
-        "4. Calculation example, not a price list",
-        "Assume €8,000 for stand build, €2,000 for space and organiser services, €1,500 for staff and travel and €500 for promotion. Hypothetical total: €12,000 before any applicable taxes. A 10% contingency adds €1,200, giving €13,200. These figures are illustrative assumptions, not market prices or a CreaXion offer."
+        "4. What does a stand cost per square metre?",
+        "As a guide, the stands we design cost around €500 to €1,000 per m², excluding floor space rental. This is an order of magnitude, not a price list: every stand is quoted individually. Height, materials, lighting, furniture and graphics matter most. On very small areas the cost per metre tends to rise, because design, transport and installation are spread over fewer metres."
       ],
       [
         "5. Reduce costs without losing the objective",
@@ -122,7 +122,7 @@ export const ARTICLES = {
     "slug": "messestand-kosten-budget",
     "title": "Was kostet ein Messestand? Leitfaden zur Budgetplanung",
     "description": "Messestand-Kosten planen: Fläche, Aufbau, Grafik, Logistik, Veranstaltergebühren und weitere Budgetposten vor der Angebotsanfrage prüfen.",
-    "intro": "Die Kosten eines Messestands hängen nicht nur von der Fläche ab. Trennen Sie vor der Angebotsanfrage den Messebau von den Gesamtkosten der Teilnahme. Dieser Leitfaden hilft bei der Budgetplanung.",
+    "intro": "Als Richtwert kostet ein Messestand etwa 500 bis 1.000 € pro m², ohne Standmiete. Die Kosten hängen aber nicht nur von der Fläche ab. Trennen Sie vor der Angebotsanfrage den Messebau von den Gesamtkosten der Teilnahme. Dieser Leitfaden hilft bei der Budgetplanung.",
     "sections": [
       [
         "1. Standmiete und Messebau unterscheiden",
@@ -137,8 +137,8 @@ export const ARTICLES = {
         "Trennen Sie Planung, Konstruktion und Möbel, Grafik, Anschlüsse, Transport, Auf- und Abbau. Ergänzen Sie Veranstaltergebühren, Personal, Reisen und Werbemittel. Prüfen Sie enthaltene Leistungen, Kostenträger und Fälligkeiten."
       ],
       [
-        "4. Rechenbeispiel, keine Preisliste",
-        "Angenommen: 8.000 € Messebau, 2.000 € Fläche und Veranstalterleistungen, 1.500 € Personal und Reisen sowie 500 € Werbung. Hypothetische Summe: 12.000 € vor möglichen Steuern. Eine Reserve von 10 % ergänzt 1.200 €, insgesamt 13.200 €. Die Beträge sind reine Rechenannahmen, keine Marktpreise und kein Angebot von CreaXion."
+        "4. Was kostet ein Messestand pro Quadratmeter?",
+        "Als Richtwert liegen die von uns geplanten Messestände bei etwa 500 bis 1.000 € pro m², ohne Standmiete. Das ist eine Größenordnung, keine Preisliste: Jeder Stand wird individuell kalkuliert. Am stärksten wirken sich Höhe, Materialien, Beleuchtung, Möbel und Grafik aus. Bei sehr kleinen Flächen steigt der Quadratmeterpreis meist, weil sich Planung, Transport und Aufbau auf weniger Meter verteilen."
       ],
       [
         "5. Kosten senken, Ziele sichern",
@@ -154,7 +154,7 @@ export const ARTICLES = {
     "slug": "cout-stand-salon-budget",
     "title": "Combien coûte un stand de salon ? Guide du budget",
     "description": "Préparez le budget d’un stand : surface, construction, graphisme, logistique, frais du salon et dépenses à vérifier avant de demander un devis.",
-    "intro": "Le coût d’un stand ne dépend pas seulement de sa surface. Distinguez l’aménagement du stand du coût total de participation avant de demander un devis. Ce guide aide à préparer un budget exploitable.",
+    "intro": "À titre indicatif, un stand coûte entre 500 et 1 000 € par m², hors location de surface. Le coût ne dépend pourtant pas seulement de la surface. Distinguez l’aménagement du stand du coût total de participation avant de demander un devis. Ce guide aide à préparer un budget exploitable.",
     "sections": [
       [
         "1. Location de surface et aménagement",
@@ -169,8 +169,8 @@ export const ARTICLES = {
         "Séparez conception, structures et mobilier, graphisme, raccordements, transport, montage et démontage. Ajoutez frais du salon, personnel, voyages et promotion. Vérifiez inclusions, responsabilités et échéances de paiement."
       ],
       [
-        "4. Exemple de calcul, pas un tarif",
-        "Supposons 8 000 € d’aménagement, 2 000 € de surface et prestations du salon, 1 500 € de personnel et voyages, et 500 € de promotion. Total hypothétique : 12 000 € avant taxes éventuelles. Une réserve de 10 % ajoute 1 200 €, soit 13 200 €. Ces montants sont de simples hypothèses, ni prix de marché ni offre CreaXion."
+        "4. Combien coûte un stand au mètre carré ?",
+        "À titre indicatif, les stands que nous concevons se situent entre 500 et 1 000 € par m², hors location de surface. C’est un ordre de grandeur, pas un tarif : chaque stand fait l’objet d’un devis. La hauteur, les matériaux, l’éclairage, le mobilier et le graphisme pèsent le plus. Sur de très petites surfaces, le coût au mètre tend à augmenter, car la conception, le transport et le montage se répartissent sur moins de mètres."
       ],
       [
         "5. Réduire les coûts sans perdre les objectifs",

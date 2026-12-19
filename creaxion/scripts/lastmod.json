@@ -1,18 +1,18 @@
 {
  "/": {
-  "hash": "2269c7461b839511a459097c571b278c6f63d9cf6127ab853869576ebc4bfa34",
+  "hash": "341aee589b2fd994c397eb3376b87b2f75397cabfcca141840f9b60e13f3a4e4",
   "date": "2026-12-19"
  },
  "/en": {
-  "hash": "9e23ff15eb618acf56506bde9d8d76e845fb02ff39aff705b216d28402bce82f",
+  "hash": "5cb90b2ff88ec188869c47d953eaf5c4ac2e62ff7252b5362ff2a574c70123c0",
   "date": "2026-12-19"
  },
  "/de": {
-  "hash": "664b980727fe4310916b334f2786013e85eed66f140a773b3f2108f59a3b37ea",
+  "hash": "6422fae610efe314d498cc611636a7f6d5af1130cbee9d6704773e3132115041",
   "date": "2026-12-19"
  },
  "/fr": {
-  "hash": "49ca7db2778013d76b57ff5808bdafc1951b4ed9a5b61124416ec66ec506cf19",
+  "hash": "940cd76b21905806a6beb2cd1857aaea15c727e555893a76b0425e085890c2ad",
   "date": "2026-12-19"
  },
  "/agenzia": {
@@ -112,20 +112,20 @@
   "date": "2026-12-19"
  },
  "/stand-fieristici": {
-  "hash": "f61338c704aa4e573d20619423122702ae11a7ba95a796d3c055f198bcff5e0a",
-  "date": "2026-12-14"
+  "hash": "96966eabd3e2ba714e53ad947f08db0705e8e76a65ac89250dbc13c203c9fde3",
+  "date": "2026-12-19"
  },
  "/en/exhibition-stands": {
-  "hash": "4acad2cec6ee2875d6316caa9bdd365856d7b45a19642e2f2fd6aa73fa8e6173",
-  "date": "2026-12-14"
+  "hash": "303182daa98c02d39991eb2589d3675bcca1f24ac5a1506bf4da7ee2b90753bd",
+  "date": "2026-12-19"
  },
  "/de/messestaende": {
-  "hash": "6497398b36b2be756615ba6ceeb2058fe9cab7ed3b0f2d3ee572e04f1bb6527f",
-  "date": "2026-12-14"
+  "hash": "75ee9b2a127f9358f6efb303764f33842defcdd503d09a2a8b0b1d4f483d02e1",
+  "date": "2026-12-19"
  },
  "/fr/stands-exposition": {
-  "hash": "13d237ef44cbff2763c75e56f725df43da8d02e8141474396f385980a71ce03d",
-  "date": "2026-12-14"
+  "hash": "1815d45c7077b62635e542e4e70a717b3c5f7d47738c7420bbb1024977e2a14a",
+  "date": "2026-12-19"
  },
  "/allestimenti-fieristici-roma": {
   "hash": "656267d075be24bce17bd5bb094d15b35b987a9fcecf2e6a1103521b0872c357",
@@ -672,20 +672,20 @@
   "date": "2026-12-14"
  },
  "/quanto-costa-stand-fieristico": {
-  "hash": "c501271b0d30fd981e9c93d08c154950af7b19f18ce4c941811534e24e2c2700",
-  "date": "2026-12-14"
+  "hash": "1f02018da156a5bd37d07f681adc55a6b937f1d0affbb93b30e87d3ae79d7199",
+  "date": "2026-12-19"
  },
  "/en/exhibition-stand-cost-budget": {
-  "hash": "8c8732c18ccf646f393627e147aa7c83e4628e11cd04e994a01020d25689b573",
-  "date": "2026-12-14"
+  "hash": "3fa9ff5edf9cdc08d7d85bd2549df59d41a389ceb2362eadf11a2b6d83e0806b",
+  "date": "2026-12-19"
  },
  "/de/messestand-kosten-budget": {
-  "hash": "13558816c6a7de433044b835857bdecd041746a1d20efd6625ace77354a42b63",
-  "date": "2026-12-14"
+  "hash": "c95a88f2bd01e9db140091d22e94eb5c59d5f06be9a6e202a54fa10c6af929a8",
+  "date": "2026-12-19"
  },
  "/fr/cout-stand-salon-budget": {
-  "hash": "3b3f9e3fc5ba39dd2b8b21bc39179aed835ea44c900c3d5cfde8a05745638d82",
-  "date": "2026-12-14"
+  "hash": "d75f42b8c0e851aa32d66152980a27a7368feb31d8f3e963a46e38a9b89f2825",
+  "date": "2026-12-19"
  },
  "/brief-stand-fieristico": {
   "hash": "06e3b87efd73e4aef2ee490e8a52ac67f03cecb7c5854a5e5b64200073d2f5c8",
