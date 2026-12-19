@@ -38,13 +38,18 @@ export function ExhibitionPage({ setPage }) {
           </article>)}
         </div>
       </section>
+      <section className="border-b border-white/10 py-20">
+        <SectionTitle title={c.typesTitle} />
+        <div className="mt-12 grid gap-6 lg:grid-cols-3">{c.types.map(([title,text]) => <article key={title} className="rounded-3xl border border-white/10 bg-white/[0.03] p-8"><h3 className="text-2xl font-bold">{title}</h3><p className="mt-4 leading-7 text-white/60">{text}</p></article>)}</div>
+        <NavLink page="article_cost" onNavigate={setPage} className="mt-8 inline-flex items-center gap-2 text-sm text-aqua hover:underline">{c.typesLink}<Icon name="arrow" size={16} /></NavLink>
+      </section>
       <section className="grid gap-12 py-20 lg:grid-cols-2">
         <div><SectionTitle title={c.process} /><ol className="mt-8 list-decimal space-y-4 pl-5 text-white/70">{c.steps.map(step => <li key={step}>{step}</li>)}</ol></div>
         <SectionTitle title={c.coverage} text={c.coverageText} />
       </section>
       <section className="border-y border-white/10 py-20">
         <SectionTitle title={c.faqTitle} />
-        <div className="mt-10 grid gap-6 lg:grid-cols-3">{c.faq.map(([q,a]) => <article key={q} className="rounded-3xl border border-white/10 bg-white/[0.03] p-8"><h3 className="text-xl font-bold">{q}</h3><p className="mt-4 leading-7 text-white/60">{a}</p></article>)}</div>
+        <div className="mt-10 grid gap-6 lg:grid-cols-2">{c.faq.map(([q,a]) => <article key={q} className="rounded-3xl border border-white/10 bg-white/[0.03] p-8"><h3 className="text-xl font-bold">{q}</h3><p className="mt-4 leading-7 text-white/60">{a}</p></article>)}</div>
       </section>
       <div className="flex flex-wrap gap-4 py-8">{["rome_stands","partnerships"].map(key=><NavLink key={key} page={key} onNavigate={setPage} className="rounded-full border border-white/20 px-5 py-3 text-sm text-aqua hover:border-aqua">{COMMERCIAL[key][getLang()].label}</NavLink>)}</div>
       <MarketDirectory setPage={setPage} />

@@ -32,20 +32,20 @@
   "date": "2026-12-14"
  },
  "/servizi": {
-  "hash": "c73064fff4f1ae1e360bb05bdfd68f8115239807331500dce4d690d3e28b712f",
-  "date": "2026-12-14"
+  "hash": "53c71c4c75cd9a0fdec5d17a6943609532f262c2468b3df1862b5913611b107d",
+  "date": "2026-12-19"
  },
  "/en/services": {
-  "hash": "a211f22bc8e36ce2e4933eeaffd02facb82b14f14b68af97118b470dff6df9e1",
-  "date": "2026-12-14"
+  "hash": "3a1c1944a3c335f013bf645d8981c16268ae471f329a1791f27d69ea8e91c55a",
+  "date": "2026-12-19"
  },
  "/de/leistungen": {
-  "hash": "77a768cf7930160c782d293f4db0c7b278bec0656aafa32e25158f91cc595a34",
-  "date": "2026-12-14"
+  "hash": "0600765784848bb3d4036b130d9cafdabd141e007a0e6268a3885fd2ac2a56ed",
+  "date": "2026-12-19"
  },
  "/fr/services": {
-  "hash": "9b727422057e90cb09dcb73aeb64193dbaf508153cbf050aa4d92a83f48f1189",
-  "date": "2026-12-14"
+  "hash": "b52879e16d3366376ed6cfd67cb1ddbc7f0f923f84e51e6ea83eb6b8cfdfeeee",
+  "date": "2026-12-19"
  },
  "/eventi": {
   "hash": "71a4b49cf5ee8c2a471d3d17173b9b5c83dc5b268c9d51594c6f167aede6c12f",
@@ -112,19 +112,19 @@
   "date": "2026-12-19"
  },
  "/stand-fieristici": {
-  "hash": "96966eabd3e2ba714e53ad947f08db0705e8e76a65ac89250dbc13c203c9fde3",
+  "hash": "5990112e7db9b4e29e5e8cc34f7d5c16f63d3b6a42f804cdcc5507f658c5dffb",
   "date": "2026-12-19"
  },
  "/en/exhibition-stands": {
-  "hash": "303182daa98c02d39991eb2589d3675bcca1f24ac5a1506bf4da7ee2b90753bd",
+  "hash": "0e0e7b547e31baab22f6188a243210ff92889606b74a2794bf140d0b7f30de3f",
   "date": "2026-12-19"
  },
  "/de/messestaende": {
-  "hash": "75ee9b2a127f9358f6efb303764f33842defcdd503d09a2a8b0b1d4f483d02e1",
+  "hash": "293729952865a58e4d107dc7b24b266c743bc2c2c45064e79da26abc070273db",
   "date": "2026-12-19"
  },
  "/fr/stands-exposition": {
-  "hash": "1815d45c7077b62635e542e4e70a717b3c5f7d47738c7420bbb1024977e2a14a",
+  "hash": "662b39ab3f4728707dbbdef7c0d7c943465404599732d932fd21c6d72e7fa533",
   "date": "2026-12-19"
  },
  "/allestimenti-fieristici-roma": {

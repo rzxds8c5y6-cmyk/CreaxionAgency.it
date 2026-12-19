@@ -64,8 +64,8 @@ const DESCRIPTIONS = {
     "fr": "Références clients de CreaXion et scénarios illustratifs de branding, sampling, stands et communication pour présenter nos services."
   },
   "stand": {
-    "de": "Individuelle Messestände in Italien und Europa. CreaXion koordiniert Konzeption, Grafik, Produktion, Logistik und Aufbau aus einer Hand.",
-    "fr": "Stands sur mesure en Italie et en Europe. CreaXion coordonne conception, graphisme, production, logistique et montage avec un interlocuteur unique."
+    "de": "Individuelle, modulare und gemietete Messestände in Italien und Europa: Planung, Grafik, Logistik und Aufbau mit einem Ansprechpartner.",
+    "fr": "Stands sur mesure, modulaires et en location en Italie et en Europe : conception, visuels, logistique et montage, un seul interlocuteur."
   },
   "corporate": {
     "fr": "Nous concevons des événements pour entreprises, partenaires et collaborateurs : concept, logistique, communication et coordination opérationnelle."
