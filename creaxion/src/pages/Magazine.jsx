@@ -1,5 +1,6 @@
 import { getLang } from "../i18n.js";
 import { MAGAZINE, ARTICLES, ARTICLE_KEYS, articleDate, ARTICLE_SOURCES } from "../magazine.js";
+import { ARTICLE_TABLES } from "../article-tables.js";
 import { quoteHref } from "../quote.js";
 import { Container, SectionTitle, NavLink, Icon } from "../components/ui.jsx";
 import { ChecklistBox } from "./Checklist.jsx";
@@ -18,15 +19,27 @@ export function MagazinePage({setPage}) {
   const c=MAGAZINE[getLang()];
   return <Container><section className="py-20"><SectionTitle as="h1" eyebrow="CreaXion" title={c.title} text={c.intro}/></section><GuideDirectory setPage={setPage} showTitle={false}/></Container>;
 }
+// Su mobile ogni riga diventa una scheda con le etichette delle colonne.
+function CompareTable({table:{title,head,rows,note}}) {
+  return <div className="mt-8"><h3 className="text-lg font-bold">{title}</h3>
+    <table className="mt-5 block w-full border-collapse text-left text-sm md:table">
+      <thead className="hidden md:table-header-group"><tr>{head.map((h,i)=>i?<th key={h} scope="col" className="border-b border-white/20 p-3 font-semibold text-aqua">{h}</th>:<td key="corner" className="border-b border-white/20"/>)}</tr></thead>
+      <tbody className="block space-y-4 md:table-row-group">{rows.map(([label,...cells])=><tr key={label} className="block rounded-2xl border border-white/10 bg-white/[0.03] p-4 md:table-row md:bg-transparent">
+        <th scope="row" className="block pb-2 text-base font-semibold text-white md:table-cell md:w-1/5 md:border-b md:border-white/10 md:p-3 md:align-top md:text-sm">{label}</th>
+        {cells.map((cell,i)=><td key={i} className="block py-2 leading-6 text-white/70 md:table-cell md:border-b md:border-white/10 md:p-3 md:align-top"><span className="block text-xs font-semibold text-aqua md:hidden">{head[i+1]}</span>{cell}</td>)}
+      </tr>)}</tbody>
+    </table>
+    <p className="mt-4 text-sm leading-6 text-white/60">{note}</p></div>;
+}
 export function ArticlePage({article,setPage}) {
-  const lang=getLang(),a=ARTICLES[article][lang],c=MAGAZINE[lang];
+  const lang=getLang(),a=ARTICLES[article][lang],c=MAGAZINE[lang],table=ARTICLE_TABLES[article];
   const published=articleDate(article);
   const date=new Intl.DateTimeFormat(lang,{dateStyle:"long",timeZone:"UTC"}).format(new Date(published));
   return <Container><article className="mx-auto max-w-3xl py-20">
     <NavLink page="magazine" onNavigate={setPage} className="text-sm text-aqua hover:underline">{c.all}</NavLink>
     <div className="mt-8"><SectionTitle as="h1" eyebrow={c.guides} title={a.title} text={a.intro}/></div>
     <p className="mt-6 text-sm text-white/50">CreaXion Agency · {c.published} <time dateTime={published}>{date}</time></p>
-    <div className="mt-12 space-y-12">{a.sections.map(([t,d])=><section key={t}><h2 className="text-2xl font-bold">{t}</h2><p className="mt-4 leading-8 text-white/70">{d}</p></section>)}</div>
+    <div className="mt-12 space-y-12">{a.sections.map(([t,d],i)=><section key={t}><h2 className="text-2xl font-bold">{t}</h2><p className="mt-4 leading-8 text-white/70">{d}</p>{table?.section===i&&<CompareTable table={table[lang]}/>}</section>)}</div>
     <section className="mt-12 border-t border-white/10 pt-8"><h2 className="text-lg font-bold">{c.source}</h2><ul className="mt-4 space-y-3">{ARTICLE_SOURCES[article].map(([label,url])=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-sm text-aqua hover:underline">{label}</a></li>)}</ul></section>
     <div className="mt-10"><a href={quoteHref(lang)} className={action}>{c.cta}<Icon name="arrow" size={16}/></a></div>
     <ChecklistBox setPage={setPage} className="mt-12"/>

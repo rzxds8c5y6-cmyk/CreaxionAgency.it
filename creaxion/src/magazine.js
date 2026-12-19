@@ -318,7 +318,7 @@ export const ARTICLES = {
         ],
         [
           "4. Confronta il totale, non soltanto il prezzo iniziale",
-          "Esempio puramente illustrativo: offerta A da 8.000 € più 2.000 € di logistica e 500 € di servizi tecnici equivale a 10.500 €; offerta B da 10.000 € che include le medesime voci risulta inferiore di 500 €. Non sono prezzi di mercato né un preventivo CreaXion. Verifica anche imposte, valuta, termini di pagamento e condizioni equivalenti."
+          "Un'offerta può sembrare più bassa solo perché logistica e servizi tecnici sono esclusi. Aggiungi a ogni preventivo le voci che mancano, poi confronta i totali: quello partito più basso può diventare il più caro. Verifica anche imposte, valuta, termini di pagamento e condizioni equivalenti."
         ],
         [
           "5. Misura il valore commerciale",
@@ -346,7 +346,7 @@ export const ARTICLES = {
         ],
         [
           "4. Compare the total, not just the initial price",
-          "Illustrative example only: quote A at €8,000 plus €2,000 logistics and €500 technical services totals €10,500; quote B at €10,000 including equivalent items is €500 lower. These are not market prices or a CreaXion quotation. Check taxes, currency, payment terms and comparable conditions."
+          "A quotation may look lower only because logistics and technical services are excluded. Add the missing items to each one, then compare the totals: the lowest starting price can end up the most expensive. Also check taxes, currency, payment terms and comparable conditions."
         ],
         [
           "5. Assess commercial value",
@@ -374,7 +374,7 @@ export const ARTICLES = {
         ],
         [
           "4. Gesamtkosten statt Einstiegspreis vergleichen",
-          "Reines Rechenbeispiel: Angebot A über 8.000 € plus 2.000 € Logistik und 500 € technische Leistungen ergibt 10.500 €. Angebot B über 10.000 € inklusive gleichwertiger Leistungen ist 500 € günstiger. Keine Marktpreise und kein CreaXion-Angebot. Prüfen Sie Steuern, Währung, Zahlungsbedingungen und gleichwertige Leistungen."
+          "Ein Angebot wirkt manchmal nur deshalb günstiger, weil Logistik und technische Leistungen fehlen. Ergänzen Sie in jedem Angebot die fehlenden Posten und vergleichen Sie dann die Gesamtsummen: Der niedrigste Einstiegspreis kann am Ende der teuerste sein. Prüfen Sie auch Steuern, Währung, Zahlungsbedingungen und gleichwertige Leistungen."
         ],
         [
           "5. Vertriebsnutzen bewerten",
@@ -402,7 +402,7 @@ export const ARTICLES = {
         ],
         [
           "4. Comparer le total, pas seulement le prix initial",
-          "Exemple purement illustratif : offre A à 8 000 € plus 2 000 € de logistique et 500 € de prestations techniques, soit 10 500 €. Offre B à 10 000 € avec les mêmes prestations : 500 € de moins. Ce ne sont ni des prix de marché ni un devis CreaXion. Vérifiez taxes, devise, conditions de paiement et équivalence."
+          "Une offre peut sembler moins chère uniquement parce que la logistique et les prestations techniques sont exclues. Ajoutez à chaque devis les postes manquants, puis comparez les totaux : le prix de départ le plus bas peut devenir le plus élevé. Vérifiez aussi taxes, devise, conditions de paiement et équivalence des prestations."
         ],
         [
           "5. Évaluer la valeur commerciale",
