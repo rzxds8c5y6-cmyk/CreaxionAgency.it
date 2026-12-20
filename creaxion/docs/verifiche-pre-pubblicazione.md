@@ -58,7 +58,7 @@ e sono sempre etichettati "Concept dimostrativo – non un cliente reale". Contr
 
 ## Misurazione (dopo la pubblicazione)
 
-- In GA4 registrare le dimensioni personalizzate lead_source, form, step_name, step_number (istruzioni in ANALYTICS-DEPLOYMENT.md).
+- In GA4 registrare le dimensioni personalizzate lead_source, form, step_name, step_number (istruzioni in configurazione-analytics.md).
 - Le email di Formspree ora contengono «pagina_provenienza» (la pagina del sito da cui parte la richiesta). Non è un dato personale, ma valutare se citarlo nell'informativa privacy.
 
 ## Landing Rimini e Bologna (12/12/2026)

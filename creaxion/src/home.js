@@ -1,5 +1,5 @@
 // Testi della home (Fase 2: home riposizionata su fiere ed eventi).
-// Le promesse operative sono da confermare con Ennio e Paola prima di pubblicare: vedi DA-CONFERMARE.md.
+// Le promesse operative sono da confermare con Ennio e Paola prima di pubblicare: vedi docs/verifiche-pre-pubblicazione.md.
 
 // Giorni lavorativi per il preventivo: lasciare null finché il team non conferma un numero.
 export const QUOTE_DAYS = null;
