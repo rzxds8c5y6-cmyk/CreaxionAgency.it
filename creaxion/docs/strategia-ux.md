@@ -137,7 +137,7 @@ Formato: *Crediamo che [azione] per [chi] porti a [risultato]. Lo sapremo quando
 
 | Categoria | Segnale | Metrica | Stato |
 |---|---|---|---|
-| **Successo del compito** | Chi apre il configuratore lo completa | % completamento per passo | ✅ evento `quote_step` per ogni passo (da registrare in GA4, vedi ANALYTICS-DEPLOYMENT.md) |
+| **Successo del compito** | Chi apre il configuratore lo completa | % completamento per passo | ✅ evento `quote_step` per ogni passo (da registrare in GA4, vedi configurazione-analytics.md) |
 | **Adozione** | Chi arriva trova la strada per il preventivo | Richieste per pagina di partenza | ✅ `lead_source` negli eventi e `pagina_provenienza` nelle email Formspree |
 
 Felicità, coinvolgimento e ritorno per ora non servono: il sito non è un prodotto da usare ogni giorno.
@@ -150,7 +150,7 @@ Limite onesto: GA4 misura solo chi accetta i cookie. I numeri saranno **parziali
 
 | Domanda | Stato |
 |---|---|
-| Diciamo qualcosa di falso? | Concept segnati «non un cliente reale», planimetria «esempio illustrativo», nessun numero inventato. Restano da confermare le promesse elencate in DA-CONFERMARE.md (24 ore, referente in tedesco, servizi eventi) |
+| Diciamo qualcosa di falso? | Concept segnati «non un cliente reale», planimetria «esempio illustrativo», nessun numero inventato. Restano da confermare le promesse elencate in verifiche-pre-pubblicazione.md (24 ore, referente in tedesco, servizi eventi) |
 | Raccogliamo dati senza permesso? | Analytics solo con consenso; checklist con consenso marketing separato e facoltativo |
 | Chi resta escluso? | Contrasto e aree di tocco corretti. La checklist PDF è solo in italiano: chi legge in inglese o tedesco riceve un documento che non capisce |
 | Pre-mortem: «Tra un anno il sito ha fatto danni. Cosa è successo?» | Abbiamo promesso «risposta in 24 ore» o «referente in tedesco» e non l'abbiamo mantenuto. **Per questo vanno confermate prima di pubblicare.** |
@@ -161,7 +161,7 @@ Limite onesto: GA4 misura solo chi accetta i cookie. I numeri saranno **parziali
 
 | Quando | Cosa | Chi decide |
 |---|---|---|
-| Subito | Confermare i punti di DA-CONFERMARE.md e pubblicare | Ennio, Paola |
+| Subito | Confermare i punti di verifiche-pre-pubblicazione.md e pubblicare | Ennio, Paola |
 | Settimana 1 | Aggiungere tracciamento passi configuratore e pagina di provenienza | Sviluppo |
 | Settimane 1–3 | 5 conversazioni con espositori (§6) | Ennio, Paola |
 | Settimana 2 | Decidere l'offerta «primo progetto» e scrivere le esperienze reali dei fondatori | Ennio, Paola |

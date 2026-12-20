@@ -17,7 +17,7 @@ function start(privacyComponent) {
 }
 
 if (parsePath(currentPath).page === 'privacy') {
-  import('./Privacy.jsx').then(({ PrivacyPolicy }) => start(PrivacyPolicy)).catch(() => {
+  import('./pages/PrivacyPolicy.jsx').then(({ PrivacyPolicy }) => start(PrivacyPolicy)).catch(() => {
     // Preserve the server-rendered policy if a transient asset request fails.
     if (!root.hasChildNodes()) start()
   })

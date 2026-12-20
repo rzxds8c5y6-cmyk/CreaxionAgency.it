@@ -27,7 +27,7 @@ import { Header } from "./components/Header.jsx";
 import { CookieBanner, Footer } from "./components/Footer.jsx";
 import { whatsappUrl } from "./social.js";
 
-const LazyPrivacyPolicy = lazy(() => import("./Privacy.jsx").then(({ PrivacyPolicy }) => ({ default: PrivacyPolicy })));
+const LazyPrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy.jsx").then(({ PrivacyPolicy }) => ({ default: PrivacyPolicy })));
 
 // ─── ROOT ─────────────────────────────────────────────────────────────────────────
 
