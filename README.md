@@ -1,3 +1,5 @@
+<img src="creaxion/public/logo-x.png" alt="CreaXion" width="104">
+
 # CreaXion Agency
 
 Il [sito multilingue](https://creaxionagency.it) si trova in [creaxion/](creaxion/). Esegui i comandi npm da quella cartella. Il flusso IndexNow rimane in [.github/workflows](.github/workflows/indexnow.yml).
